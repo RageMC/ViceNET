@@ -1,0 +1,6228 @@
+{
+  "game": "GTA VI",
+  "build": "1.0.2.1",
+  "source": "common.rpf -> GameShape__Data__LocationNameLoopkup (member 178)",
+  "count": 1555,
+  "locations": [
+    {
+      "key": "LOCATION_247_GASSTATION_NAME",
+      "name": "247 Gasstation"
+    },
+    {
+      "key": "LOCATION_247_NAME",
+      "name": "247"
+    },
+    {
+      "key": "LOCATION_3RD_EYE_PSYCHIC_NAME",
+      "name": "3Rd Eye Psychic"
+    },
+    {
+      "key": "LOCATION_524_OFFICES_NAME",
+      "name": "524 Offices"
+    },
+    {
+      "key": "LOCATION_A1_FASHIONS_NAME",
+      "name": "A1 Fashions"
+    },
+    {
+      "key": "LOCATION_ABAJO_VILLAGE_NAME",
+      "name": "Abajo Village"
+    },
+    {
+      "key": "LOCATION_ABANDONED_BARN_NAME",
+      "name": "Abandoned Barn"
+    },
+    {
+      "key": "LOCATION_ABANDONED_CABIN_NAME",
+      "name": "Abandoned Cabin"
+    },
+    {
+      "key": "LOCATION_ABANDONED_GARAGE_NAME",
+      "name": "Abandoned Garage"
+    },
+    {
+      "key": "LOCATION_ABANDONED_HANGAR_NAME",
+      "name": "Abandoned Hangar"
+    },
+    {
+      "key": "LOCATION_ABANDONED_INN_NAME",
+      "name": "Abandoned Inn"
+    },
+    {
+      "key": "LOCATION_ABANDONED_RADIO_STATION_NAME",
+      "name": "Abandoned Radio Station"
+    },
+    {
+      "key": "LOCATION_ABANDONED_RESEARCH_FACILITY_NAME",
+      "name": "Abandoned Research Facility"
+    },
+    {
+      "key": "LOCATION_ABANDONED_SCATTER_NAME",
+      "name": "Abandoned Scatter"
+    },
+    {
+      "key": "LOCATION_ABANDONED_SHED_NAME",
+      "name": "Abandoned Shed"
+    },
+    {
+      "key": "LOCATION_ABANDONED_WAREHOUSE_NAME",
+      "name": "Abandoned Warehouse"
+    },
+    {
+      "key": "LOCATION_ABISMO_KEY_STATE_PARK_NAME",
+      "name": "Abismo Key State Park"
+    },
+    {
+      "key": "LOCATION_ACAI_DREAMS_NAME",
+      "name": "Acai Dreams"
+    },
+    {
+      "key": "LOCATION_ACPC_NAME",
+      "name": "Acpc"
+    },
+    {
+      "key": "LOCATION_ADELLA_WHITTAKER_CONDOMINIUM_NAME",
+      "name": "Adella Whittaker Condominium"
+    },
+    {
+      "key": "LOCATION_ADELPHIA_JEWELRY_NAME",
+      "name": "Adelphia Jewelry"
+    },
+    {
+      "key": "LOCATION_ADMIRALSTREASURE_NAME",
+      "name": "Admiralstreasure"
+    },
+    {
+      "key": "LOCATION_AGUILAR_APARTMENTS_NAME",
+      "name": "Aguilar Apartments"
+    },
+    {
+      "key": "LOCATION_AICHI_NAME",
+      "name": "Aichi"
+    },
+    {
+      "key": "LOCATION_AJAX_NAME",
+      "name": "Ajax"
+    },
+    {
+      "key": "LOCATION_AKIO_HOTEL_NAME",
+      "name": "Akio Hotel"
+    },
+    {
+      "key": "LOCATION_ALBANYHOTEL_NAME",
+      "name": "Albanyhotel"
+    },
+    {
+      "key": "LOCATION_ALDERNEYJOES_NAME",
+      "name": "Alderneyjoes"
+    },
+    {
+      "key": "LOCATION_ALEJASCAFE_NAME",
+      "name": "Alejascafe"
+    },
+    {
+      "key": "LOCATION_ALINES_THRIFT_NAME",
+      "name": "Alines Thrift"
+    },
+    {
+      "key": "LOCATION_ALLAPATTAH_APARTMENTS_NAME",
+      "name": "Allapattah Apartments"
+    },
+    {
+      "key": "LOCATION_ALLEYWAYCOFFEE_NAME",
+      "name": "Alleywaycoffee"
+    },
+    {
+      "key": "LOCATION_ALLIEDCRYSTAL_SUGARMILL_FACTORY_NAME",
+      "name": "Alliedcrystal Sugarmill Factory"
+    },
+    {
+      "key": "LOCATION_ALLIEDCRYSTAL_SUGARMILL_STORAGE_NAME",
+      "name": "Alliedcrystal Sugarmill Storage"
+    },
+    {
+      "key": "LOCATION_ALLIEDCRYSTAL_WAREHOUSE_NAME",
+      "name": "Alliedcrystal Warehouse"
+    },
+    {
+      "key": "LOCATION_ALL_THAT_GLITTERS_NAME",
+      "name": "All That Glitters"
+    },
+    {
+      "key": "LOCATION_ALPHAGASSTATION_NAME",
+      "name": "Alphagasstation"
+    },
+    {
+      "key": "LOCATION_ALPHASPORTS_NAME",
+      "name": "Alphasports"
+    },
+    {
+      "key": "LOCATION_ALPHATOWER_NAME",
+      "name": "Alphatower"
+    },
+    {
+      "key": "LOCATION_AL_SURF_MART_NAME",
+      "name": "Al Surf Mart"
+    },
+    {
+      "key": "LOCATION_AMBROSIALIQUOR_NAME",
+      "name": "Ambrosialiquor"
+    },
+    {
+      "key": "LOCATION_AMBROSIA_AVIATORS_NAME",
+      "name": "Ambrosia Aviators"
+    },
+    {
+      "key": "LOCATION_AMBROSIA_FARMS_NAME",
+      "name": "Ambrosia Farms"
+    },
+    {
+      "key": "LOCATION_AMBROSIA_GRAIN_SUPPLY_NAME",
+      "name": "Ambrosia Grain Supply"
+    },
+    {
+      "key": "LOCATION_AMBROSIA_RACEWAY_NAME",
+      "name": "Ambrosia Raceway"
+    },
+    {
+      "key": "LOCATION_AMBROSIA_TRACTOR_NAME",
+      "name": "Ambrosia Tractor"
+    },
+    {
+      "key": "LOCATION_AMERICAN_BEAUTY_NAME",
+      "name": "American Beauty"
+    },
+    {
+      "key": "LOCATION_AMMUNATION_CHUCKSTACKLE_NAME",
+      "name": "Ammunation Chuckstackle"
+    },
+    {
+      "key": "LOCATION_ANDERSON_MURPHY_NAME",
+      "name": "Anderson Murphy"
+    },
+    {
+      "key": "LOCATION_ANGLERS_RETREAT_NAME",
+      "name": "Anglers Retreat"
+    },
+    {
+      "key": "LOCATION_ANNABELLE_HOTEL_NAME",
+      "name": "Annabelle Hotel"
+    },
+    {
+      "key": "LOCATION_ANTIQUI_TEASE_NAME",
+      "name": "Antiqui Tease"
+    },
+    {
+      "key": "LOCATION_ANTONIO_NAME",
+      "name": "Antonio"
+    },
+    {
+      "key": "LOCATION_APARTMENT_LAUNDROMAT_NAME",
+      "name": "Apartment Laundromat"
+    },
+    {
+      "key": "LOCATION_APOLLO_AGGREGATES_NAME",
+      "name": "Apollo Aggregates"
+    },
+    {
+      "key": "LOCATION_AQUA_STADIUM_NAME",
+      "name": "Aqua Stadium"
+    },
+    {
+      "key": "LOCATION_ARALIA_COURT_NAME",
+      "name": "Aralia Court"
+    },
+    {
+      "key": "LOCATION_ARCADIA_TOWERS_NAME",
+      "name": "Arcadia Towers"
+    },
+    {
+      "key": "LOCATION_ARCHEZ_FOOTWEAR_NAME",
+      "name": "Archez Footwear"
+    },
+    {
+      "key": "LOCATION_ARCHIPELAGO_APARTMENTS_NAME",
+      "name": "Archipelago Apartments"
+    },
+    {
+      "key": "LOCATION_ARDLER_HOUSE_NAME",
+      "name": "Ardler House"
+    },
+    {
+      "key": "LOCATION_ARMAS_IMPRENTA_NAME",
+      "name": "Armas Imprenta"
+    },
+    {
+      "key": "LOCATION_ARROWGASOLINE_NAME",
+      "name": "Arrowgasoline"
+    },
+    {
+      "key": "LOCATION_ART_ALICE_NAME",
+      "name": "Art Alice"
+    },
+    {
+      "key": "LOCATION_ASIANFUSION_NAME",
+      "name": "Asianfusion"
+    },
+    {
+      "key": "LOCATION_ATHLETES_SPORTINGGOODS_NAME",
+      "name": "Athletes Sportinggoods"
+    },
+    {
+      "key": "LOCATION_ATLANTIDE_NAME",
+      "name": "Atlantide"
+    },
+    {
+      "key": "LOCATION_AUGIES_NAME",
+      "name": "Augies"
+    },
+    {
+      "key": "LOCATION_AUGUSTLAMAR_NAME",
+      "name": "Augustlamar"
+    },
+    {
+      "key": "LOCATION_AUNTZOLAS_SOULFOOD_NAME",
+      "name": "Auntzolas Soulfood"
+    },
+    {
+      "key": "LOCATION_AURAL_EXPERT_NAME",
+      "name": "Aural Expert"
+    },
+    {
+      "key": "LOCATION_AURUM_CONDOMINIUMS_NAME",
+      "name": "Aurum Condominiums"
+    },
+    {
+      "key": "LOCATION_AUTOGRAPH_AVIATION_NAME",
+      "name": "Autograph Aviation"
+    },
+    {
+      "key": "LOCATION_AUTO_REPAIRCOLLISION_NAME",
+      "name": "Auto Repaircollision"
+    },
+    {
+      "key": "LOCATION_AU_COURANT_NAME",
+      "name": "Au Courant"
+    },
+    {
+      "key": "LOCATION_AVERY_ALLEN_CO_NAME",
+      "name": "Avery Allen Co"
+    },
+    {
+      "key": "LOCATION_AVERY_PAWN_NAME",
+      "name": "Avery Pawn"
+    },
+    {
+      "key": "LOCATION_AYOKA_JEWELERS_NAME",
+      "name": "Ayoka Jewelers"
+    },
+    {
+      "key": "LOCATION_A_BETTER_YOU_NAME",
+      "name": "A Better You"
+    },
+    {
+      "key": "LOCATION_BACKYARD_WRESTLING_NAME",
+      "name": "Backyard Wrestling"
+    },
+    {
+      "key": "LOCATION_BADGER_DATA_NAME",
+      "name": "Badger Data"
+    },
+    {
+      "key": "LOCATION_BADGER_RD_OFFICE_NAME",
+      "name": "Badger Rd Office"
+    },
+    {
+      "key": "LOCATION_BAKEBITE_BAKERY_NAME",
+      "name": "Bakebite Bakery"
+    },
+    {
+      "key": "LOCATION_BAKERSRACK_NAME",
+      "name": "Bakersrack"
+    },
+    {
+      "key": "LOCATION_BAKUNAWA_NAME",
+      "name": "Bakunawa"
+    },
+    {
+      "key": "LOCATION_BAM1_CONDOMINIUMS_NAME",
+      "name": "Bam1 Condominiums"
+    },
+    {
+      "key": "LOCATION_BANDSTAND_NAME",
+      "name": "Bandstand"
+    },
+    {
+      "key": "LOCATION_BANNER_HOTEL_SPA_NAME",
+      "name": "Banner Hotel Spa"
+    },
+    {
+      "key": "LOCATION_BAREBACKBBQ_NAME",
+      "name": "Barebackbbq"
+    },
+    {
+      "key": "LOCATION_BARGAINWORLD_NAME",
+      "name": "Bargainworld"
+    },
+    {
+      "key": "LOCATION_BARNACLE_BEAUTIES_NAME",
+      "name": "Barnacle Beauties"
+    },
+    {
+      "key": "LOCATION_BARRAGE_GUN_SUPPLY_NAME",
+      "name": "Barrage Gun Supply"
+    },
+    {
+      "key": "LOCATION_BASICA_LIVING_NAME",
+      "name": "Basica Living"
+    },
+    {
+      "key": "LOCATION_BASIX_NAME",
+      "name": "Basix"
+    },
+    {
+      "key": "LOCATION_BATTEN_DELMAR_NAME",
+      "name": "Batten Delmar"
+    },
+    {
+      "key": "LOCATION_BATTEN_ILAYDA_NAME",
+      "name": "Batten Ilayda"
+    },
+    {
+      "key": "LOCATION_BAWSAQ_NAME",
+      "name": "Bawsaq"
+    },
+    {
+      "key": "LOCATION_BAYOU_GIFTS_NAME",
+      "name": "Bayou Gifts"
+    },
+    {
+      "key": "LOCATION_BAYOU_NAME",
+      "name": "Bayou"
+    },
+    {
+      "key": "LOCATION_BAYSIDE_APARTMENTS_NAME",
+      "name": "Bayside Apartments"
+    },
+    {
+      "key": "LOCATION_BAYSIDE_FASHION_NAME",
+      "name": "Bayside Fashion"
+    },
+    {
+      "key": "LOCATION_BAYSIDE_LOFTS_CONDOMINIUM_NAME",
+      "name": "Bayside Lofts Condominium"
+    },
+    {
+      "key": "LOCATION_BBQKIOSK1_NAME",
+      "name": "Bbqkiosk1"
+    },
+    {
+      "key": "LOCATION_BBQKIOSK2_NAME",
+      "name": "Bbqkiosk2"
+    },
+    {
+      "key": "LOCATION_BEACH_PLEASE_NAME",
+      "name": "Beach Please"
+    },
+    {
+      "key": "LOCATION_BEACH_ROSE_APARTMENTS_NAME",
+      "name": "Beach Rose Apartments"
+    },
+    {
+      "key": "LOCATION_BEANMACHINE_NAME",
+      "name": "Beanmachine"
+    },
+    {
+      "key": "LOCATION_BELLISSIMA_HAIRSALON_NAME",
+      "name": "Bellissima Hairsalon"
+    },
+    {
+      "key": "LOCATION_BELVILLE_STRIPMALL_NAME",
+      "name": "Belville Stripmall"
+    },
+    {
+      "key": "LOCATION_BENSON_VACATION_RENTALS_NAME",
+      "name": "Benson Vacation Rentals"
+    },
+    {
+      "key": "LOCATION_BESTPRICED_ELECTRICAL_NAME",
+      "name": "Bestpriced Electrical"
+    },
+    {
+      "key": "LOCATION_BETA_AUDIO_ELECTRONICS_NAME",
+      "name": "Beta Audio Electronics"
+    },
+    {
+      "key": "LOCATION_BIENVENIDOS_MINIMARKET_NAME",
+      "name": "Bienvenidos Minimarket"
+    },
+    {
+      "key": "LOCATION_BIFFS_GUNSUPPLY_NAME",
+      "name": "Biffs Gunsupply"
+    },
+    {
+      "key": "LOCATION_BIGHOUSE_STORAGE_NAME",
+      "name": "Bighouse Storage"
+    },
+    {
+      "key": "LOCATION_BIGJOESAUTO_NAME",
+      "name": "Bigjoesauto"
+    },
+    {
+      "key": "LOCATION_BIGSHOTS_NAME",
+      "name": "Bigshots"
+    },
+    {
+      "key": "LOCATION_BIG_DAY_MOTEL_NAME",
+      "name": "Big Day Motel"
+    },
+    {
+      "key": "LOCATION_BILLES_KEYLENTOGIFT_NAME",
+      "name": "Billes Keylentogift"
+    },
+    {
+      "key": "LOCATION_BIMYOU_NAME",
+      "name": "Bimyou"
+    },
+    {
+      "key": "LOCATION_BLACKBEAR_CAFE_NAME",
+      "name": "Blackbear Cafe"
+    },
+    {
+      "key": "LOCATION_BLACKEAGLE_NAME",
+      "name": "Blackeagle"
+    },
+    {
+      "key": "LOCATION_BLACKEAGLE_WAREHOUSE_NAME",
+      "name": "Blackeagle Warehouse"
+    },
+    {
+      "key": "LOCATION_BLACKSPOT_TATTOO_NAME",
+      "name": "Blackspot Tattoo"
+    },
+    {
+      "key": "LOCATION_BLAGUEURS_NAME",
+      "name": "Blagueurs"
+    },
+    {
+      "key": "LOCATION_BLANC_GIROUX_NAME",
+      "name": "Blanc Giroux"
+    },
+    {
+      "key": "LOCATION_BLENDHOUSE_NAME",
+      "name": "Blendhouse"
+    },
+    {
+      "key": "LOCATION_BLESSED_FOODMARKET_NAME",
+      "name": "Blessed Foodmarket"
+    },
+    {
+      "key": "LOCATION_BLOODSUGARTATTOO_NAME",
+      "name": "Bloodsugartattoo"
+    },
+    {
+      "key": "LOCATION_BLUEHAMLET_NAME",
+      "name": "Bluehamlet"
+    },
+    {
+      "key": "LOCATION_BLUELOBSTER_NAME",
+      "name": "Bluelobster"
+    },
+    {
+      "key": "LOCATION_BLUEPEARL_NAME",
+      "name": "Bluepearl"
+    },
+    {
+      "key": "LOCATION_BOARDWALK_HOTEL_NAME",
+      "name": "Boardwalk Hotel"
+    },
+    {
+      "key": "LOCATION_BOATHOUSE_NAME",
+      "name": "Boathouse"
+    },
+    {
+      "key": "LOCATION_BONEYARDTATTOO_NAME",
+      "name": "Boneyardtattoo"
+    },
+    {
+      "key": "LOCATION_BOONE_SPEEDWAY_NAME",
+      "name": "Boone Speedway"
+    },
+    {
+      "key": "LOCATION_BOROUGH_NAME",
+      "name": "Borough"
+    },
+    {
+      "key": "LOCATION_BOUNTY_PLAZA_MALL_NAME",
+      "name": "Bounty Plaza Mall"
+    },
+    {
+      "key": "LOCATION_BRAWLS_NAME",
+      "name": "Brawls"
+    },
+    {
+      "key": "LOCATION_BRAZZAVILLE_NAME",
+      "name": "Brazzaville"
+    },
+    {
+      "key": "LOCATION_BREAKWATER_BOATYARD_NAME",
+      "name": "Breakwater Boatyard"
+    },
+    {
+      "key": "LOCATION_BREAK_INN_NAME",
+      "name": "Break Inn"
+    },
+    {
+      "key": "LOCATION_BREWTIFUL_COFFEE_NAME",
+      "name": "Brewtiful Coffee"
+    },
+    {
+      "key": "LOCATION_BRIANS_BOATWORKS_NAME",
+      "name": "Brians Boatworks"
+    },
+    {
+      "key": "LOCATION_BRIDGE_CONTROL_NAME",
+      "name": "Bridge Control"
+    },
+    {
+      "key": "LOCATION_BRILLIANT_CUTS_NAME",
+      "name": "Brilliant Cuts"
+    },
+    {
+      "key": "LOCATION_BROCKS_ANTIQUES_NAME",
+      "name": "Brocks Antiques"
+    },
+    {
+      "key": "LOCATION_BROKENOAK_RANCH_NAME",
+      "name": "Brokenoak Ranch"
+    },
+    {
+      "key": "LOCATION_BROOKS_BOATWORKS_NAME",
+      "name": "Brooks Boatworks"
+    },
+    {
+      "key": "LOCATION_BRUISED_BONES_NAME",
+      "name": "Bruised Bones"
+    },
+    {
+      "key": "LOCATION_BUBBLE_LOUNGE_NAME",
+      "name": "Bubble Lounge"
+    },
+    {
+      "key": "LOCATION_BUCKS_PAWN_NAME",
+      "name": "Bucks Pawn"
+    },
+    {
+      "key": "LOCATION_BUDDYS_AUTO_SCRAP_NAME",
+      "name": "Buddys Auto Scrap"
+    },
+    {
+      "key": "LOCATION_BUGNERS_GETAWAY_NAME",
+      "name": "Bugners Getaway"
+    },
+    {
+      "key": "LOCATION_BUMPGRIND_COFFEE_NAME",
+      "name": "Bumpgrind Coffee"
+    },
+    {
+      "key": "LOCATION_BUNCH_FARMS_NAME",
+      "name": "Bunch Farms"
+    },
+    {
+      "key": "LOCATION_BUREAU_DISEASECONTROL_NAME",
+      "name": "Bureau Diseasecontrol"
+    },
+    {
+      "key": "LOCATION_BURGERSHOT_COUNTER_NAME",
+      "name": "Burgershot Counter"
+    },
+    {
+      "key": "LOCATION_BURGERSHOT_NAME",
+      "name": "Burgershot"
+    },
+    {
+      "key": "LOCATION_CAFE_ORQUADEA_NAME",
+      "name": "Cafe Orquadea"
+    },
+    {
+      "key": "LOCATION_CALDER_HOUSE_NAME",
+      "name": "Calder House"
+    },
+    {
+      "key": "LOCATION_CALIBER_JEWELRY_NAME",
+      "name": "Caliber Jewelry"
+    },
+    {
+      "key": "LOCATION_CALIQUE_NAME",
+      "name": "Calique"
+    },
+    {
+      "key": "LOCATION_CALLUS_NAME",
+      "name": "Callus"
+    },
+    {
+      "key": "LOCATION_CALSHOUSE_NAME",
+      "name": "Calshouse"
+    },
+    {
+      "key": "LOCATION_CALYPSO_YACHT_NAME",
+      "name": "Calypso Yacht"
+    },
+    {
+      "key": "LOCATION_CAMINOS_ASSOCIATES_NAME",
+      "name": "Caminos Associates"
+    },
+    {
+      "key": "LOCATION_CAMP_MOONFLOWER_NAME",
+      "name": "Camp Moonflower"
+    },
+    {
+      "key": "LOCATION_CANE_GROCERY_NAME",
+      "name": "Cane Grocery"
+    },
+    {
+      "key": "LOCATION_CAPPO_APPLIANCES_NAME",
+      "name": "Cappo Appliances"
+    },
+    {
+      "key": "LOCATION_CAPRIS_CORKEDWINES_NAME",
+      "name": "Capris Corkedwines"
+    },
+    {
+      "key": "LOCATION_CAPRI_AMERICANMUSCLEGARAGE_NAME",
+      "name": "Capri Americanmusclegarage"
+    },
+    {
+      "key": "LOCATION_CAPRI_COUNTRYCLUB_NAME",
+      "name": "Capri Countryclub"
+    },
+    {
+      "key": "LOCATION_CAPRI_MEDICAL_NAME",
+      "name": "Capri Medical"
+    },
+    {
+      "key": "LOCATION_CAPTAINSCABIN_NAME",
+      "name": "Captainscabin"
+    },
+    {
+      "key": "LOCATION_CAPTAINSPIER_NAME",
+      "name": "Captainspier"
+    },
+    {
+      "key": "LOCATION_CARIBBEAN_CUISINE_NAME",
+      "name": "Caribbean Cuisine"
+    },
+    {
+      "key": "LOCATION_CARLASPANTRY_NAME",
+      "name": "Carlaspantry"
+    },
+    {
+      "key": "LOCATION_CAROLINESTARLING_BARBER_NAME",
+      "name": "Carolinestarling Barber"
+    },
+    {
+      "key": "LOCATION_CARTER_MINING_CO_NAME",
+      "name": "Carter Mining Co"
+    },
+    {
+      "key": "LOCATION_CARUSO_QUAY_NAME",
+      "name": "Caruso Quay"
+    },
+    {
+      "key": "LOCATION_CAR_SHOWROOM_NAME",
+      "name": "Car Showroom"
+    },
+    {
+      "key": "LOCATION_CASA_DE_EMPENO_NAME",
+      "name": "Casa De Empeno"
+    },
+    {
+      "key": "LOCATION_CASHFLOW_LOANS_NAME",
+      "name": "Cashflow Loans"
+    },
+    {
+      "key": "LOCATION_CBA_INDEPENDENT_NAME",
+      "name": "Cba Independent"
+    },
+    {
+      "key": "LOCATION_CECILIAS_MANSION_NAME",
+      "name": "Cecilias Mansion"
+    },
+    {
+      "key": "LOCATION_CELLERICA_EMPOWERMENT_CENTER_NAME",
+      "name": "Cellerica Empowerment Center"
+    },
+    {
+      "key": "LOCATION_CELL_PHONE_ZONE_NAME",
+      "name": "Cell Phone Zone"
+    },
+    {
+      "key": "LOCATION_CELL_TOWER_NAME",
+      "name": "Cell Tower"
+    },
+    {
+      "key": "LOCATION_CENTRO_SHOPPING_MALL_NAME",
+      "name": "Centro Shopping Mall"
+    },
+    {
+      "key": "LOCATION_CHACEYS_COUNTER_NAME",
+      "name": "Chaceys Counter"
+    },
+    {
+      "key": "LOCATION_CHACEYS_NAME",
+      "name": "Chaceys"
+    },
+    {
+      "key": "LOCATION_CHANGTHAI_SUSHI_NAME",
+      "name": "Changthai Sushi"
+    },
+    {
+      "key": "LOCATION_CHARIOT_HOTEL_NAME",
+      "name": "Chariot Hotel"
+    },
+    {
+      "key": "LOCATION_CHARLESTON_HOTEL_NAME",
+      "name": "Charleston Hotel"
+    },
+    {
+      "key": "LOCATION_CHATFIELD_STORAGE_NAME",
+      "name": "Chatfield Storage"
+    },
+    {
+      "key": "LOCATION_CHEZLOVELIE_RESTAURANT_NAME",
+      "name": "Chezlovelie Restaurant"
+    },
+    {
+      "key": "LOCATION_CHIDO_NAME",
+      "name": "Chido"
+    },
+    {
+      "key": "LOCATION_CHO_APPLIANCES_NAME",
+      "name": "Cho Appliances"
+    },
+    {
+      "key": "LOCATION_CHUCKMARINA_NAME",
+      "name": "Chuckmarina"
+    },
+    {
+      "key": "LOCATION_CHUCKS_RECYCLING_NAME",
+      "name": "Chucks Recycling"
+    },
+    {
+      "key": "LOCATION_CIPHER_MALL_NAME",
+      "name": "Cipher Mall"
+    },
+    {
+      "key": "LOCATION_CIRCLES_OF_HELL_HOUSE_NAME",
+      "name": "Circles Of Hell House"
+    },
+    {
+      "key": "LOCATION_CIRQUECUISINE_NAME",
+      "name": "Cirquecuisine"
+    },
+    {
+      "key": "LOCATION_CITY_OF_VICE_FIRE_RESCUE_STATION_NO09_NAME",
+      "name": "City Of Vice Fire Rescue Station No09"
+    },
+    {
+      "key": "LOCATION_CLEO_NAME",
+      "name": "Cleo"
+    },
+    {
+      "key": "LOCATION_CLIMACO_WEATHER_NAME",
+      "name": "Climaco Weather"
+    },
+    {
+      "key": "LOCATION_CLIPFADE_NAME",
+      "name": "Clipfade"
+    },
+    {
+      "key": "LOCATION_COASTALSCOOTERS_NAME",
+      "name": "Coastalscooters"
+    },
+    {
+      "key": "LOCATION_COASTALSOUVENIRS_NAME",
+      "name": "Coastalsouvenirs"
+    },
+    {
+      "key": "LOCATION_COCOVIE_NAME",
+      "name": "Cocovie"
+    },
+    {
+      "key": "LOCATION_COMPASSMARINE_NAME",
+      "name": "Compassmarine"
+    },
+    {
+      "key": "LOCATION_COMPLETETOOLS_NAME",
+      "name": "Completetools"
+    },
+    {
+      "key": "LOCATION_CONCHKING_NAME",
+      "name": "Conchking"
+    },
+    {
+      "key": "LOCATION_CONDATIS_NAME",
+      "name": "Condatis"
+    },
+    {
+      "key": "LOCATION_CONDOMINIUM_NAME",
+      "name": "Condominium"
+    },
+    {
+      "key": "LOCATION_CONSTRUCTIONSITE_NAME",
+      "name": "Constructionsite"
+    },
+    {
+      "key": "LOCATION_CONTINENTAL_HAIR_NAME",
+      "name": "Continental Hair"
+    },
+    {
+      "key": "LOCATION_COOPERSCOTT_SHIPPING_NAME",
+      "name": "Cooperscott Shipping"
+    },
+    {
+      "key": "LOCATION_COOPERSONS_SHIPPING_NAME",
+      "name": "Coopersons Shipping"
+    },
+    {
+      "key": "LOCATION_CORIOLIS_VICECITY_NAME",
+      "name": "Coriolis Vicecity"
+    },
+    {
+      "key": "LOCATION_CORKED_WINEBANK_NAME",
+      "name": "Corked Winebank"
+    },
+    {
+      "key": "LOCATION_COSPACE_NAME",
+      "name": "Cospace"
+    },
+    {
+      "key": "LOCATION_COUGARS_CAVE_NAME",
+      "name": "Cougars Cave"
+    },
+    {
+      "key": "LOCATION_COVGARI_NAME",
+      "name": "Covgari"
+    },
+    {
+      "key": "LOCATION_COWLING_MARINEFABRICATION_NAME",
+      "name": "Cowling Marinefabrication"
+    },
+    {
+      "key": "LOCATION_CRAFTSOFTHESEA_NAME",
+      "name": "Craftsofthesea"
+    },
+    {
+      "key": "LOCATION_CRASTENBURG_NAME",
+      "name": "Crastenburg"
+    },
+    {
+      "key": "LOCATION_CRAWMAMA_NAME",
+      "name": "Crawmama"
+    },
+    {
+      "key": "LOCATION_CREATIVE_MARKET_NAME",
+      "name": "Creative Market"
+    },
+    {
+      "key": "LOCATION_CREEKING_PINE_NAME",
+      "name": "Creeking Pine"
+    },
+    {
+      "key": "LOCATION_CRESPI_NAME",
+      "name": "Crespi"
+    },
+    {
+      "key": "LOCATION_CRIMSON_PALMS_CONDOMINIUMS_NAME",
+      "name": "Crimson Palms Condominiums"
+    },
+    {
+      "key": "LOCATION_CROSSMYHEART_NAME",
+      "name": "Crossmyheart"
+    },
+    {
+      "key": "LOCATION_CROSSROAD_PARK_MINIMALL_NAME",
+      "name": "Crossroad Park Minimall"
+    },
+    {
+      "key": "LOCATION_CROSSTOWN_CUTZ_NAME",
+      "name": "Crosstown Cutz"
+    },
+    {
+      "key": "LOCATION_CROWEX_NAME",
+      "name": "Crowex"
+    },
+    {
+      "key": "LOCATION_CULTURE_SKATEBOARDING_NAME",
+      "name": "Culture Skateboarding"
+    },
+    {
+      "key": "LOCATION_DALES_SHOPWELL_NAME",
+      "name": "Dales Shopwell"
+    },
+    {
+      "key": "LOCATION_DAM_NAME",
+      "name": "Dam"
+    },
+    {
+      "key": "LOCATION_DANKWORTH_SONS_NAME",
+      "name": "Dankworth Sons"
+    },
+    {
+      "key": "LOCATION_DAVES_PITSTOP_NAME",
+      "name": "Daves Pitstop"
+    },
+    {
+      "key": "LOCATION_DAVEYS_BAIT_NAME",
+      "name": "Daveys Bait"
+    },
+    {
+      "key": "LOCATION_DAWGHOUSE_TATTOO_NAME",
+      "name": "Dawghouse Tattoo"
+    },
+    {
+      "key": "LOCATION_DEANTAYLOR_ASSOCIATES_NAME",
+      "name": "Deantaylor Associates"
+    },
+    {
+      "key": "LOCATION_DECOR_PLAZA_NAME",
+      "name": "Decor Plaza"
+    },
+    {
+      "key": "LOCATION_DEEPSEADIST_NAME",
+      "name": "Deepseadist"
+    },
+    {
+      "key": "LOCATION_DEFEETED_NAME",
+      "name": "Defeeted"
+    },
+    {
+      "key": "LOCATION_DELFIN_MALL_NAME",
+      "name": "Delfin Mall"
+    },
+    {
+      "key": "LOCATION_DELGADOANDSONS_NAME",
+      "name": "Delgadoandsons"
+    },
+    {
+      "key": "LOCATION_DELIGHTSCLUB_NAME",
+      "name": "Delightsclub"
+    },
+    {
+      "key": "LOCATION_DELUGE_SWIMWEAR_NAME",
+      "name": "Deluge Swimwear"
+    },
+    {
+      "key": "LOCATION_DEPARTMENTCORRECTIONS_WAREHOUSE_NAME",
+      "name": "Departmentcorrections Warehouse"
+    },
+    {
+      "key": "LOCATION_DESTROYED_WAREHOUSE_NAME",
+      "name": "Destroyed Warehouse"
+    },
+    {
+      "key": "LOCATION_DIABLO_ROOFING_NAME",
+      "name": "Diablo Roofing"
+    },
+    {
+      "key": "LOCATION_DIRT_MERCHANTS_NAME",
+      "name": "Dirt Merchants"
+    },
+    {
+      "key": "LOCATION_DISCOUNT_LIQUORS_NAME",
+      "name": "Discount Liquors"
+    },
+    {
+      "key": "LOCATION_DIVE_SUPPLIES_NAME",
+      "name": "Dive Supplies"
+    },
+    {
+      "key": "LOCATION_DLL_NAME",
+      "name": "Dll"
+    },
+    {
+      "key": "LOCATION_DOCK_COAL_CO_NAME",
+      "name": "Dock Coal Co"
+    },
+    {
+      "key": "LOCATION_DOCK_OF_THE_BAY_CONDOMINIUMS_NAME",
+      "name": "Dock Of The Bay Condominiums"
+    },
+    {
+      "key": "LOCATION_DOCK_SECURITY_OFFICE_NAME",
+      "name": "Dock Security Office"
+    },
+    {
+      "key": "LOCATION_DOIGT_DOR_NAME",
+      "name": "Doigt Dor"
+    },
+    {
+      "key": "LOCATION_DOLLAR_BARBER_NAME",
+      "name": "Dollar Barber"
+    },
+    {
+      "key": "LOCATION_DOLOSCARRENTAL_NAME",
+      "name": "Doloscarrental"
+    },
+    {
+      "key": "LOCATION_DOMESTIC_TIMBERS_NAME",
+      "name": "Domestic Timbers"
+    },
+    {
+      "key": "LOCATION_DOME_DEPOT_NAME",
+      "name": "Dome Depot"
+    },
+    {
+      "key": "LOCATION_DOMINIONINK_NAME",
+      "name": "Dominionink"
+    },
+    {
+      "key": "LOCATION_DONNIESREPAIR_NAME",
+      "name": "Donniesrepair"
+    },
+    {
+      "key": "LOCATION_DONOVANBANKS_JEWELRY_NAME",
+      "name": "Donovanbanks Jewelry"
+    },
+    {
+      "key": "LOCATION_DORADO_PAWN_NAME",
+      "name": "Dorado Pawn"
+    },
+    {
+      "key": "LOCATION_DOWNTIME_CAFE_NAME",
+      "name": "Downtime Cafe"
+    },
+    {
+      "key": "LOCATION_DOWNTOWNTATTOO_NAME",
+      "name": "Downtowntattoo"
+    },
+    {
+      "key": "LOCATION_DOWNTOWN_PAWN_NAME",
+      "name": "Downtown Pawn"
+    },
+    {
+      "key": "LOCATION_DOYLE_HOTEL_NAME",
+      "name": "Doyle Hotel"
+    },
+    {
+      "key": "LOCATION_DRFROOGAL_NAME",
+      "name": "Drfroogal"
+    },
+    {
+      "key": "LOCATION_DRIPDROPS_NAME",
+      "name": "Dripdrops"
+    },
+    {
+      "key": "LOCATION_DRISCOLL_TOWER_NAME",
+      "name": "Driscoll Tower"
+    },
+    {
+      "key": "LOCATION_DRUTHERS_STATE_BANK_NAME",
+      "name": "Druthers State Bank"
+    },
+    {
+      "key": "LOCATION_DTHDEPOT_NAME",
+      "name": "Dthdepot"
+    },
+    {
+      "key": "LOCATION_DUNKS_BALLERBAR_NAME",
+      "name": "Dunks Ballerbar"
+    },
+    {
+      "key": "LOCATION_DUTCHCOURAGE_NAME",
+      "name": "Dutchcourage"
+    },
+    {
+      "key": "LOCATION_DYNAMIX_FITNESS_NAME",
+      "name": "Dynamix Fitness"
+    },
+    {
+      "key": "LOCATION_EAGERBEAVER_NAME",
+      "name": "Eagerbeaver"
+    },
+    {
+      "key": "LOCATION_EASYELECTRONICS_NAME",
+      "name": "Easyelectronics"
+    },
+    {
+      "key": "LOCATION_EASY_INN_NAME",
+      "name": "Easy Inn"
+    },
+    {
+      "key": "LOCATION_EBERSTARK_INN_NAME",
+      "name": "Eberstark Inn"
+    },
+    {
+      "key": "LOCATION_ECOBOX_NAME",
+      "name": "Ecobox"
+    },
+    {
+      "key": "LOCATION_EC_LAIHAMA_NAME",
+      "name": "Ec Laihama"
+    },
+    {
+      "key": "LOCATION_EDIN99_DOLLARSTORE_NAME",
+      "name": "Edin99 Dollarstore"
+    },
+    {
+      "key": "LOCATION_EFFLUVIA_NAME",
+      "name": "Effluvia"
+    },
+    {
+      "key": "LOCATION_ELECTRIC_BLVD_NAME",
+      "name": "Electric Blvd"
+    },
+    {
+      "key": "LOCATION_ELECTRIC_FANG_NAME",
+      "name": "Electric Fang"
+    },
+    {
+      "key": "LOCATION_ELECTRONICK_NAME",
+      "name": "Electronick"
+    },
+    {
+      "key": "LOCATION_ELMROW_TREATMENTCENTER_NAME",
+      "name": "Elmrow Treatmentcenter"
+    },
+    {
+      "key": "LOCATION_ELWOOD_LEWIS_VILLAGE_MALL_NAME",
+      "name": "Elwood Lewis Village Mall"
+    },
+    {
+      "key": "LOCATION_EL_LADO_SOLEADO_NAME",
+      "name": "El Lado Soleado"
+    },
+    {
+      "key": "LOCATION_EL_XOLO_NAME",
+      "name": "El Xolo"
+    },
+    {
+      "key": "LOCATION_EL_ZUNZUN_NAME",
+      "name": "El Zunzun"
+    },
+    {
+      "key": "LOCATION_EMERALD_NAME",
+      "name": "Emerald"
+    },
+    {
+      "key": "LOCATION_EMERALD_SPRINGS_COUNTRY_STORE_NAME",
+      "name": "Emerald Springs Country Store"
+    },
+    {
+      "key": "LOCATION_EMERALD_SWEETS_NAME",
+      "name": "Emerald Sweets"
+    },
+    {
+      "key": "LOCATION_EMILIOS_AUTO_NAME",
+      "name": "Emilios Auto"
+    },
+    {
+      "key": "LOCATION_EMPOWERED_ELECTRONICS_NAME",
+      "name": "Empowered Electronics"
+    },
+    {
+      "key": "LOCATION_ENCANTO_BARANDGRILL_NAME",
+      "name": "Encanto Barandgrill"
+    },
+    {
+      "key": "LOCATION_ENDZONE_NAME",
+      "name": "Endzone"
+    },
+    {
+      "key": "LOCATION_ERIS_NAME",
+      "name": "Eris"
+    },
+    {
+      "key": "LOCATION_ERNESTOS_PAWNSHOP_NAME",
+      "name": "Ernestos Pawnshop"
+    },
+    {
+      "key": "LOCATION_ETERNITY_APARTMENTS_NAME",
+      "name": "Eternity Apartments"
+    },
+    {
+      "key": "LOCATION_EUROFORM_AUTO_NAME",
+      "name": "Euroform Auto"
+    },
+    {
+      "key": "LOCATION_EVATT_LANDSCAPING_NAME",
+      "name": "Evatt Landscaping"
+    },
+    {
+      "key": "LOCATION_EVELINANDREWS_ANTIQUES_NAME",
+      "name": "Evelinandrews Antiques"
+    },
+    {
+      "key": "LOCATION_EVERFREE_NAME",
+      "name": "Everfree"
+    },
+    {
+      "key": "LOCATION_EVERGREEN_CABIN_NAME",
+      "name": "Evergreen Cabin"
+    },
+    {
+      "key": "LOCATION_EVERGREEN_MALL_WANING_SANDS_NAME",
+      "name": "Evergreen Mall Waning Sands"
+    },
+    {
+      "key": "LOCATION_EVOKE_NAME",
+      "name": "Evoke"
+    },
+    {
+      "key": "LOCATION_EXCELSIOR_PLAZA_NAME",
+      "name": "Excelsior Plaza"
+    },
+    {
+      "key": "LOCATION_EXCHANGE_TOWERS_SOUTH_NAME",
+      "name": "Exchange Towers South"
+    },
+    {
+      "key": "LOCATION_FABIOLAS_SALON_NAME",
+      "name": "Fabiolas Salon"
+    },
+    {
+      "key": "LOCATION_FARMACIA_TUSALUD_NAME",
+      "name": "Farmacia Tusalud"
+    },
+    {
+      "key": "LOCATION_FARMFIX_FARM_EQUIPMENT_HAULAGE_REPAIR_NAME",
+      "name": "Farmfix Farm Equipment Haulage Repair"
+    },
+    {
+      "key": "LOCATION_FASTCASH_NAME",
+      "name": "Fastcash"
+    },
+    {
+      "key": "LOCATION_FATESBREW_NAME",
+      "name": "Fatesbrew"
+    },
+    {
+      "key": "LOCATION_FATHER_SCRUMPYS_RED_APPLE_ORCHARD_NAME",
+      "name": "Father Scrumpys Red Apple Orchard"
+    },
+    {
+      "key": "LOCATION_FENESTRA_PLAZA_NAME",
+      "name": "Fenestra Plaza"
+    },
+    {
+      "key": "LOCATION_FERRUCCIO_TUCCI_NAME",
+      "name": "Ferruccio Tucci"
+    },
+    {
+      "key": "LOCATION_FIRCROFT_CAPITAL_NAME",
+      "name": "Fircroft Capital"
+    },
+    {
+      "key": "LOCATION_FIREWATCH_TOWER_NAME",
+      "name": "Firewatch Tower"
+    },
+    {
+      "key": "LOCATION_FIRST_POINTE_NAME",
+      "name": "First Pointe"
+    },
+    {
+      "key": "LOCATION_FITZ_GERALD_NAME",
+      "name": "Fitz Gerald"
+    },
+    {
+      "key": "LOCATION_FLAM_NAME",
+      "name": "Flam"
+    },
+    {
+      "key": "LOCATION_FLEECABANK_NAME",
+      "name": "Fleecabank"
+    },
+    {
+      "key": "LOCATION_FLIPFLOPHOUSE_NAME",
+      "name": "Flipflophouse"
+    },
+    {
+      "key": "LOCATION_FLOOR_12_NAME",
+      "name": "Floor 12"
+    },
+    {
+      "key": "LOCATION_FLOOR_7_NAME",
+      "name": "Floor 7"
+    },
+    {
+      "key": "LOCATION_FLORENCE_CO_NAME",
+      "name": "Florence Co"
+    },
+    {
+      "key": "LOCATION_FLYING_WHALE_SEAPLANE_ADVENTURES_NAME",
+      "name": "Flying Whale Seaplane Adventures"
+    },
+    {
+      "key": "LOCATION_FOOD_COURT_NAME",
+      "name": "Food Court"
+    },
+    {
+      "key": "LOCATION_FORBESMARINE_UNIT4_NAME",
+      "name": "Forbesmarine Unit4"
+    },
+    {
+      "key": "LOCATION_FOREST_FERN_CABIN_NAME",
+      "name": "Forest Fern Cabin"
+    },
+    {
+      "key": "LOCATION_FRANKS_FREIGHT_NAME",
+      "name": "Franks Freight"
+    },
+    {
+      "key": "LOCATION_FRANKS_WAFFLES_NAME",
+      "name": "Franks Waffles"
+    },
+    {
+      "key": "LOCATION_FREDDIES_OUTLET_NAME",
+      "name": "Freddies Outlet"
+    },
+    {
+      "key": "LOCATION_FREEDOMTATTOO_NAME",
+      "name": "Freedomtattoo"
+    },
+    {
+      "key": "LOCATION_FRESCO_NAME",
+      "name": "Fresco"
+    },
+    {
+      "key": "LOCATION_FRESHLITE_NAME",
+      "name": "Freshlite"
+    },
+    {
+      "key": "LOCATION_FRUITOUTLET_NAME",
+      "name": "Fruitoutlet"
+    },
+    {
+      "key": "LOCATION_FUBAR_TATTOOS_NAME",
+      "name": "Fubar Tattoos"
+    },
+    {
+      "key": "LOCATION_FUPOAUTOPARTS_NAME",
+      "name": "Fupoautoparts"
+    },
+    {
+      "key": "LOCATION_GABRIELLA_NAME",
+      "name": "Gabriella"
+    },
+    {
+      "key": "LOCATION_GABRIELWEXLER_NAME",
+      "name": "Gabrielwexler"
+    },
+    {
+      "key": "LOCATION_GALAXY_MALL_OF_LEONIDA_NAME",
+      "name": "Galaxy Mall Of Leonida"
+    },
+    {
+      "key": "LOCATION_GALINA_BALLET_OPERA_HOUSE_NAME",
+      "name": "Galina Ballet Opera House"
+    },
+    {
+      "key": "LOCATION_GALLERY84_NAME",
+      "name": "Gallery84"
+    },
+    {
+      "key": "LOCATION_GAME_HORDE_NAME",
+      "name": "Game Horde"
+    },
+    {
+      "key": "LOCATION_GARAGE_NAME",
+      "name": "Garage"
+    },
+    {
+      "key": "LOCATION_GASMART_DELI_NAME",
+      "name": "Gasmart Deli"
+    },
+    {
+      "key": "LOCATION_GASOLINE_GENERAL_STORE_NAME",
+      "name": "Gasoline General Store"
+    },
+    {
+      "key": "LOCATION_GATORPLAZA_NAME",
+      "name": "Gatorplaza"
+    },
+    {
+      "key": "LOCATION_GATORSHACK_NAME",
+      "name": "Gatorshack"
+    },
+    {
+      "key": "LOCATION_GELDING_NAME",
+      "name": "Gelding"
+    },
+    {
+      "key": "LOCATION_GELLER_GEMSTONE_PLAZA_NAME",
+      "name": "Geller Gemstone Plaza"
+    },
+    {
+      "key": "LOCATION_GELLHORNCARWASH_NAME",
+      "name": "Gellhorncarwash"
+    },
+    {
+      "key": "LOCATION_GELLHORNOUTFITTERS_NAME",
+      "name": "Gellhornoutfitters"
+    },
+    {
+      "key": "LOCATION_GELLHORNRACEWAY_CARPARK_OFFICE_NAME",
+      "name": "Gellhornraceway Carpark Office"
+    },
+    {
+      "key": "LOCATION_GELLHORNRACEWAY_NAME",
+      "name": "Gellhornraceway"
+    },
+    {
+      "key": "LOCATION_GELLHORNRACEWAY_REPAIRGARAGE_NAME",
+      "name": "Gellhornraceway Repairgarage"
+    },
+    {
+      "key": "LOCATION_GELLHORN_DRIVE_IN_THEATRE_NAME",
+      "name": "Gellhorn Drive In Theatre"
+    },
+    {
+      "key": "LOCATION_GELLHORN_INTERNATIONAL_RACEWAY_CHANGING_ROOMS_REFRESHMENTS_NAME",
+      "name": "Gellhorn International Raceway Changing Rooms Refreshments"
+    },
+    {
+      "key": "LOCATION_GEMINITOWER_NAME",
+      "name": "Geminitower"
+    },
+    {
+      "key": "LOCATION_GENOACARGO_WAREHOUSE_NAME",
+      "name": "Genoacargo Warehouse"
+    },
+    {
+      "key": "LOCATION_GIBSONBROTHERS_COOPBANKING_NAME",
+      "name": "Gibsonbrothers Coopbanking"
+    },
+    {
+      "key": "LOCATION_GIFTS2GO_NAME",
+      "name": "Gifts2Go"
+    },
+    {
+      "key": "LOCATION_GIFTS_A_GOGO_NAME",
+      "name": "Gifts A Gogo"
+    },
+    {
+      "key": "LOCATION_GINOS_NITROGEN_ICECREAM_NAME",
+      "name": "Ginos Nitrogen Icecream"
+    },
+    {
+      "key": "LOCATION_GLAMIS_HOTEL_NAME",
+      "name": "Glamis Hotel"
+    },
+    {
+      "key": "LOCATION_GLAZED_CONFUSED_NAME",
+      "name": "Glazed Confused"
+    },
+    {
+      "key": "LOCATION_GLOBALOIL_HUCKS_PUMPNGO_NAME",
+      "name": "Globaloil Hucks Pumpngo"
+    },
+    {
+      "key": "LOCATION_GLOBEOIL_NAME",
+      "name": "Globeoil"
+    },
+    {
+      "key": "LOCATION_GLOBEOIL_RANDYSBIGGAS_NAME",
+      "name": "Globeoil Randysbiggas"
+    },
+    {
+      "key": "LOCATION_GLOBE_OIL_PELICANVALLEY_NAME",
+      "name": "Globe Oil Pelicanvalley"
+    },
+    {
+      "key": "LOCATION_GOINGSPARE_AUTOSHOP_NAME",
+      "name": "Goingspare Autoshop"
+    },
+    {
+      "key": "LOCATION_GOLDENSHINER_HARDWARE_NAME",
+      "name": "Goldenshiner Hardware"
+    },
+    {
+      "key": "LOCATION_GOLD_MINE_NAME",
+      "name": "Gold Mine"
+    },
+    {
+      "key": "LOCATION_GOLIATH_GLOBAL_NAME",
+      "name": "Goliath Global"
+    },
+    {
+      "key": "LOCATION_GOODEWILDE_NAME",
+      "name": "Goodewilde"
+    },
+    {
+      "key": "LOCATION_GOODPLAICE_NAME",
+      "name": "Goodplaice"
+    },
+    {
+      "key": "LOCATION_GOPOSTAL_NAME",
+      "name": "Gopostal"
+    },
+    {
+      "key": "LOCATION_GRAINOFTRUTH_NAME",
+      "name": "Grainoftruth"
+    },
+    {
+      "key": "LOCATION_GRANCALIDAD_BOATDETAILING_NAME",
+      "name": "Grancalidad Boatdetailing"
+    },
+    {
+      "key": "LOCATION_GRANDEUR_BOATREPAIR_NAME",
+      "name": "Grandeur Boatrepair"
+    },
+    {
+      "key": "LOCATION_GRAND_MAJESTIC_APARTHOTEL_NAME",
+      "name": "Grand Majestic Aparthotel"
+    },
+    {
+      "key": "LOCATION_GRAND_MAJESTIC_NAME",
+      "name": "Grand Majestic"
+    },
+    {
+      "key": "LOCATION_GRASSHOOK_TATTOO_NAME",
+      "name": "Grasshook Tattoo"
+    },
+    {
+      "key": "LOCATION_GRASSRIVERS_VISITORCENTRE_NAME",
+      "name": "Grassrivers Visitorcentre"
+    },
+    {
+      "key": "LOCATION_GRAYSON_MOTEL_NAME",
+      "name": "Grayson Motel"
+    },
+    {
+      "key": "LOCATION_GRAY_STORAGE_NAME",
+      "name": "Gray Storage"
+    },
+    {
+      "key": "LOCATION_GREENWOOD_TOWER_NAME",
+      "name": "Greenwood Tower"
+    },
+    {
+      "key": "LOCATION_GREYMATTER_NAME",
+      "name": "Greymatter"
+    },
+    {
+      "key": "LOCATION_GRIFFIN_SHOOTINGRANGE_NAME",
+      "name": "Griffin Shootingrange"
+    },
+    {
+      "key": "LOCATION_GRIMEFIGHTERS_RESTORATION_NAME",
+      "name": "Grimefighters Restoration"
+    },
+    {
+      "key": "LOCATION_GRUBBIES_NAME",
+      "name": "Grubbies"
+    },
+    {
+      "key": "LOCATION_GUNSAPLENTY_NAME",
+      "name": "Gunsaplenty"
+    },
+    {
+      "key": "LOCATION_HAIRBYCLAIR_NAME",
+      "name": "Hairbyclair"
+    },
+    {
+      "key": "LOCATION_HAMLET_CARWASH_NAME",
+      "name": "Hamlet Carwash"
+    },
+    {
+      "key": "LOCATION_HAMLET_INDUSTRIAL_STORAGE_NAME",
+      "name": "Hamlet Industrial Storage"
+    },
+    {
+      "key": "LOCATION_HAMLET_PAWN_NAME",
+      "name": "Hamlet Pawn"
+    },
+    {
+      "key": "LOCATION_HAMLET_PHARMACY_NAME",
+      "name": "Hamlet Pharmacy"
+    },
+    {
+      "key": "LOCATION_HAMLET_POLICEDEPT_NAME",
+      "name": "Hamlet Policedept"
+    },
+    {
+      "key": "LOCATION_HAMLET_SHOPPING_PLAZA_NAME",
+      "name": "Hamlet Shopping Plaza"
+    },
+    {
+      "key": "LOCATION_HAMLET_THRIFT_NAME",
+      "name": "Hamlet Thrift"
+    },
+    {
+      "key": "LOCATION_HANKS_WAFFLES_NAME",
+      "name": "Hanks Waffles"
+    },
+    {
+      "key": "LOCATION_HANSONAVIATION_NAME",
+      "name": "Hansonaviation"
+    },
+    {
+      "key": "LOCATION_HARGROVE_BOATYARDOFFICE_NAME",
+      "name": "Hargrove Boatyardoffice"
+    },
+    {
+      "key": "LOCATION_HARPERPSYCHIATRY_NAME",
+      "name": "Harperpsychiatry"
+    },
+    {
+      "key": "LOCATION_HARPERSIMMONS_LEGAL_NAME",
+      "name": "Harpersimmons Legal"
+    },
+    {
+      "key": "LOCATION_HARPER_APARTMENTS_NAME",
+      "name": "Harper Apartments"
+    },
+    {
+      "key": "LOCATION_HARRELSON_BUILDING_NAME",
+      "name": "Harrelson Building"
+    },
+    {
+      "key": "LOCATION_HARRISON_HARBOR_NAME",
+      "name": "Harrison Harbor"
+    },
+    {
+      "key": "LOCATION_HATHAWAY_APARTMENTS_OCEAN_BEACH_NAME",
+      "name": "Hathaway Apartments Ocean Beach"
+    },
+    {
+      "key": "LOCATION_HAYMARKET_OCEAN_BEACH_NAME",
+      "name": "Haymarket Ocean Beach"
+    },
+    {
+      "key": "LOCATION_HAZELWOOD_NURSERY_NAME",
+      "name": "Hazelwood Nursery"
+    },
+    {
+      "key": "LOCATION_HEALTH_SELF_HAPPINESS_NAME",
+      "name": "Health Self Happiness"
+    },
+    {
+      "key": "LOCATION_HEATHCLIFF_HEIGHTS_NAME",
+      "name": "Heathcliff Heights"
+    },
+    {
+      "key": "LOCATION_HEATH_NAME",
+      "name": "Heath"
+    },
+    {
+      "key": "LOCATION_HEAT_NAME",
+      "name": "Heat"
+    },
+    {
+      "key": "LOCATION_HECTORS_BAIT_NAME",
+      "name": "Hectors Bait"
+    },
+    {
+      "key": "LOCATION_HENDERSON_MEDICAL_NAME",
+      "name": "Henderson Medical"
+    },
+    {
+      "key": "LOCATION_HENRY_J_EDWARDS_AIRPORT_NAME",
+      "name": "Henry J Edwards Airport"
+    },
+    {
+      "key": "LOCATION_HERMAN_ROSA_CERTIFIED_PLASTIC_SURGERY_NAME",
+      "name": "Herman Rosa Certified Plastic Surgery"
+    },
+    {
+      "key": "LOCATION_HICKSTONHAUL_NAME",
+      "name": "Hickstonhaul"
+    },
+    {
+      "key": "LOCATION_HIGH_LIFE_HOTEL_NAME",
+      "name": "High Life Hotel"
+    },
+    {
+      "key": "LOCATION_HIGH_TIDE_HOTEL_NAME",
+      "name": "High Tide Hotel"
+    },
+    {
+      "key": "LOCATION_HILLBILLS_NAME",
+      "name": "Hillbills"
+    },
+    {
+      "key": "LOCATION_HILLCROFT_PASTURE_GRAYSON_PREPARATION_FACILITY_NAME",
+      "name": "Hillcroft Pasture Grayson Preparation Facility"
+    },
+    {
+      "key": "LOCATION_HILLSIDE_WINERY_NAME",
+      "name": "Hillside Winery"
+    },
+    {
+      "key": "LOCATION_HOGHOUSE_NAME",
+      "name": "Hoghouse"
+    },
+    {
+      "key": "LOCATION_HOGSTARS_NAME",
+      "name": "Hogstars"
+    },
+    {
+      "key": "LOCATION_HOMESLICE_NAME",
+      "name": "Homeslice"
+    },
+    {
+      "key": "LOCATION_HONEYHONEY_NAME",
+      "name": "Honeyhoney"
+    },
+    {
+      "key": "LOCATION_HOODWINKS_BAR_NAME",
+      "name": "Hoodwinks Bar"
+    },
+    {
+      "key": "LOCATION_HOOPLA_CONSTRUCTIONSITE_NAME",
+      "name": "Hoopla Constructionsite"
+    },
+    {
+      "key": "LOCATION_HORNBACK_FARM_NAME",
+      "name": "Hornback Farm"
+    },
+    {
+      "key": "LOCATION_HORTIGRO_HYDROPONICS_NAME",
+      "name": "Hortigro Hydroponics"
+    },
+    {
+      "key": "LOCATION_HOTEL_NAME",
+      "name": "Hotel"
+    },
+    {
+      "key": "LOCATION_HOTEL_SAPPHIRE_NAME",
+      "name": "Hotel Sapphire"
+    },
+    {
+      "key": "LOCATION_HOT_SKIDZ_GO_KARTING_NAME",
+      "name": "Hot Skidz Go Karting"
+    },
+    {
+      "key": "LOCATION_HOUSELOCKUP_PTT_NAME",
+      "name": "Houselockup Ptt"
+    },
+    {
+      "key": "LOCATION_HSV_HANGAR_SERVICES_VICE_NAME",
+      "name": "Hsv Hangar Services Vice"
+    },
+    {
+      "key": "LOCATION_HUGHIES_BAIT_NAME",
+      "name": "Hughies Bait"
+    },
+    {
+      "key": "LOCATION_HYPERINK_TATTOO_NAME",
+      "name": "Hyperink Tattoo"
+    },
+    {
+      "key": "LOCATION_IAABLACKSITE_NAME",
+      "name": "Iaablacksite"
+    },
+    {
+      "key": "LOCATION_ICEGEM_NAME",
+      "name": "Icegem"
+    },
+    {
+      "key": "LOCATION_ILEDESTYLO_NAME",
+      "name": "Iledestylo"
+    },
+    {
+      "key": "LOCATION_ILLEGALCAMPSITE_NAME",
+      "name": "Illegalcampsite"
+    },
+    {
+      "key": "LOCATION_IMMAGINAZIONE_NAME",
+      "name": "Immaginazione"
+    },
+    {
+      "key": "LOCATION_INFINITY_TOWER_NAME",
+      "name": "Infinity Tower"
+    },
+    {
+      "key": "LOCATION_INFORMATION_BOOTH_NAME",
+      "name": "Information Booth"
+    },
+    {
+      "key": "LOCATION_INKED_MERMAID_NAME",
+      "name": "Inked Mermaid"
+    },
+    {
+      "key": "LOCATION_INKOMPLETE_NAME",
+      "name": "Inkomplete"
+    },
+    {
+      "key": "LOCATION_INTERNATIONAL_ONLINE_UNLIMITED_NAME",
+      "name": "International Online Unlimited"
+    },
+    {
+      "key": "LOCATION_IN_HOUSE_NAME",
+      "name": "In House"
+    },
+    {
+      "key": "LOCATION_IRONANDOAK_NAME",
+      "name": "Ironandoak"
+    },
+    {
+      "key": "LOCATION_IRONSBUILDING_NAME",
+      "name": "Ironsbuilding"
+    },
+    {
+      "key": "LOCATION_ISLANDDREAMS_BOATCHARTER_NAME",
+      "name": "Islanddreams Boatcharter"
+    },
+    {
+      "key": "LOCATION_IVY_APARTMENT_HOMES_NAME",
+      "name": "Ivy Apartment Homes"
+    },
+    {
+      "key": "LOCATION_JACKOFHEARTS_NAME",
+      "name": "Jackofhearts"
+    },
+    {
+      "key": "LOCATION_JACKSON_FIREARMS_NAME",
+      "name": "Jackson Firearms"
+    },
+    {
+      "key": "LOCATION_JACK_TRADES_NAME",
+      "name": "Jack Trades"
+    },
+    {
+      "key": "LOCATION_JACOBS_TAVERN_NAME",
+      "name": "Jacobs Tavern"
+    },
+    {
+      "key": "LOCATION_JAKEYS_CAFE_NAME",
+      "name": "Jakeys Cafe"
+    },
+    {
+      "key": "LOCATION_JANETSBAKERY_NAME",
+      "name": "Janetsbakery"
+    },
+    {
+      "key": "LOCATION_JANJAKS_GARAGE_NAME",
+      "name": "Janjaks Garage"
+    },
+    {
+      "key": "LOCATION_JASONS_HOUSE_NAME",
+      "name": "Jasons House"
+    },
+    {
+      "key": "LOCATION_JCANGLIN_COURTHOUSE_NAME",
+      "name": "Jcanglin Courthouse"
+    },
+    {
+      "key": "LOCATION_JDM_INTERNATIONAL_NAME",
+      "name": "Jdm International"
+    },
+    {
+      "key": "LOCATION_JDS_FABRICATION_NAME",
+      "name": "Jds Fabrication"
+    },
+    {
+      "key": "LOCATION_JEBSSNACKBAR_NAME",
+      "name": "Jebssnackbar"
+    },
+    {
+      "key": "LOCATION_JENNIFLOREBAGS_NAME",
+      "name": "Jenniflorebags"
+    },
+    {
+      "key": "LOCATION_JETSAM_ARIELLE_NAME",
+      "name": "Jetsam Arielle"
+    },
+    {
+      "key": "LOCATION_JETSAM_ISKRA_NAME",
+      "name": "Jetsam Iskra"
+    },
+    {
+      "key": "LOCATION_JET_SET_LIFESTYLE_PHOTOGRAPHY_NAME",
+      "name": "Jet Set Lifestyle Photography"
+    },
+    {
+      "key": "LOCATION_JIA_LUXURY_CONDOS_NAME",
+      "name": "Jia Luxury Condos"
+    },
+    {
+      "key": "LOCATION_JIMMYFIGS_SEAPLANEBASE_NAME",
+      "name": "Jimmyfigs Seaplanebase"
+    },
+    {
+      "key": "LOCATION_JIMS_MINIMART_NAME",
+      "name": "Jims Minimart"
+    },
+    {
+      "key": "LOCATION_JOYERIA_NAME",
+      "name": "Joyeria"
+    },
+    {
+      "key": "LOCATION_JUICELOOSE_WAREHOUSE_NAME",
+      "name": "Juiceloose Warehouse"
+    },
+    {
+      "key": "LOCATION_JULES_SHOPPING_CENTER_NAME",
+      "name": "Jules Shopping Center"
+    },
+    {
+      "key": "LOCATION_JULIET_TERRENCE_APARTMENTS_NAME",
+      "name": "Juliet Terrence Apartments"
+    },
+    {
+      "key": "LOCATION_JUMBO_DOLLARSTORE_NAME",
+      "name": "Jumbo Dollarstore"
+    },
+    {
+      "key": "LOCATION_JUNE_IMPORTEXPORT_NAME",
+      "name": "June Importexport"
+    },
+    {
+      "key": "LOCATION_KALAGA_RESERVOIR_NAME",
+      "name": "Kalaga Reservoir"
+    },
+    {
+      "key": "LOCATION_KAMAR_DEVON_COMMUNITY_CENTER_NAME",
+      "name": "Kamar Devon Community Center"
+    },
+    {
+      "key": "LOCATION_KARINDEALERSHIP_NAME",
+      "name": "Karindealership"
+    },
+    {
+      "key": "LOCATION_KEEKAHS_FURNITURESTORE_NAME",
+      "name": "Keekahs Furniturestore"
+    },
+    {
+      "key": "LOCATION_KEEP_SAFE_INDUSTRIAL_STORAGE_NAME",
+      "name": "Keep Safe Industrial Storage"
+    },
+    {
+      "key": "LOCATION_KENSINGER_TOWER_NAME",
+      "name": "Kensinger Tower"
+    },
+    {
+      "key": "LOCATION_KERVENS_BUILDINGSUPPLY_NAME",
+      "name": "Kervens Buildingsupply"
+    },
+    {
+      "key": "LOCATION_KEYLENTO_CANOES_NAME",
+      "name": "Keylento Canoes"
+    },
+    {
+      "key": "LOCATION_KEYLENTO_KAHUNA_NAME",
+      "name": "Keylento Kahuna"
+    },
+    {
+      "key": "LOCATION_KEYLENTO_LARDER_NAME",
+      "name": "Keylento Larder"
+    },
+    {
+      "key": "LOCATION_KEYLINEPAINTERS_NAME",
+      "name": "Keylinepainters"
+    },
+    {
+      "key": "LOCATION_KILLTELLIGENCE_PROVISIONS_NAME",
+      "name": "Killtelligence Provisions"
+    },
+    {
+      "key": "LOCATION_KIMBERLEYHOTEL_NAME",
+      "name": "Kimberleyhotel"
+    },
+    {
+      "key": "LOCATION_KINGFISHERGANG_DRUGSTORAGESHACK_NAME",
+      "name": "Kingfishergang Drugstorageshack"
+    },
+    {
+      "key": "LOCATION_KINGFISHERS_TRAILER_NAME",
+      "name": "Kingfishers Trailer"
+    },
+    {
+      "key": "LOCATION_KINGFISHER_DOCK_WAREHOUSE_NAME",
+      "name": "Kingfisher Dock Warehouse"
+    },
+    {
+      "key": "LOCATION_KINGPINBOWLING_NAME",
+      "name": "Kingpinbowling"
+    },
+    {
+      "key": "LOCATION_KING_GATOR_ADVENTURE_GOLF_NAME",
+      "name": "King Gator Adventure Golf"
+    },
+    {
+      "key": "LOCATION_KIRKWOOD_DISTRIBUTION_NAME",
+      "name": "Kirkwood Distribution"
+    },
+    {
+      "key": "LOCATION_KOLT_STASH_HOUSE_NAME",
+      "name": "Kolt Stash House"
+    },
+    {
+      "key": "LOCATION_KOWAACHOBEE_HOTEL_NAME",
+      "name": "Kowaachobee Hotel"
+    },
+    {
+      "key": "LOCATION_KOWALSKI_NAME",
+      "name": "Kowalski"
+    },
+    {
+      "key": "LOCATION_KRONOS_NAME",
+      "name": "Kronos"
+    },
+    {
+      "key": "LOCATION_KRYSTAL_ELECTRONICS_NAME",
+      "name": "Krystal Electronics"
+    },
+    {
+      "key": "LOCATION_KURTS_BARBER_NAME",
+      "name": "Kurts Barber"
+    },
+    {
+      "key": "LOCATION_LACOSTARESORT_NAME",
+      "name": "Lacostaresort"
+    },
+    {
+      "key": "LOCATION_LADO_DEL_RIO_APARTHOTEL_NAME",
+      "name": "Lado Del Rio Aparthotel"
+    },
+    {
+      "key": "LOCATION_LAGOON_NAME",
+      "name": "Lagoon"
+    },
+    {
+      "key": "LOCATION_LAKESIDE_BANK_SHED_NAME",
+      "name": "Lakeside Bank Shed"
+    },
+    {
+      "key": "LOCATION_LAKE_VIEW_CABIN_NAME",
+      "name": "Lake View Cabin"
+    },
+    {
+      "key": "LOCATION_LAMADRE_CAFETERIA_NAME",
+      "name": "Lamadre Cafeteria"
+    },
+    {
+      "key": "LOCATION_LAMEDUSA_NAME",
+      "name": "Lamedusa"
+    },
+    {
+      "key": "LOCATION_LAND_OF_PLENTY_FARMS_NAME",
+      "name": "Land Of Plenty Farms"
+    },
+    {
+      "key": "LOCATION_LARRYS_LAGOON_NAME",
+      "name": "Larrys Lagoon"
+    },
+    {
+      "key": "LOCATION_LAURIES_COCKTAILBAR_NAME",
+      "name": "Lauries Cocktailbar"
+    },
+    {
+      "key": "LOCATION_LAVACASABROSA_NAME",
+      "name": "Lavacasabrosa"
+    },
+    {
+      "key": "LOCATION_LAWSONSSCRAPYARD_NAME",
+      "name": "Lawsonsscrapyard"
+    },
+    {
+      "key": "LOCATION_LAYININK_NAME",
+      "name": "Layinink"
+    },
+    {
+      "key": "LOCATION_LAZARETTO_CRUISE_SHIP_NAME",
+      "name": "Lazaretto Cruise Ship"
+    },
+    {
+      "key": "LOCATION_LA_PERLE_COIN_LAUNDRY_NAME",
+      "name": "La Perle Coin Laundry"
+    },
+    {
+      "key": "LOCATION_LA_POLILLA_NEGRA_SAFEHOUSE_NAME",
+      "name": "La Polilla Negra Safehouse"
+    },
+    {
+      "key": "LOCATION_LA_VILLETTE_NAME",
+      "name": "La Villette"
+    },
+    {
+      "key": "LOCATION_LCDISCOUNTFASHIONS_NAME",
+      "name": "Lcdiscountfashions"
+    },
+    {
+      "key": "LOCATION_LEAF_LINKS_COUNTRY_CLUB_GUARD_STATION_NAME",
+      "name": "Leaf Links Country Club Guard Station"
+    },
+    {
+      "key": "LOCATION_LEDFORD_ATV_NAME",
+      "name": "Ledford Atv"
+    },
+    {
+      "key": "LOCATION_LEGENDARY_CUSTOM_JEWELRY_NAME",
+      "name": "Legendary Custom Jewelry"
+    },
+    {
+      "key": "LOCATION_LEONIDABREWINGCOMPANY_NAME",
+      "name": "Leonidabrewingcompany"
+    },
+    {
+      "key": "LOCATION_LEONIDA_AUTOWORLD_NAME",
+      "name": "Leonida Autoworld"
+    },
+    {
+      "key": "LOCATION_LEONIDA_CARRIERWARESPACE_NAME",
+      "name": "Leonida Carrierwarespace"
+    },
+    {
+      "key": "LOCATION_LEONIDA_CUSTOMS_AND_BORDER_PROTECTION_NAME",
+      "name": "Leonida Customs And Border Protection"
+    },
+    {
+      "key": "LOCATION_LEONIDA_DEPARTMENT_OF_CORRECTIONS_NAME",
+      "name": "Leonida Department Of Corrections"
+    },
+    {
+      "key": "LOCATION_LEONIDA_DEPTOFSTATE_NAME",
+      "name": "Leonida Deptofstate"
+    },
+    {
+      "key": "LOCATION_LEONIDA_HIGHWAY_PATROL_NAME",
+      "name": "Leonida Highway Patrol"
+    },
+    {
+      "key": "LOCATION_LEONIDA_KEYLENTO_MINIMART_NAME",
+      "name": "Leonida Keylento Minimart"
+    },
+    {
+      "key": "LOCATION_LEONIDA_PESTCONTROL_FUMIGATIONHOUSE_NAME",
+      "name": "Leonida Pestcontrol Fumigationhouse"
+    },
+    {
+      "key": "LOCATION_LEONIDA_POINT_NAME",
+      "name": "Leonida Point"
+    },
+    {
+      "key": "LOCATION_LEONIDA_RC_RACEWAY_NAME",
+      "name": "Leonida Rc Raceway"
+    },
+    {
+      "key": "LOCATION_LEONIDA_TRUCKSTOP_NAME",
+      "name": "Leonida Truckstop"
+    },
+    {
+      "key": "LOCATION_LEROYS_NAME",
+      "name": "Leroys"
+    },
+    {
+      "key": "LOCATION_LEVELHEADED_MACHINING_CO_NAME",
+      "name": "Levelheaded Machining Co"
+    },
+    {
+      "key": "LOCATION_LEZARD_NAME",
+      "name": "Lezard"
+    },
+    {
+      "key": "LOCATION_LICKETYSPLIT_NAME",
+      "name": "Licketysplit"
+    },
+    {
+      "key": "LOCATION_LICOFFICE_NAME",
+      "name": "Licoffice"
+    },
+    {
+      "key": "LOCATION_LIFESABEACH_NAME",
+      "name": "Lifesabeach"
+    },
+    {
+      "key": "LOCATION_LIMITTOWER_NAME",
+      "name": "Limittower"
+    },
+    {
+      "key": "LOCATION_LIQUORSTORE_NAME",
+      "name": "Liquorstore"
+    },
+    {
+      "key": "LOCATION_LISANDRASTORE_NAME",
+      "name": "Lisandrastore"
+    },
+    {
+      "key": "LOCATION_LITTLECUBASOUVENIR_NAME",
+      "name": "Littlecubasouvenir"
+    },
+    {
+      "key": "LOCATION_LITTLETIPSEA_NAME",
+      "name": "Littletipsea"
+    },
+    {
+      "key": "LOCATION_LOCKNSTORE_NAME",
+      "name": "Locknstore"
+    },
+    {
+      "key": "LOCATION_LOCKUP_NAME",
+      "name": "Lockup"
+    },
+    {
+      "key": "LOCATION_LOLAS_CANTINA_NAME",
+      "name": "Lolas Cantina"
+    },
+    {
+      "key": "LOCATION_LOM_BANK_NAME",
+      "name": "Lom Bank"
+    },
+    {
+      "key": "LOCATION_LORISCOTT_HAIRBEAUTY_NAME",
+      "name": "Loriscott Hairbeauty"
+    },
+    {
+      "key": "LOCATION_LOSBOLLOS_NAME",
+      "name": "Losbollos"
+    },
+    {
+      "key": "LOCATION_LOSTMINES_SOUVENIRSTORE_NAME",
+      "name": "Lostmines Souvenirstore"
+    },
+    {
+      "key": "LOCATION_LOVEMUNCH_NAME",
+      "name": "Lovemunch"
+    },
+    {
+      "key": "LOCATION_LOWBALLERS_CUSTOMS_NAME",
+      "name": "Lowballers Customs"
+    },
+    {
+      "key": "LOCATION_LPL_BUILDING_NAME",
+      "name": "Lpl Building"
+    },
+    {
+      "key": "LOCATION_LPL_SUBSTATION_NAME",
+      "name": "Lpl Substation"
+    },
+    {
+      "key": "LOCATION_LSKICKS_NAME",
+      "name": "Lskicks"
+    },
+    {
+      "key": "LOCATION_LTD_GASSTATION_NAME",
+      "name": "Ltd Gasstation"
+    },
+    {
+      "key": "LOCATION_LTD_GUNSTORE_NAME",
+      "name": "Ltd Gunstore"
+    },
+    {
+      "key": "LOCATION_LUCKYLONGHORN_NAME",
+      "name": "Luckylonghorn"
+    },
+    {
+      "key": "LOCATION_LUCKYSTROKE_NAME",
+      "name": "Luckystroke"
+    },
+    {
+      "key": "LOCATION_LUCRETIA_LAWGROUP_NAME",
+      "name": "Lucretia Lawgroup"
+    },
+    {
+      "key": "LOCATION_LUNCHLAB_NAME",
+      "name": "Lunchlab"
+    },
+    {
+      "key": "LOCATION_LUXX_APOLLO_HEIGHTS_NAME",
+      "name": "Luxx Apollo Heights"
+    },
+    {
+      "key": "LOCATION_LUXX_ARTEMIS_HEIGHTS_NAME",
+      "name": "Luxx Artemis Heights"
+    },
+    {
+      "key": "LOCATION_MAGIC_NAME",
+      "name": "Magic"
+    },
+    {
+      "key": "LOCATION_MAISON_ESTAQUE_NAME",
+      "name": "Maison Estaque"
+    },
+    {
+      "key": "LOCATION_MALIBU_CLUB_NAME",
+      "name": "Malibu Club"
+    },
+    {
+      "key": "LOCATION_MAMMACITAS_NAME",
+      "name": "Mammacitas"
+    },
+    {
+      "key": "LOCATION_MANATEEHARBORMARINA_NAME",
+      "name": "Manateeharbormarina"
+    },
+    {
+      "key": "LOCATION_MANATEESREST_NAME",
+      "name": "Manateesrest"
+    },
+    {
+      "key": "LOCATION_MANATEE_BASIN_NAME",
+      "name": "Manatee Basin"
+    },
+    {
+      "key": "LOCATION_MANATEE_MOTEL_NAME",
+      "name": "Manatee Motel"
+    },
+    {
+      "key": "LOCATION_MANTRAYOGA_NAME",
+      "name": "Mantrayoga"
+    },
+    {
+      "key": "LOCATION_MARBLES_COUNTER_NAME",
+      "name": "Marbles Counter"
+    },
+    {
+      "key": "LOCATION_MARBLES_NAME",
+      "name": "Marbles"
+    },
+    {
+      "key": "LOCATION_MARIANASCAFETERIA_NAME",
+      "name": "Marianascafeteria"
+    },
+    {
+      "key": "LOCATION_MARIANNES_BAKERY_NAME",
+      "name": "Mariannes Bakery"
+    },
+    {
+      "key": "LOCATION_MARIANS_FASHIONS_NAME",
+      "name": "Marians Fashions"
+    },
+    {
+      "key": "LOCATION_MARIEJEWELRYSHOP_NAME",
+      "name": "Mariejewelryshop"
+    },
+    {
+      "key": "LOCATION_MARINASTORE_BOATTOURS_NAME",
+      "name": "Marinastore Boattours"
+    },
+    {
+      "key": "LOCATION_MARINA_BUILDING_NAME",
+      "name": "Marina Building"
+    },
+    {
+      "key": "LOCATION_MARITIME_COURT_NAME",
+      "name": "Maritime Court"
+    },
+    {
+      "key": "LOCATION_MARLIN_MOTORS_NAME",
+      "name": "Marlin Motors"
+    },
+    {
+      "key": "LOCATION_MAROON_KEY_AIR_FORCE_STATION_NAME",
+      "name": "Maroon Key Air Force Station"
+    },
+    {
+      "key": "LOCATION_MARSHALS_NAME",
+      "name": "Marshals"
+    },
+    {
+      "key": "LOCATION_MARTEZ_NAME",
+      "name": "Martez"
+    },
+    {
+      "key": "LOCATION_MARVINES_MARINE_NAME",
+      "name": "Marvines Marine"
+    },
+    {
+      "key": "LOCATION_MARZOLI_ITALIAN_CAFE_NAME",
+      "name": "Marzoli Italian Cafe"
+    },
+    {
+      "key": "LOCATION_MAVEN_NAME",
+      "name": "Maven"
+    },
+    {
+      "key": "LOCATION_MAXIMOGRILL_NAME",
+      "name": "Maximogrill"
+    },
+    {
+      "key": "LOCATION_MAX_HARDWARE_NAME",
+      "name": "Max Hardware"
+    },
+    {
+      "key": "LOCATION_MAZE_BANK_NAME",
+      "name": "Maze Bank"
+    },
+    {
+      "key": "LOCATION_MCKITTRICKFARM_NAME",
+      "name": "Mckittrickfarm"
+    },
+    {
+      "key": "LOCATION_MCLANES_NAME",
+      "name": "Mclanes"
+    },
+    {
+      "key": "LOCATION_MEGAMUNDO_NAME",
+      "name": "Megamundo"
+    },
+    {
+      "key": "LOCATION_MERIDIAN_APARTMENTS_NAME",
+      "name": "Meridian Apartments"
+    },
+    {
+      "key": "LOCATION_MEZZANINE_NAME",
+      "name": "Mezzanine"
+    },
+    {
+      "key": "LOCATION_MEZZASEGAESPRESSO_NAME",
+      "name": "Mezzasegaespresso"
+    },
+    {
+      "key": "LOCATION_MID_NAME",
+      "name": "Mid"
+    },
+    {
+      "key": "LOCATION_MILE_ZERO_AIR_STATION_NAME",
+      "name": "Mile Zero Air Station"
+    },
+    {
+      "key": "LOCATION_MILKKING_NAME",
+      "name": "Milkking"
+    },
+    {
+      "key": "LOCATION_MILLERANDSONS_NAME",
+      "name": "Millerandsons"
+    },
+    {
+      "key": "LOCATION_MILL_STATION_RADAR_BASE_NAME",
+      "name": "Mill Station Radar Base"
+    },
+    {
+      "key": "LOCATION_MONTANA_VERDE_APARTMENTS_NAME",
+      "name": "Montana Verde Apartments"
+    },
+    {
+      "key": "LOCATION_MONTOYAJEWELERS_NAME",
+      "name": "Montoyajewelers"
+    },
+    {
+      "key": "LOCATION_MOOD_NAME",
+      "name": "Mood"
+    },
+    {
+      "key": "LOCATION_MOONSTONE_BOUTIQUE_NAME",
+      "name": "Moonstone Boutique"
+    },
+    {
+      "key": "LOCATION_MORALES_MINI_MALL_NAME",
+      "name": "Morales Mini Mall"
+    },
+    {
+      "key": "LOCATION_MORTAL_COILS_TATTOO_SHOP_NAME",
+      "name": "Mortal Coils Tattoo Shop"
+    },
+    {
+      "key": "LOCATION_MOUNT_HAILES_COUNTRY_CLUB_NAME",
+      "name": "Mount Hailes Country Club"
+    },
+    {
+      "key": "LOCATION_MOUNT_HAILES_NAME",
+      "name": "Mount Hailes"
+    },
+    {
+      "key": "LOCATION_MUD_CLUB_NAME",
+      "name": "Mud Club"
+    },
+    {
+      "key": "LOCATION_MULA_DE_LOS_MARES_NAME",
+      "name": "Mula De Los Mares"
+    },
+    {
+      "key": "LOCATION_MURPHYSLUCKTATTOOS_NAME",
+      "name": "Murphyslucktattoos"
+    },
+    {
+      "key": "LOCATION_NATESBAR_NAME",
+      "name": "Natesbar"
+    },
+    {
+      "key": "LOCATION_NATIONALCOASTGUARD_CENTER_NAME",
+      "name": "Nationalcoastguard Center"
+    },
+    {
+      "key": "LOCATION_NATIONALCOASTGUARD_NAME",
+      "name": "Nationalcoastguard"
+    },
+    {
+      "key": "LOCATION_NAUTICUS_CONDOMINIUM_NAME",
+      "name": "Nauticus Condominium"
+    },
+    {
+      "key": "LOCATION_NAVIO_DE_LIXO_NAME",
+      "name": "Navio De Lixo"
+    },
+    {
+      "key": "LOCATION_NAXOS_NAME",
+      "name": "Naxos"
+    },
+    {
+      "key": "LOCATION_NELLIES_DINER_NAME",
+      "name": "Nellies Diner"
+    },
+    {
+      "key": "LOCATION_NEO_PALOMA_APARTMENTS_NAME",
+      "name": "Neo Paloma Apartments"
+    },
+    {
+      "key": "LOCATION_NET_GARAGE_NAME",
+      "name": "Net Garage"
+    },
+    {
+      "key": "LOCATION_NEWQUAYPLAZA_NAME",
+      "name": "Newquayplaza"
+    },
+    {
+      "key": "LOCATION_NEWSBREAK_NAME",
+      "name": "Newsbreak"
+    },
+    {
+      "key": "LOCATION_NEW_AVALON_APARTMENTS_NAME",
+      "name": "New Avalon Apartments"
+    },
+    {
+      "key": "LOCATION_NEW_SHORES_APARTMENTS_NAME",
+      "name": "New Shores Apartments"
+    },
+    {
+      "key": "LOCATION_NEW_WAVE_CUSTOMS_REPAIRS_NAME",
+      "name": "New Wave Customs Repairs"
+    },
+    {
+      "key": "LOCATION_NIFTYTHREADS_NAME",
+      "name": "Niftythreads"
+    },
+    {
+      "key": "LOCATION_NINE1NINE_NAME",
+      "name": "Nine1Nine"
+    },
+    {
+      "key": "LOCATION_NOLA_NAME",
+      "name": "Nola"
+    },
+    {
+      "key": "LOCATION_NOVAKBURGESS_COLLEGE_NAME",
+      "name": "Novakburgess College"
+    },
+    {
+      "key": "LOCATION_NOVA_AUTO_REPAIR_NAME",
+      "name": "Nova Auto Repair"
+    },
+    {
+      "key": "LOCATION_NOVIAS_BEAUTYSALON_NAME",
+      "name": "Novias Beautysalon"
+    },
+    {
+      "key": "LOCATION_OCALA_COURT_NAME",
+      "name": "Ocala Court"
+    },
+    {
+      "key": "LOCATION_OCEANBEACH_LIQUOR_NAME",
+      "name": "Oceanbeach Liquor"
+    },
+    {
+      "key": "LOCATION_OCEAN_BAY_APARTMENTS_NAME",
+      "name": "Ocean Bay Apartments"
+    },
+    {
+      "key": "LOCATION_OCEAN_BEACH_SIXTH_HARPER_NAME",
+      "name": "Ocean Beach Sixth Harper"
+    },
+    {
+      "key": "LOCATION_OLDESTOGIES_NAME",
+      "name": "Oldestogies"
+    },
+    {
+      "key": "LOCATION_OLETAS_LIQUOR_NAME",
+      "name": "Oletas Liquor"
+    },
+    {
+      "key": "LOCATION_OLSEN_PAPER_CO_NAME",
+      "name": "Olsen Paper Co"
+    },
+    {
+      "key": "LOCATION_OMALLEY_MARINA_NAME",
+      "name": "Omalley Marina"
+    },
+    {
+      "key": "LOCATION_ONDAS_COURT_NAME",
+      "name": "Ondas Court"
+    },
+    {
+      "key": "LOCATION_ONESTOPLIQUOR_NAME",
+      "name": "Onestopliquor"
+    },
+    {
+      "key": "LOCATION_ONE_EYED_WILLIE_AUTO_PAINT_SHOP_NAME",
+      "name": "One Eyed Willie Auto Paint Shop"
+    },
+    {
+      "key": "LOCATION_ONYXSALON_NAME",
+      "name": "Onyxsalon"
+    },
+    {
+      "key": "LOCATION_OOMPH_NAME",
+      "name": "Oomph"
+    },
+    {
+      "key": "LOCATION_OPENWATEROUTFITTERS_NAME",
+      "name": "Openwateroutfitters"
+    },
+    {
+      "key": "LOCATION_ORANGETREEGIFTSGALLERY_NAME",
+      "name": "Orangetreegiftsgallery"
+    },
+    {
+      "key": "LOCATION_ORCUSLODGE_NAME",
+      "name": "Orcuslodge"
+    },
+    {
+      "key": "LOCATION_ORIGINGALLERY_NAME",
+      "name": "Origingallery"
+    },
+    {
+      "key": "LOCATION_ORLOV_LOGISTICS_NAME",
+      "name": "Orlov Logistics"
+    },
+    {
+      "key": "LOCATION_ORSONKEELE_NAME",
+      "name": "Orsonkeele"
+    },
+    {
+      "key": "LOCATION_OTARIA_NAME",
+      "name": "Otaria"
+    },
+    {
+      "key": "LOCATION_OVERKEEL_BOATYARD_MARINA_NAME",
+      "name": "Overkeel Boatyard Marina"
+    },
+    {
+      "key": "LOCATION_OYSTERPOINTGAS_NAME",
+      "name": "Oysterpointgas"
+    },
+    {
+      "key": "LOCATION_OZIUS_HOTEL_NAME",
+      "name": "Ozius Hotel"
+    },
+    {
+      "key": "LOCATION_PALAZZO_NAME",
+      "name": "Palazzo"
+    },
+    {
+      "key": "LOCATION_PALMER_FISHERIES_NAME",
+      "name": "Palmer Fisheries"
+    },
+    {
+      "key": "LOCATION_PAMISLIQUOR_NAME",
+      "name": "Pamisliquor"
+    },
+    {
+      "key": "LOCATION_PANNUESTRO_NAME",
+      "name": "Pannuestro"
+    },
+    {
+      "key": "LOCATION_PAPERBOYS_WAREHOUSE_NAME",
+      "name": "Paperboys Warehouse"
+    },
+    {
+      "key": "LOCATION_PAPERCLIPS_OFFICE_NAME",
+      "name": "Paperclips Office"
+    },
+    {
+      "key": "LOCATION_PARADISE_RV_PARK_NAME",
+      "name": "Paradise Rv Park"
+    },
+    {
+      "key": "LOCATION_PARADISE_TAXI_NAME",
+      "name": "Paradise Taxi"
+    },
+    {
+      "key": "LOCATION_PARADISE_WINES_NAME",
+      "name": "Paradise Wines"
+    },
+    {
+      "key": "LOCATION_PARK_APARTMENTS_NAME",
+      "name": "Park Apartments"
+    },
+    {
+      "key": "LOCATION_PARLORAPARTMENTS_NAME",
+      "name": "Parlorapartments"
+    },
+    {
+      "key": "LOCATION_PARLORNO13_NAME",
+      "name": "Parlorno13"
+    },
+    {
+      "key": "LOCATION_PAUL_FISHER_SONS_SEAFOOD_NAME",
+      "name": "Paul Fisher Sons Seafood"
+    },
+    {
+      "key": "LOCATION_PAWNCITY_NAME",
+      "name": "Pawncity"
+    },
+    {
+      "key": "LOCATION_PAWN_GUN_NAME",
+      "name": "Pawn Gun"
+    },
+    {
+      "key": "LOCATION_PAWN_STASH_NAME",
+      "name": "Pawn Stash"
+    },
+    {
+      "key": "LOCATION_PAYDAYLOAN_NAME",
+      "name": "Paydayloan"
+    },
+    {
+      "key": "LOCATION_PEACOCKBAYINK_NAME",
+      "name": "Peacockbayink"
+    },
+    {
+      "key": "LOCATION_PEACOCK_BAY_CONDOMINIUMS_NAME",
+      "name": "Peacock Bay Condominiums"
+    },
+    {
+      "key": "LOCATION_PEACOCK_BAY_LUXURY_CONDOMINIUM_NAME",
+      "name": "Peacock Bay Luxury Condominium"
+    },
+    {
+      "key": "LOCATION_PEACOCK_NAME",
+      "name": "Peacock"
+    },
+    {
+      "key": "LOCATION_PEARLHOUSESALON_NAME",
+      "name": "Pearlhousesalon"
+    },
+    {
+      "key": "LOCATION_PEEWEES_COUNTER_NAME",
+      "name": "Peewees Counter"
+    },
+    {
+      "key": "LOCATION_PEEWEES_NAME",
+      "name": "Peewees"
+    },
+    {
+      "key": "LOCATION_PEGASSI_RESIDENCES_NAME",
+      "name": "Pegassi Residences"
+    },
+    {
+      "key": "LOCATION_PELICAN_VALLEY_VISITOR_CENTER_NAME",
+      "name": "Pelican Valley Visitor Center"
+    },
+    {
+      "key": "LOCATION_PENNY_HAUS_NAME",
+      "name": "Penny Haus"
+    },
+    {
+      "key": "LOCATION_PERCYSGENERALSTORE_NAME",
+      "name": "Percysgeneralstore"
+    },
+    {
+      "key": "LOCATION_PERKINS_DELI_NAME",
+      "name": "Perkins Deli"
+    },
+    {
+      "key": "LOCATION_PETERSONS_AUTOSHOP_NAME",
+      "name": "Petersons Autoshop"
+    },
+    {
+      "key": "LOCATION_PET_PEP_VETERINARY_NAME",
+      "name": "Pet Pep Veterinary"
+    },
+    {
+      "key": "LOCATION_PFISTERDESIGN_NAME",
+      "name": "Pfisterdesign"
+    },
+    {
+      "key": "LOCATION_PHILS_AMMUNATION_NAME",
+      "name": "Phils Ammunation"
+    },
+    {
+      "key": "LOCATION_PHOENIXMARTIALARTS_NAME",
+      "name": "Phoenixmartialarts"
+    },
+    {
+      "key": "LOCATION_PIERSON_FARMHOUSE_NAME",
+      "name": "Pierson Farmhouse"
+    },
+    {
+      "key": "LOCATION_PIKER_FINANCIAL_CENTER_NAME",
+      "name": "Piker Financial Center"
+    },
+    {
+      "key": "LOCATION_PITHHEADS_NAME",
+      "name": "Pithheads"
+    },
+    {
+      "key": "LOCATION_PITSIDEGRILL_GELLHORNRACEWAY_NAME",
+      "name": "Pitsidegrill Gellhornraceway"
+    },
+    {
+      "key": "LOCATION_PIZZAPETE_NAME",
+      "name": "Pizzapete"
+    },
+    {
+      "key": "LOCATION_PLATYPUS_IV_NAME",
+      "name": "Platypus Iv"
+    },
+    {
+      "key": "LOCATION_PLAZAISLAND_MOTEL_NAME",
+      "name": "Plazaisland Motel"
+    },
+    {
+      "key": "LOCATION_PLUSH_NAME",
+      "name": "Plush"
+    },
+    {
+      "key": "LOCATION_PODIUMSPORTS_NAME",
+      "name": "Podiumsports"
+    },
+    {
+      "key": "LOCATION_PODREIRA_NAME",
+      "name": "Podreira"
+    },
+    {
+      "key": "LOCATION_POLLOCKFAMILY_SEAFOOD_NAME",
+      "name": "Pollockfamily Seafood"
+    },
+    {
+      "key": "LOCATION_POLLODIABLO_COUNTER_NAME",
+      "name": "Pollodiablo Counter"
+    },
+    {
+      "key": "LOCATION_POLLODIABLO_NAME",
+      "name": "Pollodiablo"
+    },
+    {
+      "key": "LOCATION_POMPANOBISTRO_NAME",
+      "name": "Pompanobistro"
+    },
+    {
+      "key": "LOCATION_POPPERS_CONVENIENCESTORE_NAME",
+      "name": "Poppers Conveniencestore"
+    },
+    {
+      "key": "LOCATION_POPPYSCAKES_NAME",
+      "name": "Poppyscakes"
+    },
+    {
+      "key": "LOCATION_PORTVC_DOCKHANDLERS_NAME",
+      "name": "Portvc Dockhandlers"
+    },
+    {
+      "key": "LOCATION_PORT_VICE_CITY_OFFICE_BUILDING_NAME",
+      "name": "Port Vice City Office Building"
+    },
+    {
+      "key": "LOCATION_PORT_VICE_CITY_TERMINAL_NAME",
+      "name": "Port Vice City Terminal"
+    },
+    {
+      "key": "LOCATION_POWELLS_CONSTRUCTION_SUPPLY_NAME",
+      "name": "Powells Construction Supply"
+    },
+    {
+      "key": "LOCATION_POWR_BTMS_NAME",
+      "name": "Powr Btms"
+    },
+    {
+      "key": "LOCATION_PRESIDENTIAL_BUNKER_NAME",
+      "name": "Presidential Bunker"
+    },
+    {
+      "key": "LOCATION_PRESTIGEFIREARMS_NAME",
+      "name": "Prestigefirearms"
+    },
+    {
+      "key": "LOCATION_PRIMALMMA_NAME",
+      "name": "Primalmma"
+    },
+    {
+      "key": "LOCATION_PRINCE_MINIMARKET_NAME",
+      "name": "Prince Minimarket"
+    },
+    {
+      "key": "LOCATION_PRISMGALLERY_NAME",
+      "name": "Prismgallery"
+    },
+    {
+      "key": "LOCATION_PRIVATERESIDENCE_NAME",
+      "name": "Privateresidence"
+    },
+    {
+      "key": "LOCATION_PROMENADE_BISTRO_NAME",
+      "name": "Promenade Bistro"
+    },
+    {
+      "key": "LOCATION_PRONTO_CONTEMPORARYART_NAME",
+      "name": "Pronto Contemporaryart"
+    },
+    {
+      "key": "LOCATION_PSYCHICFORTUNETELLER_NAME",
+      "name": "Psychicfortuneteller"
+    },
+    {
+      "key": "LOCATION_QUEENSCREAM_NAME",
+      "name": "Queenscream"
+    },
+    {
+      "key": "LOCATION_QUICKBUCK_PAYDAYLOANS_NAME",
+      "name": "Quickbuck Paydayloans"
+    },
+    {
+      "key": "LOCATION_QUICKPICKS_MINIMART_NAME",
+      "name": "Quickpicks Minimart"
+    },
+    {
+      "key": "LOCATION_QUICKSCOPE_NAME",
+      "name": "Quickscope"
+    },
+    {
+      "key": "LOCATION_QUICK_BUCK_NAME",
+      "name": "Quick Buck"
+    },
+    {
+      "key": "LOCATION_QWICKFIX_AUTOCARE_NAME",
+      "name": "Qwickfix Autocare"
+    },
+    {
+      "key": "LOCATION_RAMONS_GROCERIES_NAME",
+      "name": "Ramons Groceries"
+    },
+    {
+      "key": "LOCATION_RANGER_STATION_NAME",
+      "name": "Ranger Station"
+    },
+    {
+      "key": "LOCATION_RATTLERS_NAME",
+      "name": "Rattlers"
+    },
+    {
+      "key": "LOCATION_RAULS_HOUSEBOAT_NAME",
+      "name": "Rauls Houseboat"
+    },
+    {
+      "key": "LOCATION_RAYS_WATERSPORTS_NAME",
+      "name": "Rays Watersports"
+    },
+    {
+      "key": "LOCATION_REDSHAWS_GENERAL_STORE_NAME",
+      "name": "Redshaws General Store"
+    },
+    {
+      "key": "LOCATION_REGGIES_FAMILYSOULFOOD_NAME",
+      "name": "Reggies Familysoulfood"
+    },
+    {
+      "key": "LOCATION_RENOAUTOCHOICE_NAME",
+      "name": "Renoautochoice"
+    },
+    {
+      "key": "LOCATION_RESIDENTIAL_HOUSE_NAME",
+      "name": "Residential House"
+    },
+    {
+      "key": "LOCATION_REWIND_VIDEO_NAME",
+      "name": "Rewind Video"
+    },
+    {
+      "key": "LOCATION_RIALTO_ISLE_APARTMENTS_NAME",
+      "name": "Rialto Isle Apartments"
+    },
+    {
+      "key": "LOCATION_RICARDOS_NAME",
+      "name": "Ricardos"
+    },
+    {
+      "key": "LOCATION_RICHARDSON_HUNTINGSUPPLIES_NAME",
+      "name": "Richardson Huntingsupplies"
+    },
+    {
+      "key": "LOCATION_RICHARDSON_JEWELRY_NAME",
+      "name": "Richardson Jewelry"
+    },
+    {
+      "key": "LOCATION_RICKIES_TIRES_CO_NAME",
+      "name": "Rickies Tires Co"
+    },
+    {
+      "key": "LOCATION_RICOS_CONVENIENCESTORE_NAME",
+      "name": "Ricos Conveniencestore"
+    },
+    {
+      "key": "LOCATION_RICO_HUXLEY_HOTELS_NAME",
+      "name": "Rico Huxley Hotels"
+    },
+    {
+      "key": "LOCATION_RIDEANDGLIDE_NAME",
+      "name": "Rideandglide"
+    },
+    {
+      "key": "LOCATION_RIDEOUTCUSTOMS_NAME",
+      "name": "Rideoutcustoms"
+    },
+    {
+      "key": "LOCATION_RIGHTIO_CASHANDCARRY_NAME",
+      "name": "Rightio Cashandcarry"
+    },
+    {
+      "key": "LOCATION_RIMINI_MALL_NAME",
+      "name": "Rimini Mall"
+    },
+    {
+      "key": "LOCATION_RISEANDROAST_NAME",
+      "name": "Riseandroast"
+    },
+    {
+      "key": "LOCATION_ROBINSONSBAKERY_NAME",
+      "name": "Robinsonsbakery"
+    },
+    {
+      "key": "LOCATION_ROBUSTACOFFEEHOUSE_NAME",
+      "name": "Robustacoffeehouse"
+    },
+    {
+      "key": "LOCATION_ROCOCORICH_NAME",
+      "name": "Rococorich"
+    },
+    {
+      "key": "LOCATION_RODGERSRANCH_SHOOTINGRANGE_NAME",
+      "name": "Rodgersranch Shootingrange"
+    },
+    {
+      "key": "LOCATION_RODRIGOS_HARDWARE_NAME",
+      "name": "Rodrigos Hardware"
+    },
+    {
+      "key": "LOCATION_RONGASSTATION_NAME",
+      "name": "Rongasstation"
+    },
+    {
+      "key": "LOCATION_RON_NAME",
+      "name": "Ron"
+    },
+    {
+      "key": "LOCATION_ROOM_701_NAME",
+      "name": "Room 701"
+    },
+    {
+      "key": "LOCATION_ROSITACAFE_NAME",
+      "name": "Rositacafe"
+    },
+    {
+      "key": "LOCATION_ROVALJEWELRY_NAME",
+      "name": "Rovaljewelry"
+    },
+    {
+      "key": "LOCATION_ROYALBUFFET_CRUISELINES_NAME",
+      "name": "Royalbuffet Cruiselines"
+    },
+    {
+      "key": "LOCATION_ROYAL_BAY_MARINA_NAME",
+      "name": "Royal Bay Marina"
+    },
+    {
+      "key": "LOCATION_RULOBAKERY_NAME",
+      "name": "Rulobakery"
+    },
+    {
+      "key": "LOCATION_RUSHWOOD_LOGGING_CO_NAME",
+      "name": "Rushwood Logging Co"
+    },
+    {
+      "key": "LOCATION_RUSTYANCHOR_NAME",
+      "name": "Rustyanchor"
+    },
+    {
+      "key": "LOCATION_RUSTYWILLIS_HUNTING_NAME",
+      "name": "Rustywillis Hunting"
+    },
+    {
+      "key": "LOCATION_RUSTY_TOWN_NAME",
+      "name": "Rusty Town"
+    },
+    {
+      "key": "LOCATION_RUTHANDTAMARS_MARKET_NAME",
+      "name": "Ruthandtamars Market"
+    },
+    {
+      "key": "LOCATION_SABERCARGO_NAME",
+      "name": "Sabercargo"
+    },
+    {
+      "key": "LOCATION_SACREDCOW_NAME",
+      "name": "Sacredcow"
+    },
+    {
+      "key": "LOCATION_SAFEHANDS_NAME",
+      "name": "Safehands"
+    },
+    {
+      "key": "LOCATION_SAFIARESTAURANT_NAME",
+      "name": "Safiarestaurant"
+    },
+    {
+      "key": "LOCATION_SAGO_PALM_CONSTRUCTION_NAME",
+      "name": "Sago Palm Construction"
+    },
+    {
+      "key": "LOCATION_SAHARAARENA_NAME",
+      "name": "Saharaarena"
+    },
+    {
+      "key": "LOCATION_SAHARA_NAME",
+      "name": "Sahara"
+    },
+    {
+      "key": "LOCATION_SAHARA_NETWORK_DATA_CENTER_NAME",
+      "name": "Sahara Network Data Center"
+    },
+    {
+      "key": "LOCATION_SALONBELLE_NAME",
+      "name": "Salonbelle"
+    },
+    {
+      "key": "LOCATION_SALONPAREZ_NAME",
+      "name": "Salonparez"
+    },
+    {
+      "key": "LOCATION_SALTYSEAGUL_NAME",
+      "name": "Saltyseagul"
+    },
+    {
+      "key": "LOCATION_SAMUELS_CARPENTRY_NAME",
+      "name": "Samuels Carpentry"
+    },
+    {
+      "key": "LOCATION_SAN4SANGANG_STASHHOUSE_NAME",
+      "name": "San4Sangang Stashhouse"
+    },
+    {
+      "key": "LOCATION_SANDCRABCAFE_NAME",
+      "name": "Sandcrabcafe"
+    },
+    {
+      "key": "LOCATION_SANDSOFTIME_NAME",
+      "name": "Sandsoftime"
+    },
+    {
+      "key": "LOCATION_SANTOCAPRA_NAME",
+      "name": "Santocapra"
+    },
+    {
+      "key": "LOCATION_SARAS_UNISEXSALON_NAME",
+      "name": "Saras Unisexsalon"
+    },
+    {
+      "key": "LOCATION_SARENASSTORE_NAME",
+      "name": "Sarenasstore"
+    },
+    {
+      "key": "LOCATION_SAUNDERS_AIRFIELD_NAME",
+      "name": "Saunders Airfield"
+    },
+    {
+      "key": "LOCATION_SCARRED_TATTOO_NAME",
+      "name": "Scarred Tattoo"
+    },
+    {
+      "key": "LOCATION_SCHLOTTCONSTRUCTION_NAME",
+      "name": "Schlottconstruction"
+    },
+    {
+      "key": "LOCATION_SEQUOIATHEATER_NAME",
+      "name": "Sequoiatheater"
+    },
+    {
+      "key": "LOCATION_SEVILLE_TOWER_NAME",
+      "name": "Seville Tower"
+    },
+    {
+      "key": "LOCATION_SHADY_GROVE_MALL_NAME",
+      "name": "Shady Grove Mall"
+    },
+    {
+      "key": "LOCATION_SHELLARDFARM_NAME",
+      "name": "Shellardfarm"
+    },
+    {
+      "key": "LOCATION_SHILOH_APARTMENTS_NAME",
+      "name": "Shiloh Apartments"
+    },
+    {
+      "key": "LOCATION_SHIPSHAPES_NAME",
+      "name": "Shipshapes"
+    },
+    {
+      "key": "LOCATION_SHOREFRONTHQ_NAME",
+      "name": "Shorefronthq"
+    },
+    {
+      "key": "LOCATION_SHOREFRONT_NAME",
+      "name": "Shorefront"
+    },
+    {
+      "key": "LOCATION_SHORELINESOUVENIRS_NAME",
+      "name": "Shorelinesouvenirs"
+    },
+    {
+      "key": "LOCATION_SHORELINETAVERN_NAME",
+      "name": "Shorelinetavern"
+    },
+    {
+      "key": "LOCATION_SHORELINE_MARKET_NAME",
+      "name": "Shoreline Market"
+    },
+    {
+      "key": "LOCATION_SHOREMAN_SHIPBUILDING_BOATYARD_NAME",
+      "name": "Shoreman Shipbuilding Boatyard"
+    },
+    {
+      "key": "LOCATION_SHORE_CLUB_NAME",
+      "name": "Shore Club"
+    },
+    {
+      "key": "LOCATION_SHRIMPANDSAVE_NAME",
+      "name": "Shrimpandsave"
+    },
+    {
+      "key": "LOCATION_SIMPLYSOUND_NAME",
+      "name": "Simplysound"
+    },
+    {
+      "key": "LOCATION_SINFRONTERANATIONALBANK_NAME",
+      "name": "Sinfronteranationalbank"
+    },
+    {
+      "key": "LOCATION_SIPSTER_NAME",
+      "name": "Sipster"
+    },
+    {
+      "key": "LOCATION_SIRENSCHEST_NAME",
+      "name": "Sirenschest"
+    },
+    {
+      "key": "LOCATION_SITTIGHT_NAME",
+      "name": "Sittight"
+    },
+    {
+      "key": "LOCATION_SIXPROJECTS_NAME",
+      "name": "Sixprojects"
+    },
+    {
+      "key": "LOCATION_SKALA_NAME",
+      "name": "Skala"
+    },
+    {
+      "key": "LOCATION_SKEETERS_NAME",
+      "name": "Skeeters"
+    },
+    {
+      "key": "LOCATION_SKISURGEON_NAME",
+      "name": "Skisurgeon"
+    },
+    {
+      "key": "LOCATION_SKY_GARAGE_NAME",
+      "name": "Sky Garage"
+    },
+    {
+      "key": "LOCATION_SKY_VERANDA_MOTEL_NAME",
+      "name": "Sky Veranda Motel"
+    },
+    {
+      "key": "LOCATION_SLATORTOWING_NAME",
+      "name": "Slatortowing"
+    },
+    {
+      "key": "LOCATION_SLICECITY_NAME",
+      "name": "Slicecity"
+    },
+    {
+      "key": "LOCATION_SLINGER_NAME",
+      "name": "Slinger"
+    },
+    {
+      "key": "LOCATION_SLOPPY_MOLLYS_DOCKYARD_OYSTERS_NAME",
+      "name": "Sloppy Mollys Dockyard Oysters"
+    },
+    {
+      "key": "LOCATION_SNOOZING_MANATEE_MOTEL_NAME",
+      "name": "Snoozing Manatee Motel"
+    },
+    {
+      "key": "LOCATION_SONGBIRDSBISTRO_NAME",
+      "name": "Songbirdsbistro"
+    },
+    {
+      "key": "LOCATION_SOUND4SOUND_NAME",
+      "name": "Sound4Sound"
+    },
+    {
+      "key": "LOCATION_SOUTHSHORETOWER_NAME",
+      "name": "Southshoretower"
+    },
+    {
+      "key": "LOCATION_SOUTHSIDE_PLAZA_NAME",
+      "name": "Southside Plaza"
+    },
+    {
+      "key": "LOCATION_SOUTHSIDE_STORAGE_NAME",
+      "name": "Southside Storage"
+    },
+    {
+      "key": "LOCATION_SOUTHSIDE_UBERMACHT_DEALERS_NAME",
+      "name": "Southside Ubermacht Dealers"
+    },
+    {
+      "key": "LOCATION_SPECTRUMHOTEL_NAME",
+      "name": "Spectrumhotel"
+    },
+    {
+      "key": "LOCATION_SPINITCH_NAME",
+      "name": "Spinitch"
+    },
+    {
+      "key": "LOCATION_SPIRE_THEATRE_NAME",
+      "name": "Spire Theatre"
+    },
+    {
+      "key": "LOCATION_STACKSONSTACKS_NAME",
+      "name": "Stacksonstacks"
+    },
+    {
+      "key": "LOCATION_STARLETMOTEL_NAME",
+      "name": "Starletmotel"
+    },
+    {
+      "key": "LOCATION_STATEGALLERY_NAME",
+      "name": "Stategallery"
+    },
+    {
+      "key": "LOCATION_STATEPRISON_NAME",
+      "name": "Stateprison"
+    },
+    {
+      "key": "LOCATION_STATUSAUTOIMPORTS_NAME",
+      "name": "Statusautoimports"
+    },
+    {
+      "key": "LOCATION_STEALTHESTYLE_NAME",
+      "name": "Stealthestyle"
+    },
+    {
+      "key": "LOCATION_STEAMY_STUDIOS_NAME",
+      "name": "Steamy Studios"
+    },
+    {
+      "key": "LOCATION_STEVENSTRACHANCONSTRUCTION_NAME",
+      "name": "Stevenstrachanconstruction"
+    },
+    {
+      "key": "LOCATION_STILTHOUSE_NAME",
+      "name": "Stilthouse"
+    },
+    {
+      "key": "LOCATION_STOCK305_NAME",
+      "name": "Stock305"
+    },
+    {
+      "key": "LOCATION_STOCKYARDHOTRODS_NAME",
+      "name": "Stockyardhotrods"
+    },
+    {
+      "key": "LOCATION_STOCK_YARD_SMOKE_SHOP_NAME",
+      "name": "Stock Yard Smoke Shop"
+    },
+    {
+      "key": "LOCATION_STONE_HILLS_SAWMILL_NAME",
+      "name": "Stone Hills Sawmill"
+    },
+    {
+      "key": "LOCATION_STORE_N_BOLT_NAME",
+      "name": "Store N Bolt"
+    },
+    {
+      "key": "LOCATION_STVITUSMEDICALCENTER_NAME",
+      "name": "Stvitusmedicalcenter"
+    },
+    {
+      "key": "LOCATION_STVITUSMEDICAL_INTENSIVECARE_NAME",
+      "name": "Stvitusmedical Intensivecare"
+    },
+    {
+      "key": "LOCATION_STYLEITOUT_NAME",
+      "name": "Styleitout"
+    },
+    {
+      "key": "LOCATION_ST_VITUS_PERPETUAL_TREATMENT_CENTER_NAME",
+      "name": "St Vitus Perpetual Treatment Center"
+    },
+    {
+      "key": "LOCATION_SUBURBAN_NAME",
+      "name": "Suburban"
+    },
+    {
+      "key": "LOCATION_SUGARSHACK_NAME",
+      "name": "Sugarshack"
+    },
+    {
+      "key": "LOCATION_SUITSSHIRTSANDSHOES_NAME",
+      "name": "Suitsshirtsandshoes"
+    },
+    {
+      "key": "LOCATION_SUMERIAN_NAME",
+      "name": "Sumerian"
+    },
+    {
+      "key": "LOCATION_SUNLITE_MOTEL_NAME",
+      "name": "Sunlite Motel"
+    },
+    {
+      "key": "LOCATION_SUNNYSIDE_NAME",
+      "name": "Sunnyside"
+    },
+    {
+      "key": "LOCATION_SUNRISEMOTEL_NAME",
+      "name": "Sunrisemotel"
+    },
+    {
+      "key": "LOCATION_SUNRISERVPARK_NAME",
+      "name": "Sunriservpark"
+    },
+    {
+      "key": "LOCATION_SUNRISE_PREMIUM_AUTOS_NAME",
+      "name": "Sunrise Premium Autos"
+    },
+    {
+      "key": "LOCATION_SUN_INTERNATIONAL_MALL_NAME",
+      "name": "Sun International Mall"
+    },
+    {
+      "key": "LOCATION_SUPERFRIKI_NAME",
+      "name": "Superfriki"
+    },
+    {
+      "key": "LOCATION_SUPERIORAUTOPARTS_NAME",
+      "name": "Superiorautoparts"
+    },
+    {
+      "key": "LOCATION_SUPERPRECIOS_NAME",
+      "name": "Superprecios"
+    },
+    {
+      "key": "LOCATION_SWAFFELAAR_NAME",
+      "name": "Swaffelaar"
+    },
+    {
+      "key": "LOCATION_SWALLOW_NAME",
+      "name": "Swallow"
+    },
+    {
+      "key": "LOCATION_SWAMPY_SALS_SAFARI_PARK_NAME",
+      "name": "Swampy Sals Safari Park"
+    },
+    {
+      "key": "LOCATION_SWEETBAY_INN_NAME",
+      "name": "Sweetbay Inn"
+    },
+    {
+      "key": "LOCATION_SWEETRELEAF_NAME",
+      "name": "Sweetreleaf"
+    },
+    {
+      "key": "LOCATION_SWEET_TAYLOR_FARMS_NAME",
+      "name": "Sweet Taylor Farms"
+    },
+    {
+      "key": "LOCATION_SWITCHBACK_POINT_NAME",
+      "name": "Switchback Point"
+    },
+    {
+      "key": "LOCATION_SYNTHETICS_LAB_NAME",
+      "name": "Synthetics Lab"
+    },
+    {
+      "key": "LOCATION_TACOBOMB_NAME",
+      "name": "Tacobomb"
+    },
+    {
+      "key": "LOCATION_TACOJONUDO_NAME",
+      "name": "Tacojonudo"
+    },
+    {
+      "key": "LOCATION_TACTICALOUTLETGUNS_NAME",
+      "name": "Tacticaloutletguns"
+    },
+    {
+      "key": "LOCATION_TANGELO_FRUIT_PACKING_NAME",
+      "name": "Tangelo Fruit Packing"
+    },
+    {
+      "key": "LOCATION_TANTAROBA_NAME",
+      "name": "Tantaroba"
+    },
+    {
+      "key": "LOCATION_TASTY_TEMAKI_NAME",
+      "name": "Tasty Temaki"
+    },
+    {
+      "key": "LOCATION_TECHPOINT_NAME",
+      "name": "Techpoint"
+    },
+    {
+      "key": "LOCATION_TELECOMMUNICATION_TOWER_NAME",
+      "name": "Telecommunication Tower"
+    },
+    {
+      "key": "LOCATION_TELEGRAPHE_NAME",
+      "name": "Telegraphe"
+    },
+    {
+      "key": "LOCATION_TEMNERTECH_NAME",
+      "name": "Temnertech"
+    },
+    {
+      "key": "LOCATION_TEQUESTAGUNSAMMO_NAME",
+      "name": "Tequestagunsammo"
+    },
+    {
+      "key": "LOCATION_TEQUESTA_STRIP_NAME",
+      "name": "Tequesta Strip"
+    },
+    {
+      "key": "LOCATION_TEQUESTA_TIDES_NAME",
+      "name": "Tequesta Tides"
+    },
+    {
+      "key": "LOCATION_THEBANDANA_NAME",
+      "name": "Thebandana"
+    },
+    {
+      "key": "LOCATION_THECHEEKYMUTINEER_NAME",
+      "name": "Thecheekymutineer"
+    },
+    {
+      "key": "LOCATION_THEPIERHOTEL_NAME",
+      "name": "Thepierhotel"
+    },
+    {
+      "key": "LOCATION_THESWEETIEPIE_NAME",
+      "name": "Thesweetiepie"
+    },
+    {
+      "key": "LOCATION_THETRAWLER_NAME",
+      "name": "Thetrawler"
+    },
+    {
+      "key": "LOCATION_THEVAULT_NAME",
+      "name": "Thevault"
+    },
+    {
+      "key": "LOCATION_THE_CHERRY_POPPER_NAME",
+      "name": "The Cherry Popper"
+    },
+    {
+      "key": "LOCATION_THE_SUMERIAN_NAME",
+      "name": "The Sumerian"
+    },
+    {
+      "key": "LOCATION_THIRTYWOLF_NAME",
+      "name": "Thirtywolf"
+    },
+    {
+      "key": "LOCATION_THISTHAT_NAME",
+      "name": "Thisthat"
+    },
+    {
+      "key": "LOCATION_THORPEADVENTURES_NAME",
+      "name": "Thorpeadventures"
+    },
+    {
+      "key": "LOCATION_THREESHEETSLIQUOR_NAME",
+      "name": "Threesheetsliquor"
+    },
+    {
+      "key": "LOCATION_THREE_NEEDLES_RECREATIONAL_AREA_NAME",
+      "name": "Three Needles Recreational Area"
+    },
+    {
+      "key": "LOCATION_TIMELESSPECULIARS_NAME",
+      "name": "Timelesspeculiars"
+    },
+    {
+      "key": "LOCATION_TIMVAPID_NAME",
+      "name": "Timvapid"
+    },
+    {
+      "key": "LOCATION_TISHA_FLEAMARKET_NAME",
+      "name": "Tisha Fleamarket"
+    },
+    {
+      "key": "LOCATION_TOPFASHION_NAME",
+      "name": "Topfashion"
+    },
+    {
+      "key": "LOCATION_TORRERIBREAD_NAME",
+      "name": "Torreribread"
+    },
+    {
+      "key": "LOCATION_TORTOISE_HEAD_NAME",
+      "name": "Tortoise Head"
+    },
+    {
+      "key": "LOCATION_TRAIN360GYM_NAME",
+      "name": "Train360Gym"
+    },
+    {
+      "key": "LOCATION_TRANSPORT_SECURITY_SERVICES_NAME",
+      "name": "Transport Security Services"
+    },
+    {
+      "key": "LOCATION_TRAWLS_DEEP_NAME",
+      "name": "Trawls Deep"
+    },
+    {
+      "key": "LOCATION_TRIBALCITY_NAME",
+      "name": "Tribalcity"
+    },
+    {
+      "key": "LOCATION_TROPIK_HAZE_NAME",
+      "name": "Tropik Haze"
+    },
+    {
+      "key": "LOCATION_TROTMANS_SUPERMARKET_NAME",
+      "name": "Trotmans Supermarket"
+    },
+    {
+      "key": "LOCATION_TROUBLEANDSTRIFE_NAME",
+      "name": "Troubleandstrife"
+    },
+    {
+      "key": "LOCATION_TUCKERS_CITRUSFARMS_NAME",
+      "name": "Tuckers Citrusfarms"
+    },
+    {
+      "key": "LOCATION_TUREAUD_BLOCK_COMPANY_NAME",
+      "name": "Tureaud Block Company"
+    },
+    {
+      "key": "LOCATION_TWAPONYA_NAME",
+      "name": "Twaponya"
+    },
+    {
+      "key": "LOCATION_TWOWHEELFURY_NAME",
+      "name": "Twowheelfury"
+    },
+    {
+      "key": "LOCATION_UNBRANDED_FURNITURESTORE_NAME",
+      "name": "Unbranded Furniturestore"
+    },
+    {
+      "key": "LOCATION_UNBRANDED_RADIOTOWEROFFICE_NAME",
+      "name": "Unbranded Radiotoweroffice"
+    },
+    {
+      "key": "LOCATION_UNCLEJACKSLIQUOR_NAME",
+      "name": "Unclejacksliquor"
+    },
+    {
+      "key": "LOCATION_UNCLEOTIS_SOULANDSEAFOOD_NAME",
+      "name": "Uncleotis Soulandseafood"
+    },
+    {
+      "key": "LOCATION_UNDERWATER_RESEARCH_FACILITY_NAME",
+      "name": "Underwater Research Facility"
+    },
+    {
+      "key": "LOCATION_URBANEDGE_NAME",
+      "name": "Urbanedge"
+    },
+    {
+      "key": "LOCATION_URBAN_LEGENDZ_NAME",
+      "name": "Urban Legendz"
+    },
+    {
+      "key": "LOCATION_USNATIONALMAILSERVICE_NAME",
+      "name": "Usnationalmailservice"
+    },
+    {
+      "key": "LOCATION_VALDEMAR_ON_THE_RIVER_NAME",
+      "name": "Valdemar On The River"
+    },
+    {
+      "key": "LOCATION_VALENTINASCUBANCUISINE_NAME",
+      "name": "Valentinascubancuisine"
+    },
+    {
+      "key": "LOCATION_VARGOSGASTATION_HUGOSQUICKMART_NAME",
+      "name": "Vargosgastation Hugosquickmart"
+    },
+    {
+      "key": "LOCATION_VCGIFTS_NAME",
+      "name": "Vcgifts"
+    },
+    {
+      "key": "LOCATION_VCIA_ALLIEDAIR_HANGAR_NAME",
+      "name": "Vcia Alliedair Hangar"
+    },
+    {
+      "key": "LOCATION_VCIA_BUILDING2853_NAME",
+      "name": "Vcia Building2853"
+    },
+    {
+      "key": "LOCATION_VCIA_CENTRALTERMINAL_NAME",
+      "name": "Vcia Centralterminal"
+    },
+    {
+      "key": "LOCATION_VCIA_CONCOURSEE_BUILDING_NAME",
+      "name": "Vcia Concoursee Building"
+    },
+    {
+      "key": "LOCATION_VCIA_DEPARTURES_NAME",
+      "name": "Vcia Departures"
+    },
+    {
+      "key": "LOCATION_VCIA_GATORPARKING_NAME",
+      "name": "Vcia Gatorparking"
+    },
+    {
+      "key": "LOCATION_VCIA_MANATEEPARKING_NAME",
+      "name": "Vcia Manateeparking"
+    },
+    {
+      "key": "LOCATION_VCIA_NAME",
+      "name": "Vcia"
+    },
+    {
+      "key": "LOCATION_VCIA_NORTHTERMINAL_BUILDING_NAME",
+      "name": "Vcia Northterminal Building"
+    },
+    {
+      "key": "LOCATION_VCIA_NORTHTERMINAL_CONCOURSE_NAME",
+      "name": "Vcia Northterminal Concourse"
+    },
+    {
+      "key": "LOCATION_VCIA_NORTHTERMINAL_D6_NAME",
+      "name": "Vcia Northterminal D6"
+    },
+    {
+      "key": "LOCATION_VCIA_SOUTHTERMINAL_BUILDING_NAME",
+      "name": "Vcia Southterminal Building"
+    },
+    {
+      "key": "LOCATION_VCIA_WALKWAY_NAME",
+      "name": "Vcia Walkway"
+    },
+    {
+      "key": "LOCATION_VCIMPORTS_NAME",
+      "name": "Vcimports"
+    },
+    {
+      "key": "LOCATION_VELVET_PALM_EXECUTIVE_MOTEL_NAME",
+      "name": "Velvet Palm Executive Motel"
+    },
+    {
+      "key": "LOCATION_VENTUREAPARTMENTS_NAME",
+      "name": "Ventureapartments"
+    },
+    {
+      "key": "LOCATION_VENUSFITNESS_NAME",
+      "name": "Venusfitness"
+    },
+    {
+      "key": "LOCATION_VERSAL_MARINE_NAME",
+      "name": "Versal Marine"
+    },
+    {
+      "key": "LOCATION_VETIVERMINIMARKET_NAME",
+      "name": "Vetiverminimarket"
+    },
+    {
+      "key": "LOCATION_VICECITY_ARTSCENTER_NAME",
+      "name": "Vicecity Artscenter"
+    },
+    {
+      "key": "LOCATION_VICECITY_COMMUNITYARTSPROJECT_NAME",
+      "name": "Vicecity Communityartsproject"
+    },
+    {
+      "key": "LOCATION_VICECITY_COURTHOUSE_NAME",
+      "name": "Vicecity Courthouse"
+    },
+    {
+      "key": "LOCATION_VICECITY_FIREARMS_NAME",
+      "name": "Vicecity Firearms"
+    },
+    {
+      "key": "LOCATION_VICECITY_GUNPAWN_NAME",
+      "name": "Vicecity Gunpawn"
+    },
+    {
+      "key": "LOCATION_VICECITY_HALL_NAME",
+      "name": "Vicecity Hall"
+    },
+    {
+      "key": "LOCATION_VICECITY_HEIGHTSAPARTMENTS_NAME",
+      "name": "Vicecity Heightsapartments"
+    },
+    {
+      "key": "LOCATION_VICECITY_HOSPITAL_NAME",
+      "name": "Vicecity Hospital"
+    },
+    {
+      "key": "LOCATION_VICECITY_METROSTATION_NAME",
+      "name": "Vicecity Metrostation"
+    },
+    {
+      "key": "LOCATION_VICECITY_PAWN_NAME",
+      "name": "Vicecity Pawn"
+    },
+    {
+      "key": "LOCATION_VICECITY_SHOPPINGPLAZACARPARK_NAME",
+      "name": "Vicecity Shoppingplazacarpark"
+    },
+    {
+      "key": "LOCATION_VICECOMMERCIALREALESTATE_VACANT_NAME",
+      "name": "Vicecommercialrealestate Vacant"
+    },
+    {
+      "key": "LOCATION_VICEDALEWATERANDSEWAGEPLANT_NAME",
+      "name": "Vicedalewaterandsewageplant"
+    },
+    {
+      "key": "LOCATION_VICEDALE_COUNTYDEPTOFHUMANSERVICES_NAME",
+      "name": "Vicedale Countydeptofhumanservices"
+    },
+    {
+      "key": "LOCATION_VICEDALE_FIREDEPARTMENTOUTBUILDING_NAME",
+      "name": "Vicedale Firedepartmentoutbuilding"
+    },
+    {
+      "key": "LOCATION_VICEDALE_POLICEDEPARTMENT_NAME",
+      "name": "Vicedale Policedepartment"
+    },
+    {
+      "key": "LOCATION_VICEDALE_WASTE_WATER_TREATMENT_PLANT_NAME",
+      "name": "Vicedale Waste Water Treatment Plant"
+    },
+    {
+      "key": "LOCATION_VICEDALE_WATERANDSEWAGEDEPT_NAME",
+      "name": "Vicedale Waterandsewagedept"
+    },
+    {
+      "key": "LOCATION_VICEDALE_WATERPOLLUTIONCONTROL_NAME",
+      "name": "Vicedale Waterpollutioncontrol"
+    },
+    {
+      "key": "LOCATION_VICEDECORWAREHOUSE_NAME",
+      "name": "Vicedecorwarehouse"
+    },
+    {
+      "key": "LOCATION_VICEGIFTS_NAME",
+      "name": "Vicegifts"
+    },
+    {
+      "key": "LOCATION_VICEMUSEUMOFARTSANDDESIGN_NAME",
+      "name": "Vicemuseumofartsanddesign"
+    },
+    {
+      "key": "LOCATION_VICEPASS_NAME",
+      "name": "Vicepass"
+    },
+    {
+      "key": "LOCATION_VICEPRINT_NAME",
+      "name": "Viceprint"
+    },
+    {
+      "key": "LOCATION_VICEREDESIGNED_NAME",
+      "name": "Viceredesigned"
+    },
+    {
+      "key": "LOCATION_VICETHRIFTY_NAME",
+      "name": "Vicethrifty"
+    },
+    {
+      "key": "LOCATION_VICEVINYL_NAME",
+      "name": "Vicevinyl"
+    },
+    {
+      "key": "LOCATION_VICE_BUSINESSSOLUTIONS_NAME",
+      "name": "Vice Businesssolutions"
+    },
+    {
+      "key": "LOCATION_VICE_CITY_BOAT_STORAGE_MAINTENANCE_FACILITY_NAME",
+      "name": "Vice City Boat Storage Maintenance Facility"
+    },
+    {
+      "key": "LOCATION_VICE_CITY_CASINO_NAME",
+      "name": "Vice City Casino"
+    },
+    {
+      "key": "LOCATION_VICE_CITY_OCEANARIUM_NAME",
+      "name": "Vice City Oceanarium"
+    },
+    {
+      "key": "LOCATION_VICE_CITY_POLICE_DEPARTMENT_NAME",
+      "name": "Vice City Police Department"
+    },
+    {
+      "key": "LOCATION_VICE_CIVIC_CENTER_NAME",
+      "name": "Vice Civic Center"
+    },
+    {
+      "key": "LOCATION_VICE_DALE_COUNTY_FIRE_RESCUE_STATION_NO35_NAME",
+      "name": "Vice Dale County Fire Rescue Station No35"
+    },
+    {
+      "key": "LOCATION_VICE_DECOR_DISTRICT_NAME",
+      "name": "Vice Decor District"
+    },
+    {
+      "key": "LOCATION_VICE_GARDENS_SHOPPING_PLAZA_NAME",
+      "name": "Vice Gardens Shopping Plaza"
+    },
+    {
+      "key": "LOCATION_VICE_NOVELTEASE_NAME",
+      "name": "Vice Noveltease"
+    },
+    {
+      "key": "LOCATION_VICE_SEVEN_CONDOMINIUMS_BAR_NAME",
+      "name": "Vice Seven Condominiums Bar"
+    },
+    {
+      "key": "LOCATION_VICE_SEVEN_CONDOMINIUMS_NAME",
+      "name": "Vice Seven Condominiums"
+    },
+    {
+      "key": "LOCATION_VICTORIA_LEE_JEWELER_NAME",
+      "name": "Victoria Lee Jeweler"
+    },
+    {
+      "key": "LOCATION_VICTORSAUTOCARE_NAME",
+      "name": "Victorsautocare"
+    },
+    {
+      "key": "LOCATION_VINNIESTOWINGGARAGE_NAME",
+      "name": "Vinniestowinggarage"
+    },
+    {
+      "key": "LOCATION_VISITORMOTEL_NAME",
+      "name": "Visitormotel"
+    },
+    {
+      "key": "LOCATION_VISTA_AL_MAR_APARTMENTS_NAME",
+      "name": "Vista Al Mar Apartments"
+    },
+    {
+      "key": "LOCATION_VIVISVEGANDELI_NAME",
+      "name": "Vivisvegandeli"
+    },
+    {
+      "key": "LOCATION_VOLCANOCOFFEE_NAME",
+      "name": "Volcanocoffee"
+    },
+    {
+      "key": "LOCATION_WALKER_LIVESTOCK_FARM_NAME",
+      "name": "Walker Livestock Farm"
+    },
+    {
+      "key": "LOCATION_WAREHOUSE_NAME",
+      "name": "Warehouse"
+    },
+    {
+      "key": "LOCATION_WARMERPLANET_NAME",
+      "name": "Warmerplanet"
+    },
+    {
+      "key": "LOCATION_WARREN_THACKER_MANOR_NAME",
+      "name": "Warren Thacker Manor"
+    },
+    {
+      "key": "LOCATION_WARWICK_NAME",
+      "name": "Warwick"
+    },
+    {
+      "key": "LOCATION_WASHEDSOUVENIRS_NAME",
+      "name": "Washedsouvenirs"
+    },
+    {
+      "key": "LOCATION_WASH_HAUS_NAME",
+      "name": "Wash Haus"
+    },
+    {
+      "key": "LOCATION_WASH_HOUSE_NAME",
+      "name": "Wash House"
+    },
+    {
+      "key": "LOCATION_WASTELANDOFFROAD_NAME",
+      "name": "Wastelandoffroad"
+    },
+    {
+      "key": "LOCATION_WASTE_TRANSFER_SERVICES_NAME",
+      "name": "Waste Transfer Services"
+    },
+    {
+      "key": "LOCATION_WATCHESOFTHEWORLD_NAME",
+      "name": "Watchesoftheworld"
+    },
+    {
+      "key": "LOCATION_WATERFRONT_SUITES_NAME",
+      "name": "Waterfront Suites"
+    },
+    {
+      "key": "LOCATION_WATERTREATMENTWORKSLEONIDA_NAME",
+      "name": "Watertreatmentworksleonida"
+    },
+    {
+      "key": "LOCATION_WATERWAYCOASTALSUPPLY_NAME",
+      "name": "Waterwaycoastalsupply"
+    },
+    {
+      "key": "LOCATION_WATKINSPARTS_NAME",
+      "name": "Watkinsparts"
+    },
+    {
+      "key": "LOCATION_WATSONBAYEMPORIUM_NAME",
+      "name": "Watsonbayemporium"
+    },
+    {
+      "key": "LOCATION_WATSONBAYTATTOO_NAME",
+      "name": "Watsonbaytattoo"
+    },
+    {
+      "key": "LOCATION_WATSONMARINABOATREPAIRS_NAME",
+      "name": "Watsonmarinaboatrepairs"
+    },
+    {
+      "key": "LOCATION_WAVES_NAME",
+      "name": "Waves"
+    },
+    {
+      "key": "LOCATION_WEHAVESHOES_NAME",
+      "name": "Wehaveshoes"
+    },
+    {
+      "key": "LOCATION_WELLSROSA_NAME",
+      "name": "Wellsrosa"
+    },
+    {
+      "key": "LOCATION_WENDYSWONDERS_NAME",
+      "name": "Wendyswonders"
+    },
+    {
+      "key": "LOCATION_WHISLERMOTORSPORT_NAME",
+      "name": "Whislermotorsport"
+    },
+    {
+      "key": "LOCATION_WHITE_SAND_PAWN_NAME",
+      "name": "White Sand Pawn"
+    },
+    {
+      "key": "LOCATION_WILDLANDZOO_NAME",
+      "name": "Wildlandzoo"
+    },
+    {
+      "key": "LOCATION_WILD_HOG_AIRFIELD_NAME",
+      "name": "Wild Hog Airfield"
+    },
+    {
+      "key": "LOCATION_WILLARD_CENTER_NAME",
+      "name": "Willard Center"
+    },
+    {
+      "key": "LOCATION_WILLIESSERVICECENTER_NAME",
+      "name": "Williesservicecenter"
+    },
+    {
+      "key": "LOCATION_WILSONINTERNATIONALSEAPLANES_NAME",
+      "name": "Wilsoninternationalseaplanes"
+    },
+    {
+      "key": "LOCATION_WINFREYCASTIGLIONE_NAME",
+      "name": "Winfreycastiglione"
+    },
+    {
+      "key": "LOCATION_WONDERWHALE_NAME",
+      "name": "Wonderwhale"
+    },
+    {
+      "key": "LOCATION_WONDER_WHALE_ARTISTS_GARDEN_NAME",
+      "name": "Wonder Whale Artists Garden"
+    },
+    {
+      "key": "LOCATION_WOODHATCH_NAME",
+      "name": "Woodhatch"
+    },
+    {
+      "key": "LOCATION_WOODLAND_WHISPER_CABIN_NAME",
+      "name": "Woodland Whisper Cabin"
+    },
+    {
+      "key": "LOCATION_WORNOUTWAREHOUSE_NAME",
+      "name": "Wornoutwarehouse"
+    },
+    {
+      "key": "LOCATION_WSKREALESTATEGROUP_NAME",
+      "name": "Wskrealestategroup"
+    },
+    {
+      "key": "LOCATION_WYMANS_AUTO_SALVAGE_NAME",
+      "name": "Wymans Auto Salvage"
+    },
+    {
+      "key": "LOCATION_XEROGAS247_NAME",
+      "name": "Xerogas247"
+    },
+    {
+      "key": "LOCATION_XEROGASTATION_NAME",
+      "name": "Xerogastation"
+    },
+    {
+      "key": "LOCATION_XERO_DRAPER_REFINERY_NAME",
+      "name": "Xero Draper Refinery"
+    },
+    {
+      "key": "LOCATION_XTWN_NAME",
+      "name": "Xtwn"
+    },
+    {
+      "key": "LOCATION_XYZMARKET_NAME",
+      "name": "Xyzmarket"
+    },
+    {
+      "key": "LOCATION_YHOTEL_NAME",
+      "name": "Yhotel"
+    },
+    {
+      "key": "LOCATION_YUMATACO_NAME",
+      "name": "Yumataco"
+    },
+    {
+      "key": "LOCATION_Y_RELAX_NAME",
+      "name": "Y Relax"
+    },
+    {
+      "key": "LOCATION_ZAKSLIQUOR_NAME",
+      "name": "Zaksliquor"
+    },
+    {
+      "key": "LOCATION_ZEKES_GADGETS_NAME",
+      "name": "Zekes Gadgets"
+    },
+    {
+      "key": "LOCATION_ZENITH_NAME",
+      "name": "Zenith"
+    },
+    {
+      "key": "LOCATION_ZENONS_PAWN_NAME",
+      "name": "Zenons Pawn"
+    },
+    {
+      "key": "LOCATION_ZIGGYS_AUTOBODYSHOP_NAME",
+      "name": "Ziggys Autobodyshop"
+    },
+    {
+      "key": "REGION_ABISMO_KEY_NAME",
+      "name": "Region Abismo Key"
+    },
+    {
+      "key": "REGION_AMBROSIA_NAME",
+      "name": "Region Ambrosia"
+    },
+    {
+      "key": "REGION_ATLANTIC_ISLAND_NAME",
+      "name": "Region Atlantic Island"
+    },
+    {
+      "key": "REGION_BALSERO_NAME",
+      "name": "Region Balsero"
+    },
+    {
+      "key": "REGION_BAYSIDE_NAME",
+      "name": "Region Bayside"
+    },
+    {
+      "key": "REGION_BELPOINT_NAME",
+      "name": "Region Belpoint"
+    },
+    {
+      "key": "REGION_BELVILLE_NAME",
+      "name": "Region Belville"
+    },
+    {
+      "key": "REGION_BIG_PINE_NAME",
+      "name": "Region Big Pine"
+    },
+    {
+      "key": "REGION_BLUEGRASS_NAME",
+      "name": "Region Bluegrass"
+    },
+    {
+      "key": "REGION_BOBCAT_KEY_NAME",
+      "name": "Region Bobcat Key"
+    },
+    {
+      "key": "REGION_BONANZA_NAME",
+      "name": "Region Bonanza"
+    },
+    {
+      "key": "REGION_BREAKWATER_QUARRY_NAME",
+      "name": "Region Breakwater Quarry"
+    },
+    {
+      "key": "REGION_BUCKSKIN_SWAMP_NAME",
+      "name": "Region Buckskin Swamp"
+    },
+    {
+      "key": "REGION_CAPRI_NAME",
+      "name": "Region Capri"
+    },
+    {
+      "key": "REGION_CASANOVA_ISLAND_NAME",
+      "name": "Region Casanova Island"
+    },
+    {
+      "key": "REGION_CATALAN_ISLAND_NAME",
+      "name": "Region Catalan Island"
+    },
+    {
+      "key": "REGION_CATALAN_KEY_NAME",
+      "name": "Region Catalan Key"
+    },
+    {
+      "key": "REGION_CORSAIRKEY_NAME",
+      "name": "Region Corsairkey"
+    },
+    {
+      "key": "REGION_CROSSTOWN_NAME",
+      "name": "Region Crosstown"
+    },
+    {
+      "key": "REGION_CRUDE_ISLANDS_NAME",
+      "name": "Region Crude Islands"
+    },
+    {
+      "key": "REGION_DALTON_NAME",
+      "name": "Region Dalton"
+    },
+    {
+      "key": "REGION_DECOR_DISTRICT_NAME",
+      "name": "Region Decor District"
+    },
+    {
+      "key": "REGION_DOWNTOWN_NAME",
+      "name": "Region Downtown"
+    },
+    {
+      "key": "REGION_DRAPER_ISLAND_NAME",
+      "name": "Region Draper Island"
+    },
+    {
+      "key": "REGION_EMERALD_SPRINGS_NAME",
+      "name": "Region Emerald Springs"
+    },
+    {
+      "key": "REGION_FEATHERSTONE_ISLAND_NAME",
+      "name": "Region Featherstone Island"
+    },
+    {
+      "key": "REGION_FLAMINGO_ISLAND_NAME",
+      "name": "Region Flamingo Island"
+    },
+    {
+      "key": "REGION_FRAMPTON_ISLAND_NAME",
+      "name": "Region Frampton Island"
+    },
+    {
+      "key": "REGION_FROGSWATER_NAME",
+      "name": "Region Frogswater"
+    },
+    {
+      "key": "REGION_GELLHORN_NAME",
+      "name": "Region Gellhorn"
+    },
+    {
+      "key": "REGION_GLORIANA_KEY_NAME",
+      "name": "Region Gloriana Key"
+    },
+    {
+      "key": "REGION_GOOSE_KEY_NAME",
+      "name": "Region Goose Key"
+    },
+    {
+      "key": "REGION_GRASSRIVERS_NAME",
+      "name": "Region Grassrivers"
+    },
+    {
+      "key": "REGION_GRAYSON_NAME",
+      "name": "Region Grayson"
+    },
+    {
+      "key": "REGION_HAMLET_NAME",
+      "name": "Region Hamlet"
+    },
+    {
+      "key": "REGION_HYDE_ISLAND_NAME",
+      "name": "Region Hyde Island"
+    },
+    {
+      "key": "REGION_KELLY_COUNTY_E_NAME",
+      "name": "Region Kelly County E"
+    },
+    {
+      "key": "REGION_KELLY_COUNTY_NAME",
+      "name": "Region Kelly County"
+    },
+    {
+      "key": "REGION_KEY_LENTO_NAME",
+      "name": "Region Key Lento"
+    },
+    {
+      "key": "REGION_LA_PERLE_NAME",
+      "name": "Region La Perle"
+    },
+    {
+      "key": "REGION_LEAF_LINKS_NAME",
+      "name": "Region Leaf Links"
+    },
+    {
+      "key": "REGION_LEONARD_COUNTY_NAME",
+      "name": "Region Leonard County"
+    },
+    {
+      "key": "REGION_LEONIDA_KEYS_NAME",
+      "name": "Region Leonida Keys"
+    },
+    {
+      "key": "REGION_LEONIDA_NAME",
+      "name": "Region Leonida"
+    },
+    {
+      "key": "REGION_LITTLE_CUBA_NAME",
+      "name": "Region Little Cuba"
+    },
+    {
+      "key": "REGION_LITTLE_HARDIN_ISLAND_NAME",
+      "name": "Region Little Hardin Island"
+    },
+    {
+      "key": "REGION_LUMMOX_COUNTY_NAME",
+      "name": "Region Lummox County"
+    },
+    {
+      "key": "REGION_LUMMOX_COUNTY_SW_NAME",
+      "name": "Region Lummox County Sw"
+    },
+    {
+      "key": "REGION_MANIFEST_CANYON_NAME",
+      "name": "Region Manifest Canyon"
+    },
+    {
+      "key": "REGION_MARIANA_COUNTY_NAME",
+      "name": "Region Mariana County"
+    },
+    {
+      "key": "REGION_MAROON_KEY_NAME",
+      "name": "Region Maroon Key"
+    },
+    {
+      "key": "REGION_MILEZERO_AIRBASE_NAME",
+      "name": "Region Milezero Airbase"
+    },
+    {
+      "key": "REGION_MILLPORT_NAME",
+      "name": "Region Millport"
+    },
+    {
+      "key": "REGION_MOREAU_POINT_NAME",
+      "name": "Region Moreau Point"
+    },
+    {
+      "key": "REGION_MOUNT_KALAGA_PARK_NAME",
+      "name": "Region Mount Kalaga Park"
+    },
+    {
+      "key": "REGION_OCEAN_BEACH_NAME",
+      "name": "Region Ocean Beach"
+    },
+    {
+      "key": "REGION_OLDBY_ISLAND_NAME",
+      "name": "Region Oldby Island"
+    },
+    {
+      "key": "REGION_PEACOCK_BAY_NAME",
+      "name": "Region Peacock Bay"
+    },
+    {
+      "key": "REGION_PEACOCK_ESTATES_NAME",
+      "name": "Region Peacock Estates"
+    },
+    {
+      "key": "REGION_PELICAN_VALLEY_NAME",
+      "name": "Region Pelican Valley"
+    },
+    {
+      "key": "REGION_PENMARCH_ISLE_NAME",
+      "name": "Region Penmarch Isle"
+    },
+    {
+      "key": "REGION_PERMIT_KEYS_NAME",
+      "name": "Region Permit Keys"
+    },
+    {
+      "key": "REGION_PORT_GELLHORN_NAME",
+      "name": "Region Port Gellhorn"
+    },
+    {
+      "key": "REGION_PORT_VC_NAME",
+      "name": "Region Port Vc"
+    },
+    {
+      "key": "REGION_RIALTO_ISLANDS_NAME",
+      "name": "Region Rialto Islands"
+    },
+    {
+      "key": "REGION_RICHARD_BAREBONE_NAME",
+      "name": "Region Richard Barebone"
+    },
+    {
+      "key": "REGION_RIQUEZAS_KEYS_NAME",
+      "name": "Region Riquezas Keys"
+    },
+    {
+      "key": "REGION_ROCKRIDGE_NAME",
+      "name": "Region Rockridge"
+    },
+    {
+      "key": "REGION_SAINT_ATTAWAY_ISLAND_NAME",
+      "name": "Region Saint Attaway Island"
+    },
+    {
+      "key": "REGION_SALTON_ISLAND_NAME",
+      "name": "Region Salton Island"
+    },
+    {
+      "key": "REGION_SALTON_NAME",
+      "name": "Region Salton"
+    },
+    {
+      "key": "REGION_SANDBARS_NAME",
+      "name": "Region Sandbars"
+    },
+    {
+      "key": "REGION_SHARKTOOTH_ISLAND_NAME",
+      "name": "Region Sharktooth Island"
+    },
+    {
+      "key": "REGION_SHOELESS_KEYS_NAME",
+      "name": "Region Shoeless Keys"
+    },
+    {
+      "key": "REGION_SOUTHSIDE_NAME",
+      "name": "Region Southside"
+    },
+    {
+      "key": "REGION_SOUTHWIND_NAME",
+      "name": "Region Southwind"
+    },
+    {
+      "key": "REGION_STARFISH_ISLAND_NAME",
+      "name": "Region Starfish Island"
+    },
+    {
+      "key": "REGION_STOCKYARD_NAME",
+      "name": "Region Stockyard"
+    },
+    {
+      "key": "REGION_TEQUESTA_NAME",
+      "name": "Region Tequesta"
+    },
+    {
+      "key": "REGION_TEQUESTA_RETREAT_NAME",
+      "name": "Region Tequesta Retreat"
+    },
+    {
+      "key": "REGION_USA_NAME",
+      "name": "Region Usa"
+    },
+    {
+      "key": "REGION_VCIA_NAME",
+      "name": "Region Vcia"
+    },
+    {
+      "key": "REGION_VESPUCCI_ISLAND_NAME",
+      "name": "Region Vespucci Island"
+    },
+    {
+      "key": "REGION_VICE_BEACH_NAME",
+      "name": "Region Vice Beach"
+    },
+    {
+      "key": "REGION_VICE_CITY_NAME",
+      "name": "Region Vice City"
+    },
+    {
+      "key": "REGION_VICE_COUNTY_NAME",
+      "name": "Region Vice County"
+    },
+    {
+      "key": "REGION_VICE_COUNTY_S_NAME",
+      "name": "Region Vice County S"
+    },
+    {
+      "key": "REGION_VICE_COUNTY_W_NAME",
+      "name": "Region Vice County W"
+    },
+    {
+      "key": "REGION_VINEWOOD_BEACH_NAME",
+      "name": "Region Vinewood Beach"
+    },
+    {
+      "key": "REGION_WANING_SANDS_NAME",
+      "name": "Region Waning Sands"
+    },
+    {
+      "key": "REGION_WASHINGTON_BEACH_NAME",
+      "name": "Region Washington Beach"
+    },
+    {
+      "key": "REGION_WASHINGTON_ISLAND_NAME",
+      "name": "Region Washington Island"
+    },
+    {
+      "key": "REGION_WATSON_BAY_NAME",
+      "name": "Region Watson Bay"
+    },
+    {
+      "key": "REGION_WAXMAN_ISLAND_NAME",
+      "name": "Region Waxman Island"
+    },
+    {
+      "key": "REGION_WILDHOG_NAME",
+      "name": "Region Wildhog"
+    },
+    {
+      "key": "REGION_ZEPHYR_ISLAND_NAME",
+      "name": "Region Zephyr Island"
+    },
+    {
+      "key": "STEET_120_NAME",
+      "name": "Steet 120"
+    },
+    {
+      "key": "STREET_10_NAME",
+      "name": "Street 10"
+    },
+    {
+      "key": "STREET_183_NAME",
+      "name": "Street 183"
+    },
+    {
+      "key": "STREET_19THEXT_NAME",
+      "name": "Street 19Thext"
+    },
+    {
+      "key": "STREET_1_NAME",
+      "name": "Street 1"
+    },
+    {
+      "key": "STREET_25_NAME",
+      "name": "Street 25"
+    },
+    {
+      "key": "STREET_27_NAME",
+      "name": "Street 27"
+    },
+    {
+      "key": "STREET_297_NAME",
+      "name": "Street 297"
+    },
+    {
+      "key": "STREET_32_NAME",
+      "name": "Street 32"
+    },
+    {
+      "key": "STREET_35_NAME",
+      "name": "Street 35"
+    },
+    {
+      "key": "STREET_404_NAME",
+      "name": "Street 404"
+    },
+    {
+      "key": "STREET_45_NAME",
+      "name": "Street 45"
+    },
+    {
+      "key": "STREET_628_NAME",
+      "name": "Street 628"
+    },
+    {
+      "key": "STREET_70_NAME",
+      "name": "Street 70"
+    },
+    {
+      "key": "STREET_73_NAME",
+      "name": "Street 73"
+    },
+    {
+      "key": "STREET_7A_NAME",
+      "name": "Street 7A"
+    },
+    {
+      "key": "STREET_82_NAME",
+      "name": "Street 82"
+    },
+    {
+      "key": "STREET_97_NAME",
+      "name": "Street 97"
+    },
+    {
+      "key": "STREET_9_NAME",
+      "name": "Street 9"
+    },
+    {
+      "key": "STREET_ACACIA_NAME",
+      "name": "Street Acacia"
+    },
+    {
+      "key": "STREET_ADMIRALCAUSEWAY_NAME",
+      "name": "Street Admiralcauseway"
+    },
+    {
+      "key": "STREET_ADMIRALDRIVE_NAME",
+      "name": "Street Admiraldrive"
+    },
+    {
+      "key": "STREET_AEROSTAT_ROAD_NAME",
+      "name": "Street Aerostat Road"
+    },
+    {
+      "key": "STREET_ALLIGATORPEAR_NAME",
+      "name": "Street Alligatorpear"
+    },
+    {
+      "key": "STREET_AMINITA_NAME",
+      "name": "Street Aminita"
+    },
+    {
+      "key": "STREET_ARANCIA_COURT_NAME",
+      "name": "Street Arancia Court"
+    },
+    {
+      "key": "STREET_AROWANA_NAME",
+      "name": "Street Arowana"
+    },
+    {
+      "key": "STREET_ASH_NAME",
+      "name": "Street Ash"
+    },
+    {
+      "key": "STREET_ATLANTICAVE_NAME",
+      "name": "Street Atlanticave"
+    },
+    {
+      "key": "STREET_ATLANTICCT_NAME",
+      "name": "Street Atlanticct"
+    },
+    {
+      "key": "STREET_AURORALANE_NAME",
+      "name": "Street Auroralane"
+    },
+    {
+      "key": "STREET_AZALEA_NAME",
+      "name": "Street Azalea"
+    },
+    {
+      "key": "STREET_AZELIA_NAME",
+      "name": "Street Azelia"
+    },
+    {
+      "key": "STREET_BARENTINE_NAME",
+      "name": "Street Barentine"
+    },
+    {
+      "key": "STREET_BARLOW_NAME",
+      "name": "Street Barlow"
+    },
+    {
+      "key": "STREET_BARNACLE_NAME",
+      "name": "Street Barnacle"
+    },
+    {
+      "key": "STREET_BARRACUDA_WAY_NAME",
+      "name": "Street Barracuda Way"
+    },
+    {
+      "key": "STREET_BASIN_NAME",
+      "name": "Street Basin"
+    },
+    {
+      "key": "STREET_BASTION_NAME",
+      "name": "Street Bastion"
+    },
+    {
+      "key": "STREET_BAYPOINT_NAME",
+      "name": "Street Baypoint"
+    },
+    {
+      "key": "STREET_BAYSIDE_NAME",
+      "name": "Street Bayside"
+    },
+    {
+      "key": "STREET_BAYVIEW_NAME",
+      "name": "Street Bayview"
+    },
+    {
+      "key": "STREET_BAYWOOD_NAME",
+      "name": "Street Baywood"
+    },
+    {
+      "key": "STREET_BEACON_NAME",
+      "name": "Street Beacon"
+    },
+    {
+      "key": "STREET_BEAR_NAME",
+      "name": "Street Bear"
+    },
+    {
+      "key": "STREET_BEAUMONT_NAME",
+      "name": "Street Beaumont"
+    },
+    {
+      "key": "STREET_BINNACLE_NAME",
+      "name": "Street Binnacle"
+    },
+    {
+      "key": "STREET_BIRCH_NAME",
+      "name": "Street Birch"
+    },
+    {
+      "key": "STREET_BOGWOOD_NAME",
+      "name": "Street Bogwood"
+    },
+    {
+      "key": "STREET_BONITA_NAME",
+      "name": "Street Bonita"
+    },
+    {
+      "key": "STREET_BOOTYROAD_NAME",
+      "name": "Street Bootyroad"
+    },
+    {
+      "key": "STREET_BOUNDARYROAD_NAME",
+      "name": "Street Boundaryroad"
+    },
+    {
+      "key": "STREET_BOWSPRIT_NAME",
+      "name": "Street Bowsprit"
+    },
+    {
+      "key": "STREET_BRIARWOOD_COURT_NAME",
+      "name": "Street Briarwood Court"
+    },
+    {
+      "key": "STREET_BUCKEYE_NAME",
+      "name": "Street Buckeye"
+    },
+    {
+      "key": "STREET_BULLSHARK_NAME",
+      "name": "Street Bullshark"
+    },
+    {
+      "key": "STREET_BUSHWACK_NAME",
+      "name": "Street Bushwack"
+    },
+    {
+      "key": "STREET_BUSH_NAME",
+      "name": "Street Bush"
+    },
+    {
+      "key": "STREET_BUTTERNUT_NAME",
+      "name": "Street Butternut"
+    },
+    {
+      "key": "STREET_CABEGA_NAME",
+      "name": "Street Cabega"
+    },
+    {
+      "key": "STREET_CALDERONE_NAME",
+      "name": "Street Calderone"
+    },
+    {
+      "key": "STREET_CALEDONIA_NAME",
+      "name": "Street Caledonia"
+    },
+    {
+      "key": "STREET_CALLEPARAISO_NAME",
+      "name": "Street Calleparaiso"
+    },
+    {
+      "key": "STREET_CALYPSOAVE_NAME",
+      "name": "Street Calypsoave"
+    },
+    {
+      "key": "STREET_CANGREJO_NAME",
+      "name": "Street Cangrejo"
+    },
+    {
+      "key": "STREET_CARAVEL_COURT_NAME",
+      "name": "Street Caravel Court"
+    },
+    {
+      "key": "STREET_CARGOROAD_NAME",
+      "name": "Street Cargoroad"
+    },
+    {
+      "key": "STREET_CASCADE_DRIVE_NAME",
+      "name": "Street Cascade Drive"
+    },
+    {
+      "key": "STREET_CASSIA_NAME",
+      "name": "Street Cassia"
+    },
+    {
+      "key": "STREET_CATALANBLVD_NAME",
+      "name": "Street Catalanblvd"
+    },
+    {
+      "key": "STREET_CATALANWAY_NAME",
+      "name": "Street Catalanway"
+    },
+    {
+      "key": "STREET_CAVALRY_NAME",
+      "name": "Street Cavalry"
+    },
+    {
+      "key": "STREET_CEDARBANKS_NAME",
+      "name": "Street Cedarbanks"
+    },
+    {
+      "key": "STREET_CEDAR_NAME",
+      "name": "Street Cedar"
+    },
+    {
+      "key": "STREET_CHASTITY_NAME",
+      "name": "Street Chastity"
+    },
+    {
+      "key": "STREET_CHESTNUT_NAME",
+      "name": "Street Chestnut"
+    },
+    {
+      "key": "STREET_CHICKWEED_NAME",
+      "name": "Street Chickweed"
+    },
+    {
+      "key": "STREET_CICADA_NAME",
+      "name": "Street Cicada"
+    },
+    {
+      "key": "STREET_CLOVISWAY_NAME",
+      "name": "Street Clovisway"
+    },
+    {
+      "key": "STREET_COCONUTCOVE_NAME",
+      "name": "Street Coconutcove"
+    },
+    {
+      "key": "STREET_COONTIE_PALM_LANE_NAME",
+      "name": "Street Coontie Palm Lane"
+    },
+    {
+      "key": "STREET_CORAL_NAME",
+      "name": "Street Coral"
+    },
+    {
+      "key": "STREET_COTTONMOUTH_NAME",
+      "name": "Street Cottonmouth"
+    },
+    {
+      "key": "STREET_CR62_NAME",
+      "name": "Street Cr62"
+    },
+    {
+      "key": "STREET_CRESCENTCOURT_NAME",
+      "name": "Street Crescentcourt"
+    },
+    {
+      "key": "STREET_CRIOLLOWAY_NAME",
+      "name": "Street Criolloway"
+    },
+    {
+      "key": "STREET_CROCKETT_NAME",
+      "name": "Street Crockett"
+    },
+    {
+      "key": "STREET_CROWSNEST_NAME",
+      "name": "Street Crowsnest"
+    },
+    {
+      "key": "STREET_CUBERA_NAME",
+      "name": "Street Cubera"
+    },
+    {
+      "key": "STREET_DAHLIA_NAME",
+      "name": "Street Dahlia"
+    },
+    {
+      "key": "STREET_DELAMORE_NAME",
+      "name": "Street Delamore"
+    },
+    {
+      "key": "STREET_DELPHINO_NAME",
+      "name": "Street Delphino"
+    },
+    {
+      "key": "STREET_DELRIO_NAME",
+      "name": "Street Delrio"
+    },
+    {
+      "key": "STREET_DISCOVERY_NAME",
+      "name": "Street Discovery"
+    },
+    {
+      "key": "STREET_DOGWOOD_NAME",
+      "name": "Street Dogwood"
+    },
+    {
+      "key": "STREET_DOLPHINDRIVE_NAME",
+      "name": "Street Dolphindrive"
+    },
+    {
+      "key": "STREET_DOMINOE_NAME",
+      "name": "Street Dominoe"
+    },
+    {
+      "key": "STREET_DOUGLAS_DRIVE_NAME",
+      "name": "Street Douglas Drive"
+    },
+    {
+      "key": "STREET_DSTREET_NAME",
+      "name": "Street Dstreet"
+    },
+    {
+      "key": "STREET_EASTBUCKLEY_NAME",
+      "name": "Street Eastbuckley"
+    },
+    {
+      "key": "STREET_EASTCANAL_NAME",
+      "name": "Street Eastcanal"
+    },
+    {
+      "key": "STREET_EASTMARIANNA_NAME",
+      "name": "Street Eastmarianna"
+    },
+    {
+      "key": "STREET_EASTROYALE_NAME",
+      "name": "Street Eastroyale"
+    },
+    {
+      "key": "STREET_EGRETLANE_NAME",
+      "name": "Street Egretlane"
+    },
+    {
+      "key": "STREET_ELJOVEN_NAME",
+      "name": "Street Eljoven"
+    },
+    {
+      "key": "STREET_ELM_NAME",
+      "name": "Street Elm"
+    },
+    {
+      "key": "STREET_EMELINE_NAME",
+      "name": "Street Emeline"
+    },
+    {
+      "key": "STREET_EMERALDSPRINGS_NAME",
+      "name": "Street Emeraldsprings"
+    },
+    {
+      "key": "STREET_EMORYAVE_NAME",
+      "name": "Street Emoryave"
+    },
+    {
+      "key": "STREET_ESCALERA_NAME",
+      "name": "Street Escalera"
+    },
+    {
+      "key": "STREET_FAIRVIEW_NAME",
+      "name": "Street Fairview"
+    },
+    {
+      "key": "STREET_FAITHROAD_NAME",
+      "name": "Street Faithroad"
+    },
+    {
+      "key": "STREET_FARMERSWALK_NAME",
+      "name": "Street Farmerswalk"
+    },
+    {
+      "key": "STREET_FIG_NAME",
+      "name": "Street Fig"
+    },
+    {
+      "key": "STREET_FLAMINGO_NAME",
+      "name": "Street Flamingo"
+    },
+    {
+      "key": "STREET_FORESTMILL_NAME",
+      "name": "Street Forestmill"
+    },
+    {
+      "key": "STREET_FORMOSA_NAME",
+      "name": "Street Formosa"
+    },
+    {
+      "key": "STREET_FORTUNA_NAME",
+      "name": "Street Fortuna"
+    },
+    {
+      "key": "STREET_GABLEDRIVE_NAME",
+      "name": "Street Gabledrive"
+    },
+    {
+      "key": "STREET_GALERINA_NAME",
+      "name": "Street Galerina"
+    },
+    {
+      "key": "STREET_GALESTREET_NAME",
+      "name": "Street Galestreet"
+    },
+    {
+      "key": "STREET_GALLERY_NAME",
+      "name": "Street Gallery"
+    },
+    {
+      "key": "STREET_GELLHORN_NAME",
+      "name": "Street Gellhorn"
+    },
+    {
+      "key": "STREET_GLENWOODAVE_NAME",
+      "name": "Street Glenwoodave"
+    },
+    {
+      "key": "STREET_GLORIANAKEY_NAME",
+      "name": "Street Glorianakey"
+    },
+    {
+      "key": "STREET_GRACEAVE_NAME",
+      "name": "Street Graceave"
+    },
+    {
+      "key": "STREET_GRAPE_NAME",
+      "name": "Street Grape"
+    },
+    {
+      "key": "STREET_GREATPLAIN_NAME",
+      "name": "Street Greatplain"
+    },
+    {
+      "key": "STREET_GRISETTE_NAME",
+      "name": "Street Grisette"
+    },
+    {
+      "key": "STREET_GROUPER_NAME",
+      "name": "Street Grouper"
+    },
+    {
+      "key": "STREET_GULF_NAME",
+      "name": "Street Gulf"
+    },
+    {
+      "key": "STREET_GUNWALE_NAME",
+      "name": "Street Gunwale"
+    },
+    {
+      "key": "STREET_HARBORCOVE_NAME",
+      "name": "Street Harborcove"
+    },
+    {
+      "key": "STREET_HARBORKEY_NAME",
+      "name": "Street Harborkey"
+    },
+    {
+      "key": "STREET_HARBORSIDE_NAME",
+      "name": "Street Harborside"
+    },
+    {
+      "key": "STREET_HARBORSOUND_NAME",
+      "name": "Street Harborsound"
+    },
+    {
+      "key": "STREET_HARBORSTREET_NAME",
+      "name": "Street Harborstreet"
+    },
+    {
+      "key": "STREET_HARBORVIEW_NAME",
+      "name": "Street Harborview"
+    },
+    {
+      "key": "STREET_HARDINROAD_NAME",
+      "name": "Street Hardinroad"
+    },
+    {
+      "key": "STREET_HARMONY_NAME",
+      "name": "Street Harmony"
+    },
+    {
+      "key": "STREET_HARROWSCOURT_NAME",
+      "name": "Street Harrowscourt"
+    },
+    {
+      "key": "STREET_HICKORY_NAME",
+      "name": "Street Hickory"
+    },
+    {
+      "key": "STREET_HUEVO_NAME",
+      "name": "Street Huevo"
+    },
+    {
+      "key": "STREET_IBISLANE_NAME",
+      "name": "Street Ibislane"
+    },
+    {
+      "key": "STREET_IGNATIUS_NAME",
+      "name": "Street Ignatius"
+    },
+    {
+      "key": "STREET_INDIGO_NAME",
+      "name": "Street Indigo"
+    },
+    {
+      "key": "STREET_IRONSIDEBRIDGE_NAME",
+      "name": "Street Ironsidebridge"
+    },
+    {
+      "key": "STREET_JACKSON_NAME",
+      "name": "Street Jackson"
+    },
+    {
+      "key": "STREET_JASMINABLVD_NAME",
+      "name": "Street Jasminablvd"
+    },
+    {
+      "key": "STREET_JUPITER_NAME",
+      "name": "Street Jupiter"
+    },
+    {
+      "key": "STREET_KEELHAUL_NAME",
+      "name": "Street Keelhaul"
+    },
+    {
+      "key": "STREET_KINDLYWAY_NAME",
+      "name": "Street Kindlyway"
+    },
+    {
+      "key": "STREET_KINGSTON_NAME",
+      "name": "Street Kingston"
+    },
+    {
+      "key": "STREET_KOKOBLVD_NAME",
+      "name": "Street Kokoblvd"
+    },
+    {
+      "key": "STREET_LAGUNA_NAME",
+      "name": "Street Laguna"
+    },
+    {
+      "key": "STREET_LAKEWOODWAY_NAME",
+      "name": "Street Lakewoodway"
+    },
+    {
+      "key": "STREET_LANGOSTA_NAME",
+      "name": "Street Langosta"
+    },
+    {
+      "key": "STREET_LEMONSTREET_NAME",
+      "name": "Street Lemonstreet"
+    },
+    {
+      "key": "STREET_LEONE_STREET_NAME",
+      "name": "Street Leone Street"
+    },
+    {
+      "key": "STREET_LEPIOTA_NAME",
+      "name": "Street Lepiota"
+    },
+    {
+      "key": "STREET_LEWIS_NAME",
+      "name": "Street Lewis"
+    },
+    {
+      "key": "STREET_LOGGERHEAD_NAME",
+      "name": "Street Loggerhead"
+    },
+    {
+      "key": "STREET_LONGNECKTRAIL_NAME",
+      "name": "Street Longnecktrail"
+    },
+    {
+      "key": "STREET_LONGSHIP_NAME",
+      "name": "Street Longship"
+    },
+    {
+      "key": "STREET_LOOKOUTLANE_NAME",
+      "name": "Street Lookoutlane"
+    },
+    {
+      "key": "STREET_MAGNOLIA_NAME",
+      "name": "Street Magnolia"
+    },
+    {
+      "key": "STREET_MAHI_NAME",
+      "name": "Street Mahi"
+    },
+    {
+      "key": "STREET_MALLARD_NAME",
+      "name": "Street Mallard"
+    },
+    {
+      "key": "STREET_MAMEYCIRCLE_NAME",
+      "name": "Street Mameycircle"
+    },
+    {
+      "key": "STREET_MANGO_NAME",
+      "name": "Street Mango"
+    },
+    {
+      "key": "STREET_MAPLE_NAME",
+      "name": "Street Maple"
+    },
+    {
+      "key": "STREET_MARINAVISTA_NAME",
+      "name": "Street Marinavista"
+    },
+    {
+      "key": "STREET_MARINERSHWY_NAME",
+      "name": "Street Marinershwy"
+    },
+    {
+      "key": "STREET_MARIPOSA_NAME",
+      "name": "Street Mariposa"
+    },
+    {
+      "key": "STREET_MATCHWEED_NAME",
+      "name": "Street Matchweed"
+    },
+    {
+      "key": "STREET_MAYHAWSTREET_NAME",
+      "name": "Street Mayhawstreet"
+    },
+    {
+      "key": "STREET_MEADOWLARK_NAME",
+      "name": "Street Meadowlark"
+    },
+    {
+      "key": "STREET_MILANO_NAME",
+      "name": "Street Milano"
+    },
+    {
+      "key": "STREET_MIRIMAR_NAME",
+      "name": "Street Mirimar"
+    },
+    {
+      "key": "STREET_MOONSTONEHIGHWAY_NAME",
+      "name": "Street Moonstonehighway"
+    },
+    {
+      "key": "STREET_MOREAUAVE_NAME",
+      "name": "Street Moreauave"
+    },
+    {
+      "key": "STREET_NAUTILUS_NAME",
+      "name": "Street Nautilus"
+    },
+    {
+      "key": "STREET_NE10TH_NAME",
+      "name": "Street Ne10Th"
+    },
+    {
+      "key": "STREET_NE13TH_NAME",
+      "name": "Street Ne13Th"
+    },
+    {
+      "key": "STREET_NE14TH_NAME",
+      "name": "Street Ne14Th"
+    },
+    {
+      "key": "STREET_NE15TH_NAME",
+      "name": "Street Ne15Th"
+    },
+    {
+      "key": "STREET_NE16TH_NAME",
+      "name": "Street Ne16Th"
+    },
+    {
+      "key": "STREET_NE17THEXT_NAME",
+      "name": "Street Ne17Thext"
+    },
+    {
+      "key": "STREET_NE17TH_NAME",
+      "name": "Street Ne17Th"
+    },
+    {
+      "key": "STREET_NE18TH_NAME",
+      "name": "Street Ne18Th"
+    },
+    {
+      "key": "STREET_NE19TH_NAME",
+      "name": "Street Ne19Th"
+    },
+    {
+      "key": "STREET_NE1STAVE_NAME",
+      "name": "Street Ne1Stave"
+    },
+    {
+      "key": "STREET_NE1STCT_NAME",
+      "name": "Street Ne1Stct"
+    },
+    {
+      "key": "STREET_NE1ST_NAME",
+      "name": "Street Ne1St"
+    },
+    {
+      "key": "STREET_NE20TH_NAME",
+      "name": "Street Ne20Th"
+    },
+    {
+      "key": "STREET_NE2NDAVE_NAME",
+      "name": "Street Ne2Ndave"
+    },
+    {
+      "key": "STREET_NE2ND_NAME",
+      "name": "Street Ne2Nd"
+    },
+    {
+      "key": "STREET_NE3RDAVE_NAME",
+      "name": "Street Ne3Rdave"
+    },
+    {
+      "key": "STREET_NE3RD_NAME",
+      "name": "Street Ne3Rd"
+    },
+    {
+      "key": "STREET_NE4THAVE_NAME",
+      "name": "Street Ne4Thave"
+    },
+    {
+      "key": "STREET_NE4TH_NAME",
+      "name": "Street Ne4Th"
+    },
+    {
+      "key": "STREET_NE5THAVE_NAME",
+      "name": "Street Ne5Thave"
+    },
+    {
+      "key": "STREET_NE5TH_NAME",
+      "name": "Street Ne5Th"
+    },
+    {
+      "key": "STREET_NE6THAVE_NAME",
+      "name": "Street Ne6Thave"
+    },
+    {
+      "key": "STREET_NE6TH_NAME",
+      "name": "Street Ne6Th"
+    },
+    {
+      "key": "STREET_NE7TH_NAME",
+      "name": "Street Ne7Th"
+    },
+    {
+      "key": "STREET_NE9TH_NAME",
+      "name": "Street Ne9Th"
+    },
+    {
+      "key": "STREET_NEPTUNE_CIRCLE_NAME",
+      "name": "Street Neptune Circle"
+    },
+    {
+      "key": "STREET_NEVICECT_NAME",
+      "name": "Street Nevicect"
+    },
+    {
+      "key": "STREET_NORTHBROOK_NAME",
+      "name": "Street Northbrook"
+    },
+    {
+      "key": "STREET_NORTHCUNNINGHAM_NAME",
+      "name": "Street Northcunningham"
+    },
+    {
+      "key": "STREET_NORTHSIDEAVE_NAME",
+      "name": "Street Northsideave"
+    },
+    {
+      "key": "STREET_NORTHTHOMPSON_NAME",
+      "name": "Street Norththompson"
+    },
+    {
+      "key": "STREET_NORTHVICEAVE_NAME",
+      "name": "Street Northviceave"
+    },
+    {
+      "key": "STREET_NW10THAVE_NAME",
+      "name": "Street Nw10Thave"
+    },
+    {
+      "key": "STREET_NW11THPL_NAME",
+      "name": "Street Nw11Thpl"
+    },
+    {
+      "key": "STREET_NW11TH_NAME",
+      "name": "Street Nw11Th"
+    },
+    {
+      "key": "STREET_NW12THAVE_NAME",
+      "name": "Street Nw12Thave"
+    },
+    {
+      "key": "STREET_NW12THPL_NAME",
+      "name": "Street Nw12Thpl"
+    },
+    {
+      "key": "STREET_NW12TH_NAME",
+      "name": "Street Nw12Th"
+    },
+    {
+      "key": "STREET_NW13THAVE_NAME",
+      "name": "Street Nw13Thave"
+    },
+    {
+      "key": "STREET_NW13TH_NAME",
+      "name": "Street Nw13Th"
+    },
+    {
+      "key": "STREET_NW14THAVE_NAME",
+      "name": "Street Nw14Thave"
+    },
+    {
+      "key": "STREET_NW15THAVE_NAME",
+      "name": "Street Nw15Thave"
+    },
+    {
+      "key": "STREET_NW15TH_NAME",
+      "name": "Street Nw15Th"
+    },
+    {
+      "key": "STREET_NW16THAVE_NAME",
+      "name": "Street Nw16Thave"
+    },
+    {
+      "key": "STREET_NW16TH_NAME",
+      "name": "Street Nw16Th"
+    },
+    {
+      "key": "STREET_NW17THAVE_NAME",
+      "name": "Street Nw17Thave"
+    },
+    {
+      "key": "STREET_NW17TH_NAME",
+      "name": "Street Nw17Th"
+    },
+    {
+      "key": "STREET_NW18THAVE_NAME",
+      "name": "Street Nw18Thave"
+    },
+    {
+      "key": "STREET_NW18TH_NAME",
+      "name": "Street Nw18Th"
+    },
+    {
+      "key": "STREET_NW19TH_NAME",
+      "name": "Street Nw19Th"
+    },
+    {
+      "key": "STREET_NW1STAVE_NAME",
+      "name": "Street Nw1Stave"
+    },
+    {
+      "key": "STREET_NW1ST_NAME",
+      "name": "Street Nw1St"
+    },
+    {
+      "key": "STREET_NW20TH_NAME",
+      "name": "Street Nw20Th"
+    },
+    {
+      "key": "STREET_NW21STPL_NAME",
+      "name": "Street Nw21Stpl"
+    },
+    {
+      "key": "STREET_NW22NDPL_NAME",
+      "name": "Street Nw22Ndpl"
+    },
+    {
+      "key": "STREET_NW23RDWAY_NAME",
+      "name": "Street Nw23Rdway"
+    },
+    {
+      "key": "STREET_NW24THPL_NAME",
+      "name": "Street Nw24Thpl"
+    },
+    {
+      "key": "STREET_NW25THPL_NAME",
+      "name": "Street Nw25Thpl"
+    },
+    {
+      "key": "STREET_NW26TH_NAME",
+      "name": "Street Nw26Th"
+    },
+    {
+      "key": "STREET_NW27TH_NAME",
+      "name": "Street Nw27Th"
+    },
+    {
+      "key": "STREET_NW2NDAVE_NAME",
+      "name": "Street Nw2Ndave"
+    },
+    {
+      "key": "STREET_NW2ND_NAME",
+      "name": "Street Nw2Nd"
+    },
+    {
+      "key": "STREET_NW3RDAVE_NAME",
+      "name": "Street Nw3Rdave"
+    },
+    {
+      "key": "STREET_NW3RD_NAME",
+      "name": "Street Nw3Rd"
+    },
+    {
+      "key": "STREET_NW4THAVE_NAME",
+      "name": "Street Nw4Thave"
+    },
+    {
+      "key": "STREET_NW4THCT_NAME",
+      "name": "Street Nw4Thct"
+    },
+    {
+      "key": "STREET_NW4TH_NAME",
+      "name": "Street Nw4Th"
+    },
+    {
+      "key": "STREET_NW5TH_NAME",
+      "name": "Street Nw5Th"
+    },
+    {
+      "key": "STREET_NW6THAVE_NAME",
+      "name": "Street Nw6Thave"
+    },
+    {
+      "key": "STREET_NW6TH_NAME",
+      "name": "Street Nw6Th"
+    },
+    {
+      "key": "STREET_NW7THAVE_NAME",
+      "name": "Street Nw7Thave"
+    },
+    {
+      "key": "STREET_NW7TH_NAME",
+      "name": "Street Nw7Th"
+    },
+    {
+      "key": "STREET_NW8THAVE_NAME",
+      "name": "Street Nw8Thave"
+    },
+    {
+      "key": "STREET_NW8THPL_NAME",
+      "name": "Street Nw8Thpl"
+    },
+    {
+      "key": "STREET_NW8TH_NAME",
+      "name": "Street Nw8Th"
+    },
+    {
+      "key": "STREET_NW9THAVE_NAME",
+      "name": "Street Nw9Thave"
+    },
+    {
+      "key": "STREET_NW9TH_NAME",
+      "name": "Street Nw9Th"
+    },
+    {
+      "key": "STREET_OCEANBEACH_NAME",
+      "name": "Street Oceanbeach"
+    },
+    {
+      "key": "STREET_OCEANSOUND_NAME",
+      "name": "Street Oceansound"
+    },
+    {
+      "key": "STREET_OCKOLA_NAME",
+      "name": "Street Ockola"
+    },
+    {
+      "key": "STREET_OLDCHICKESAW_NAME",
+      "name": "Street Oldchickesaw"
+    },
+    {
+      "key": "STREET_OLDFORT_NAME",
+      "name": "Street Oldfort"
+    },
+    {
+      "key": "STREET_OLDPOST_NAME",
+      "name": "Street Oldpost"
+    },
+    {
+      "key": "STREET_OLDREEFROAD_NAME",
+      "name": "Street Oldreefroad"
+    },
+    {
+      "key": "STREET_OLDSLIPWAY_NAME",
+      "name": "Street Oldslipway"
+    },
+    {
+      "key": "STREET_OLEANDER_NAME",
+      "name": "Street Oleander"
+    },
+    {
+      "key": "STREET_OMEGA_NAME",
+      "name": "Street Omega"
+    },
+    {
+      "key": "STREET_ORCHARD_NAME",
+      "name": "Street Orchard"
+    },
+    {
+      "key": "STREET_PALLADIA_NAME",
+      "name": "Street Palladia"
+    },
+    {
+      "key": "STREET_PALMETTO_NAME",
+      "name": "Street Palmetto"
+    },
+    {
+      "key": "STREET_PAPAYA_LANE_NAME",
+      "name": "Street Papaya Lane"
+    },
+    {
+      "key": "STREET_PARADIGM_DRIVE_NAME",
+      "name": "Street Paradigm Drive"
+    },
+    {
+      "key": "STREET_PARADISO_NAME",
+      "name": "Street Paradiso"
+    },
+    {
+      "key": "STREET_PEACHPALM_NAME",
+      "name": "Street Peachpalm"
+    },
+    {
+      "key": "STREET_PELICAN_NAME",
+      "name": "Street Pelican"
+    },
+    {
+      "key": "STREET_PENNYBUN_NAME",
+      "name": "Street Pennybun"
+    },
+    {
+      "key": "STREET_PENNYWORT_NAME",
+      "name": "Street Pennywort"
+    },
+    {
+      "key": "STREET_PERSISTENCE_NAME",
+      "name": "Street Persistence"
+    },
+    {
+      "key": "STREET_PIDGEONPLUM_NAME",
+      "name": "Street Pidgeonplum"
+    },
+    {
+      "key": "STREET_PINE_NAME",
+      "name": "Street Pine"
+    },
+    {
+      "key": "STREET_PITCHER_NAME",
+      "name": "Street Pitcher"
+    },
+    {
+      "key": "STREET_PITCHPOLE_NAME",
+      "name": "Street Pitchpole"
+    },
+    {
+      "key": "STREET_PORTSIDE_NAME",
+      "name": "Street Portside"
+    },
+    {
+      "key": "STREET_PORT_VICE_CITY_TUNNEL_NAME",
+      "name": "Street Port Vice City Tunnel"
+    },
+    {
+      "key": "STREET_POWDERHOUSE_NAME",
+      "name": "Street Powderhouse"
+    },
+    {
+      "key": "STREET_POWERSTATION_NAME",
+      "name": "Street Powerstation"
+    },
+    {
+      "key": "STREET_PRAIRECOURT_NAME",
+      "name": "Street Prairecourt"
+    },
+    {
+      "key": "STREET_PROSPERITY_NAME",
+      "name": "Street Prosperity"
+    },
+    {
+      "key": "STREET_PUSLEYLANE_NAME",
+      "name": "Street Pusleylane"
+    },
+    {
+      "key": "STREET_QUEENPALM_NAME",
+      "name": "Street Queenpalm"
+    },
+    {
+      "key": "STREET_RAVELLA_NAME",
+      "name": "Street Ravella"
+    },
+    {
+      "key": "STREET_REEFSTREET_NAME",
+      "name": "Street Reefstreet"
+    },
+    {
+      "key": "STREET_REGENT_COURT_NAME",
+      "name": "Street Regent Court"
+    },
+    {
+      "key": "STREET_RESERVOIR_NAME",
+      "name": "Street Reservoir"
+    },
+    {
+      "key": "STREET_RIALTOCAUSEWAY_NAME",
+      "name": "Street Rialtocauseway"
+    },
+    {
+      "key": "STREET_RIALTOWAY_NAME",
+      "name": "Street Rialtoway"
+    },
+    {
+      "key": "STREET_RIVERBEND_NAME",
+      "name": "Street Riverbend"
+    },
+    {
+      "key": "STREET_RIVERVIEW_NAME",
+      "name": "Street Riverview"
+    },
+    {
+      "key": "STREET_ROCKLEDGE_NAME",
+      "name": "Street Rockledge"
+    },
+    {
+      "key": "STREET_SABALCIRCLE_NAME",
+      "name": "Street Sabalcircle"
+    },
+    {
+      "key": "STREET_SALLOWSPRINGS_NAME",
+      "name": "Street Sallowsprings"
+    },
+    {
+      "key": "STREET_SALTBANK_ROAD_NAME",
+      "name": "Street Saltbank Road"
+    },
+    {
+      "key": "STREET_SALTMARSH_NAME",
+      "name": "Street Saltmarsh"
+    },
+    {
+      "key": "STREET_SALTONSTREET_NAME",
+      "name": "Street Saltonstreet"
+    },
+    {
+      "key": "STREET_SAMBA_PLACE_NAME",
+      "name": "Street Samba Place"
+    },
+    {
+      "key": "STREET_SANDY_LANE_NAME",
+      "name": "Street Sandy Lane"
+    },
+    {
+      "key": "STREET_SANTIAGOAVE_NAME",
+      "name": "Street Santiagoave"
+    },
+    {
+      "key": "STREET_SASSAFRASS_NAME",
+      "name": "Street Sassafrass"
+    },
+    {
+      "key": "STREET_SCUTTLEBUTT_NAME",
+      "name": "Street Scuttlebutt"
+    },
+    {
+      "key": "STREET_SE1STAVE_NAME",
+      "name": "Street Se1Stave"
+    },
+    {
+      "key": "STREET_SE1ST_NAME",
+      "name": "Street Se1St"
+    },
+    {
+      "key": "STREET_SE2NDAVE_NAME",
+      "name": "Street Se2Ndave"
+    },
+    {
+      "key": "STREET_SE2ND_NAME",
+      "name": "Street Se2Nd"
+    },
+    {
+      "key": "STREET_SE3RDAVE_NAME",
+      "name": "Street Se3Rdave"
+    },
+    {
+      "key": "STREET_SE3RD_NAME",
+      "name": "Street Se3Rd"
+    },
+    {
+      "key": "STREET_SEABELL_NAME",
+      "name": "Street Seabell"
+    },
+    {
+      "key": "STREET_SEABREEZE_LANE_NAME",
+      "name": "Street Seabreeze Lane"
+    },
+    {
+      "key": "STREET_SEAFOAM_DRIVE_NAME",
+      "name": "Street Seafoam Drive"
+    },
+    {
+      "key": "STREET_SEAGRAPE_NAME",
+      "name": "Street Seagrape"
+    },
+    {
+      "key": "STREET_SEAGULL_NAME",
+      "name": "Street Seagull"
+    },
+    {
+      "key": "STREET_SEAVIEWBLVD_NAME",
+      "name": "Street Seaviewblvd"
+    },
+    {
+      "key": "STREET_SEAVIEWCIRCLE_NAME",
+      "name": "Street Seaviewcircle"
+    },
+    {
+      "key": "STREET_SERVICE_ROAD_NAME",
+      "name": "Street Service Road"
+    },
+    {
+      "key": "STREET_SETARIA_WAY_NAME",
+      "name": "Street Setaria Way"
+    },
+    {
+      "key": "STREET_SHOREBEACH_NAME",
+      "name": "Street Shorebeach"
+    },
+    {
+      "key": "STREET_SHORECOURT_NAME",
+      "name": "Street Shorecourt"
+    },
+    {
+      "key": "STREET_SHOREDRIVE_NAME",
+      "name": "Street Shoredrive"
+    },
+    {
+      "key": "STREET_SHOREFRONT_NAME",
+      "name": "Street Shorefront"
+    },
+    {
+      "key": "STREET_SHORELINE_NAME",
+      "name": "Street Shoreline"
+    },
+    {
+      "key": "STREET_SORREL_NAME",
+      "name": "Street Sorrel"
+    },
+    {
+      "key": "STREET_SOUTHCANAL_NAME",
+      "name": "Street Southcanal"
+    },
+    {
+      "key": "STREET_SOUTHCUNNINGHAM_NAME",
+      "name": "Street Southcunningham"
+    },
+    {
+      "key": "STREET_SOUTHVICEAVE_NAME",
+      "name": "Street Southviceave"
+    },
+    {
+      "key": "STREET_SPIREA_NAME",
+      "name": "Street Spirea"
+    },
+    {
+      "key": "STREET_SPOONBILL_NAME",
+      "name": "Street Spoonbill"
+    },
+    {
+      "key": "STREET_SPRUCE_NAME",
+      "name": "Street Spruce"
+    },
+    {
+      "key": "STREET_STARFISH_WAY_NAME",
+      "name": "Street Starfish Way"
+    },
+    {
+      "key": "STREET_STARLING_PORT_LANE_NAME",
+      "name": "Street Starling Port Lane"
+    },
+    {
+      "key": "STREET_STILLWATER_PATH_NAME",
+      "name": "Street Stillwater Path"
+    },
+    {
+      "key": "STREET_SUNBELT_NAME",
+      "name": "Street Sunbelt"
+    },
+    {
+      "key": "STREET_SUNSETDRIVE_NAME",
+      "name": "Street Sunsetdrive"
+    },
+    {
+      "key": "STREET_SURFSIDEDRIVE_NAME",
+      "name": "Street Surfsidedrive"
+    },
+    {
+      "key": "STREET_SW10THAVE_NAME",
+      "name": "Street Sw10Thave"
+    },
+    {
+      "key": "STREET_SW10TH_NAME",
+      "name": "Street Sw10Th"
+    },
+    {
+      "key": "STREET_SW11THWAY_NAME",
+      "name": "Street Sw11Thway"
+    },
+    {
+      "key": "STREET_SW11TH_NAME",
+      "name": "Street Sw11Th"
+    },
+    {
+      "key": "STREET_SW12THAVE_NAME",
+      "name": "Street Sw12Thave"
+    },
+    {
+      "key": "STREET_SW12TH_NAME",
+      "name": "Street Sw12Th"
+    },
+    {
+      "key": "STREET_SW13THAVE_NAME",
+      "name": "Street Sw13Thave"
+    },
+    {
+      "key": "STREET_SW13TH_NAME",
+      "name": "Street Sw13Th"
+    },
+    {
+      "key": "STREET_SW16TH_NAME",
+      "name": "Street Sw16Th"
+    },
+    {
+      "key": "STREET_SW17TH_NAME",
+      "name": "Street Sw17Th"
+    },
+    {
+      "key": "STREET_SW19TH_NAME",
+      "name": "Street Sw19Th"
+    },
+    {
+      "key": "STREET_SW1STAVE_NAME",
+      "name": "Street Sw1Stave"
+    },
+    {
+      "key": "STREET_SW1ST_NAME",
+      "name": "Street Sw1St"
+    },
+    {
+      "key": "STREET_SW2ND_NAME",
+      "name": "Street Sw2Nd"
+    },
+    {
+      "key": "STREET_SW3RDAVE_NAME",
+      "name": "Street Sw3Rdave"
+    },
+    {
+      "key": "STREET_SW3RDCT_NAME",
+      "name": "Street Sw3Rdct"
+    },
+    {
+      "key": "STREET_SW3RD_NAME",
+      "name": "Street Sw3Rd"
+    },
+    {
+      "key": "STREET_SW4THAVE_NAME",
+      "name": "Street Sw4Thave"
+    },
+    {
+      "key": "STREET_SW4TH_NAME",
+      "name": "Street Sw4Th"
+    },
+    {
+      "key": "STREET_SW5THAVE_NAME",
+      "name": "Street Sw5Thave"
+    },
+    {
+      "key": "STREET_SW5TH_NAME",
+      "name": "Street Sw5Th"
+    },
+    {
+      "key": "STREET_SW6THAVE_NAME",
+      "name": "Street Sw6Thave"
+    },
+    {
+      "key": "STREET_SW6TH_NAME",
+      "name": "Street Sw6Th"
+    },
+    {
+      "key": "STREET_SW7THAVE_NAME",
+      "name": "Street Sw7Thave"
+    },
+    {
+      "key": "STREET_SW7TH_NAME",
+      "name": "Street Sw7Th"
+    },
+    {
+      "key": "STREET_SW8THAVE_NAME",
+      "name": "Street Sw8Thave"
+    },
+    {
+      "key": "STREET_SW8TH_NAME",
+      "name": "Street Sw8Th"
+    },
+    {
+      "key": "STREET_SW9THAVE_NAME",
+      "name": "Street Sw9Thave"
+    },
+    {
+      "key": "STREET_SW9TH_NAME",
+      "name": "Street Sw9Th"
+    },
+    {
+      "key": "STREET_SWAMPCABBAGE_NAME",
+      "name": "Street Swampcabbage"
+    },
+    {
+      "key": "STREET_SWEETBAY_NAME",
+      "name": "Street Sweetbay"
+    },
+    {
+      "key": "STREET_SWITCHMAN_ROAD_NAME",
+      "name": "Street Switchman Road"
+    },
+    {
+      "key": "STREET_SWORDFISH_WAY_NAME",
+      "name": "Street Swordfish Way"
+    },
+    {
+      "key": "STREET_SYCAMORE_NAME",
+      "name": "Street Sycamore"
+    },
+    {
+      "key": "STREET_TALLALOKO_NAME",
+      "name": "Street Tallaloko"
+    },
+    {
+      "key": "STREET_TANGLEWOOD_NAME",
+      "name": "Street Tanglewood"
+    },
+    {
+      "key": "STREET_TERRAPIN_NAME",
+      "name": "Street Terrapin"
+    },
+    {
+      "key": "STREET_THICKET_LANE_NAME",
+      "name": "Street Thicket Lane"
+    },
+    {
+      "key": "STREET_THOMPSONCOURT_NAME",
+      "name": "Street Thompsoncourt"
+    },
+    {
+      "key": "STREET_THOMPSON_NAME",
+      "name": "Street Thompson"
+    },
+    {
+      "key": "STREET_TIDALAVE_NAME",
+      "name": "Street Tidalave"
+    },
+    {
+      "key": "STREET_TIDEWATER_NAME",
+      "name": "Street Tidewater"
+    },
+    {
+      "key": "STREET_TUBBSPLACE_NAME",
+      "name": "Street Tubbsplace"
+    },
+    {
+      "key": "STREET_UNIONROAD_NAME",
+      "name": "Street Unionroad"
+    },
+    {
+      "key": "STREET_VALENTINE_NAME",
+      "name": "Street Valentine"
+    },
+    {
+      "key": "STREET_VCIA_CIRCULAR_NAME",
+      "name": "Street Vcia Circular"
+    },
+    {
+      "key": "STREET_VELAROTA_NAME",
+      "name": "Street Velarota"
+    },
+    {
+      "key": "STREET_VELOFINO_NAME",
+      "name": "Street Velofino"
+    },
+    {
+      "key": "STREET_VICKERY_NAME",
+      "name": "Street Vickery"
+    },
+    {
+      "key": "STREET_VICTORIA_NAME",
+      "name": "Street Victoria"
+    },
+    {
+      "key": "STREET_VINESTREET_NAME",
+      "name": "Street Vinestreet"
+    },
+    {
+      "key": "STREET_VINEYARDDRIVE_NAME",
+      "name": "Street Vineyarddrive"
+    },
+    {
+      "key": "STREET_VIOLA_NAME",
+      "name": "Street Viola"
+    },
+    {
+      "key": "STREET_WASHBURN_NAME",
+      "name": "Street Washburn"
+    },
+    {
+      "key": "STREET_WESTBROOK_NAME",
+      "name": "Street Westbrook"
+    },
+    {
+      "key": "STREET_WESTBUCKLEY_NAME",
+      "name": "Street Westbuckley"
+    },
+    {
+      "key": "STREET_WESTMALL_NAME",
+      "name": "Street Westmall"
+    },
+    {
+      "key": "STREET_WESTMARIANA_NAME",
+      "name": "Street Westmariana"
+    },
+    {
+      "key": "STREET_WESTROYALE_NAME",
+      "name": "Street Westroyale"
+    },
+    {
+      "key": "STREET_WILLOWAVE_NAME",
+      "name": "Street Willowave"
+    },
+    {
+      "key": "STREET_WONDERWAY_NAME",
+      "name": "Street Wonderway"
+    },
+    {
+      "key": "STREET_YELLOWFIN_WAY_NAME",
+      "name": "Street Yellowfin Way"
+    },
+    {
+      "key": "STREET_YUCATAN_NAME",
+      "name": "Street Yucatan"
+    }
+  ]
+}

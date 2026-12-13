@@ -1,0 +1,1772 @@
+{
+  "game": "GTA VI",
+  "build": "1.0.2.1",
+  "source_archive": "anim.rpf",
+  "scan_stats": {
+    "nested_archives_scanned": 235,
+    "ycd_dictionaries_decoded": 52331,
+    "total_clips_indexed": 281945,
+    "social_action_clips_matched": 18307
+  },
+  "note": "All dictionary (dict) and clip hashes are raw 32-bit hex IDs decoded directly from GTA VI 1.0.2.1 anim.rpf .ycd clip dictionaries. ViceNet's paired_anims accepts these 0x-prefixed hex hashes directly.",
+  "categories": {
+    "buddy_paired": [
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0xddb61cfe",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_hug_var_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x0614637b",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_hug_var_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x0f70aa24",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_hug_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x49586478",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_hug_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x7fe29201",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x4f479051",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_flex_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x7c581bf7",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_var_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x459f350e",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x008efd09",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_flex_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x7f9f7b3a",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_var_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x459f350e",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x49586478",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_hug_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x008efd09",
+        "ms": 2533,
+        "name": "pack:/lucia_buddy_flex_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x7fe29201",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x4f479051",
+        "ms": 2533,
+        "name": "pack:/lucia_buddy_flex_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x0f70aa24",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_hug_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x3a5848bf",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_var_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0xabb1be67",
+        "ms": 4333,
+        "name": "pack:/jason_buddy_sidehug_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0xe135bbd3",
+        "ms": 4333,
+        "name": "pack:/jason_buddy_hug_var_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0xc1b6f6c5",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_var_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0xea536866",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x9f257afb",
+        "ms": 4333,
+        "name": "pack:/jason_buddy_sidehug_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x5a48c6a5",
+        "ms": 4333,
+        "name": "pack:/jason_buddy_hug_var_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x9302c678",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x59ff3be1",
+        "ms": 4333,
+        "name": "pack:/jason_buddy_hug_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x8b4b97cc",
+        "ms": 4333,
+        "name": "pack:/jason_buddy_hug_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x7cb407d0",
+        "clip": "0xea536866",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x7cb407d0",
+        "clip": "0x8b4b97cc",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_hug_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x7cb407d0",
+        "clip": "0x59ff3be1",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_hug_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x7cb407d0",
+        "clip": "0x9302c678",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_jason.clip",
+        "arch": 234
+      }
+    ],
+    "melee_paired": [
+      {
+        "dict": "0xc59f8ec2",
+        "clip": "0x3f3cd86f",
+        "ms": 1667,
+        "name": "pack:/att_ko_slap_high_v1_att.clip",
+        "arch": 106
+      },
+      {
+        "dict": "0xc59f8ec2",
+        "clip": "0xf350115d",
+        "ms": 1667,
+        "name": "pack:/att_ko_slap_high_v1_vic.clip",
+        "arch": 106
+      },
+      {
+        "dict": "0x00928b2c",
+        "clip": "0x3d784ffc",
+        "ms": 2333,
+        "name": "pack:/slap_lvl2_front_d2_slapback_v1_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x00928b2c",
+        "clip": "0xcc3da17d",
+        "ms": 2333,
+        "name": "pack:/slap_lvl2_front_d2_slapback_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x07375895",
+        "clip": "0x94f7e7f7",
+        "ms": 2333,
+        "name": "pack:/space_d1_00_front_shove_headbutt_v1_onass_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x07375895",
+        "clip": "0x5780aa31",
+        "ms": 2333,
+        "name": "pack:/space_d1_00_front_shove_headbutt_v1_onass_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x3f9b3ba4",
+        "clip": "0x3e4f899c",
+        "ms": 2333,
+        "name": "pack:/space_d1_00_front_shove_headbutt_v1_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x3f9b3ba4",
+        "clip": "0xd6ec7192",
+        "ms": 2333,
+        "name": "pack:/space_d1_00_front_shove_headbutt_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x4e4adda1",
+        "clip": "0x35e007d4",
+        "ms": 4000,
+        "name": "pack:/att_countered_no_dodge_headbutt_v1_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x4e4adda1",
+        "clip": "0x8bffec24",
+        "ms": 3300,
+        "name": "pack:/att_countered_combo_breakout_headbutt_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x4e4adda1",
+        "clip": "0x4cbe3ee3",
+        "ms": 4000,
+        "name": "pack:/att_countered_no_dodge_headbutt_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x4e4adda1",
+        "clip": "0xef1a9c3e",
+        "ms": 3300,
+        "name": "pack:/att_countered_combo_breakout_headbutt_v1_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x5e8b2946",
+        "clip": "0xcecefb39",
+        "ms": 2833,
+        "name": "pack:/takedown_front_d2_v1_ko_headbutt_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x5e8b2946",
+        "clip": "0xcf5e242e",
+        "ms": 2833,
+        "name": "pack:/takedown_right_d2_v1_ko_headbutt_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x5e8b2946",
+        "clip": "0x56b46f6f",
+        "ms": 2833,
+        "name": "pack:/takedown_front_d2_v1_ko_headbutt_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x5e8b2946",
+        "clip": "0xeea5cb7c",
+        "ms": 2833,
+        "name": "pack:/takedown_left_d2_v1_ko_headbutt_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x5e8b2946",
+        "clip": "0x8cd55b70",
+        "ms": 2833,
+        "name": "pack:/takedown_left_d2_v1_ko_headbutt_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x5e8b2946",
+        "clip": "0x04ff5553",
+        "ms": 2833,
+        "name": "pack:/takedown_right_d2_v1_ko_headbutt_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x9e4b173b",
+        "clip": "0x4eef1d9b",
+        "ms": 7100,
+        "name": "pack:/nie_bow_out_chestbump_shove_v1_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x9e4b173b",
+        "clip": "0x14f7df1b",
+        "ms": 7033,
+        "name": "pack:/nie_ko_slap_ko_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x9e4b173b",
+        "clip": "0xc8349bd2",
+        "ms": 4667,
+        "name": "pack:/nie_ko_slap_fight_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x9e4b173b",
+        "clip": "0xa1ee3b61",
+        "ms": 4667,
+        "name": "pack:/nie_ko_slap_fight_v1_vic.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x9e4b173b",
+        "clip": "0xc6725852",
+        "ms": 7100,
+        "name": "pack:/nie_bow_out_chestbump_shove_v1_att.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x9e4b173b",
+        "clip": "0x3810304d",
+        "ms": 7033,
+        "name": "pack:/nie_ko_slap_ko_v1_vic.clip",
+        "arch": 49
+      }
+    ],
+    "hand_gestures": [
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x8c471d5b",
+        "ms": 1700,
+        "name": "pack:/thumbsup_base.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x6cf52f91",
+        "ms": 1700,
+        "name": "pack:/peace_base.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0xc19a24e5",
+        "ms": 1700,
+        "name": "pack:/heart_base.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x24176d84",
+        "ms": 1700,
+        "name": "pack:/hangten_base.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x21814280",
+        "ms": 1700,
+        "name": "pack:/callme_base.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x1eb5541b",
+        "clip": "0x7b620096",
+        "ms": 2500,
+        "name": "pack:/middle_finger.clip",
+        "arch": 76
+      }
+    ],
+    "kiss": [
+      {
+        "dict": "0x006af43d",
+        "clip": "0xbd8f8d77",
+        "ms": 6200,
+        "name": "pack:/ja_pucker_kiss_01_intro.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x151cf4db",
+        "clip": "0xffe7aa02",
+        "ms": 2483,
+        "name": "pack:/ja_kiss_loop__01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x151cf4db",
+        "clip": "0xbf15827c",
+        "ms": 1417,
+        "name": "pack:/ja_open_kiss_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x43f7ecf0",
+        "clip": "0x9eb7c7a3",
+        "ms": 483,
+        "name": "pack:/lu_pucker_kiss_01_intro.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x4c974a2e",
+        "clip": "0xaeac2dd7",
+        "ms": 5000,
+        "name": "pack:/ja_pucker_kiss_01_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x5aaf78b4",
+        "clip": "0x9626ce4b",
+        "ms": 4167,
+        "name": "pack:/lu_open_kiss_loop_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x5aaf78b4",
+        "clip": "0x1ea5d918",
+        "ms": 3350,
+        "name": "pack:/lu_kiss_loop_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x5b25a961",
+        "clip": "0x7dfaaf1b",
+        "ms": 3233,
+        "name": "pack:/gf_kissyface_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6a0050fc",
+        "clip": "0x999df402",
+        "ms": 483,
+        "name": "pack:/lu_pucker_kiss_01_outro.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xd0c9a97e",
+        "clip": "0xf0274b13",
+        "ms": 5000,
+        "name": "pack:/lu_pucker_kiss_01_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xd48b6c08",
+        "clip": "0x6507a4a6",
+        "ms": 6200,
+        "name": "pack:/ja_pucker_kiss_01_outro.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x7fe29201",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x7c581bf7",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_var_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x459f350e",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2534f4cb",
+        "clip": "0x7f9f7b3a",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_var_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x459f350e",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x51cce27b",
+        "clip": "0x7fe29201",
+        "ms": 4533,
+        "name": "pack:/lucia_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x3a5848bf",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_var_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0xc1b6f6c5",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_var_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0xea536866",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x65d46c10",
+        "clip": "0x9302c678",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_jason.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x7cb407d0",
+        "clip": "0xea536866",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_lucia.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x7cb407d0",
+        "clip": "0x9302c678",
+        "ms": 3400,
+        "name": "pack:/jason_buddy_kiss_jason.clip",
+        "arch": 234
+      }
+    ],
+    "dance": [
+      {
+        "dict": "0x68b1d2be",
+        "clip": "0x18a03e94",
+        "ms": 8833,
+        "name": "pack:/pos_dance_low_ped_00.clip",
+        "arch": 35
+      },
+      {
+        "dict": "0x68b1d2be",
+        "clip": "0x2b34864e",
+        "ms": 17733,
+        "name": "pack:/pos_dance_high_ped_00.clip",
+        "arch": 35
+      },
+      {
+        "dict": "0xf2f88fbc",
+        "clip": "0x18a03e94",
+        "ms": 16333,
+        "name": "pack:/pos_dance_low_ped_00.clip",
+        "arch": 35
+      },
+      {
+        "dict": "0xf2f88fbc",
+        "clip": "0xcb81ca7e",
+        "ms": 15167,
+        "name": "pack:/pos_dance_spin_ped_00.clip",
+        "arch": 35
+      },
+      {
+        "dict": "0xf34bd4b3",
+        "clip": "0x8fe7c6c4",
+        "ms": 20000,
+        "name": "pack:/tap_dance_ped_00.clip",
+        "arch": 35
+      },
+      {
+        "dict": "0x05a896ac",
+        "clip": "0x4d05efa0",
+        "ms": 24633,
+        "name": "pack:/2m_2f_dance_standing_ped_01.clip",
+        "arch": 69
+      },
+      {
+        "dict": "0x05a896ac",
+        "clip": "0x16cf8334",
+        "ms": 24633,
+        "name": "pack:/2m_2f_dance_standing_ped_02.clip",
+        "arch": 69
+      },
+      {
+        "dict": "0x05a896ac",
+        "clip": "0x292127d7",
+        "ms": 24633,
+        "name": "pack:/2m_2f_dance_standing_ped_03.clip",
+        "arch": 69
+      },
+      {
+        "dict": "0x05a896ac",
+        "clip": "0x3a2d49ef",
+        "ms": 24633,
+        "name": "pack:/2m_2f_dance_standing_ped_00.clip",
+        "arch": 69
+      },
+      {
+        "dict": "0x13dbdfb6",
+        "clip": "0xc1dcf40b",
+        "ms": 5533,
+        "name": "pack:/a_trans_stand_dance_techno_low_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x13dbdfb6",
+        "clip": "0xe2e47ff9",
+        "ms": 4867,
+        "name": "pack:/a_trans_stand_dance_techno_med_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x13dbdfb6",
+        "clip": "0x25e3073a",
+        "ms": 4667,
+        "name": "pack:/a_trans_stand_dance_techno_max_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x305e94f9",
+        "clip": "0xe2e47ff9",
+        "ms": 7900,
+        "name": "pack:/a_trans_stand_dance_techno_med_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x305e94f9",
+        "clip": "0x09a7588d",
+        "ms": 10400,
+        "name": "pack:/a_trans_stand_dance_techno_high_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x305e94f9",
+        "clip": "0x25e3073a",
+        "ms": 10767,
+        "name": "pack:/a_trans_stand_dance_techno_max_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x90de8677",
+        "clip": "0x1e3a731d",
+        "ms": 16000,
+        "name": "pack:/a_trans_stand_dance_latin_sexy_high_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x9a4bb819",
+        "clip": "0xac839fd4",
+        "ms": 6400,
+        "name": "pack:/a_trans_stand_dance_latin_cellphone_high_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0x9a4bb819",
+        "clip": "0xbbcd3328",
+        "ms": 7767,
+        "name": "pack:/a_trans_stand_dance_latin_cellphone_med_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xa20bfda5",
+        "clip": "0x6b6b0e94",
+        "ms": 6500,
+        "name": "pack:/a_trans_stand_dance_techno_handinair_max_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xa20bfda5",
+        "clip": "0xf8584e4b",
+        "ms": 4900,
+        "name": "pack:/a_trans_stand_dance_techno_handinair_low_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xa20bfda5",
+        "clip": "0x5144299f",
+        "ms": 3267,
+        "name": "pack:/a_trans_stand_dance_techno_handinair_hi_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xb2946a75",
+        "clip": "0xfb769f36",
+        "ms": 7567,
+        "name": "pack:/a_trans_stand_dance_hiphop_med_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xb2946a75",
+        "clip": "0xd1dd0d11",
+        "ms": 7233,
+        "name": "pack:/a_trans_stand_dance_hiphop_high_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xb2946a75",
+        "clip": "0x5ad7a97d",
+        "ms": 9200,
+        "name": "pack:/a_trans_stand_dance_hiphop_max_a.clip",
+        "arch": 114
+      },
+      {
+        "dict": "0xb9cccf18",
+        "clip": "0x0784584e",
+        "ms": 6000,
+        "name": "pack:/a_trans_stand_dance_latin_drink_med_a.clip",
+        "arch": 114
+      }
+    ],
+    "drink": [
+      {
+        "dict": "0x15159d0a",
+        "clip": "0x85bd6d18",
+        "ms": 2067,
+        "name": "pack:/drink_cup_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x2d2ef3a3",
+        "clip": "0xf2e88f11",
+        "ms": 733,
+        "name": "pack:/drink_bottle_enter.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x2e5bc568",
+        "clip": "0xf2e88f11",
+        "ms": 733,
+        "name": "pack:/drink_bottle_enter.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x3131ab8e",
+        "clip": "0x638532a2",
+        "ms": 483,
+        "name": "pack:/drink_shot_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x0047e2fc",
+        "clip": "0x888d3326",
+        "ms": 4400,
+        "name": "pack:/drink_sip.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x0047e2fc",
+        "clip": "0xdacc1516",
+        "ms": 9567,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x007d844d",
+        "clip": "0x888d3326",
+        "ms": 3400,
+        "name": "pack:/drink_sip.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x007d844d",
+        "clip": "0xecfa655c",
+        "ms": 5767,
+        "name": "pack:/drink_med.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x007d844d",
+        "clip": "0x9b5ecd85",
+        "ms": 3500,
+        "name": "pack:/drink_small.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x007d844d",
+        "clip": "0xb8bdc496",
+        "ms": 9333,
+        "name": "pack:/drink_big.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x007d844d",
+        "clip": "0xdacc1516",
+        "ms": 10100,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x0108c798",
+        "clip": "0xdacc1516",
+        "ms": 10100,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0xb8bdc496",
+        "ms": 6533,
+        "name": "pack:/drink_big.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0x3716f2be",
+        "ms": 5033,
+        "name": "pack:/drink_small_discard.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0xf6fd6d0d",
+        "ms": 5267,
+        "name": "pack:/drink_medium.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0x888d3326",
+        "ms": 3900,
+        "name": "pack:/drink_sip.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0x0937b9a2",
+        "ms": 7567,
+        "name": "pack:/drink_big_discard.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0xdacc1516",
+        "ms": 8800,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x019fcb87",
+        "clip": "0x9b5ecd85",
+        "ms": 4667,
+        "name": "pack:/drink_small.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x035987db",
+        "clip": "0xdacc1516",
+        "ms": 9333,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x0404c9e7",
+        "clip": "0xdacc1516",
+        "ms": 9733,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x0621c0c0",
+        "clip": "0xdacc1516",
+        "ms": 4600,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x08ca4f4a",
+        "clip": "0xdacc1516",
+        "ms": 4600,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x0b94d172",
+        "clip": "0xdacc1516",
+        "ms": 10100,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x11eb1f2b",
+        "clip": "0xdacc1516",
+        "ms": 4167,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x1384f932",
+        "clip": "0xdacc1516",
+        "ms": 10000,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x1528ab02",
+        "clip": "0xdacc1516",
+        "ms": 11833,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x15470005",
+        "clip": "0x2db94df9",
+        "ms": 4100,
+        "name": "pack:/drink_sip_low.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x16aa0fac",
+        "clip": "0xdacc1516",
+        "ms": 8700,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x171a4ec1",
+        "clip": "0xdacc1516",
+        "ms": 4200,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x171c6bd3",
+        "clip": "0xdacc1516",
+        "ms": 12733,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x17e01b97",
+        "clip": "0xdacc1516",
+        "ms": 10100,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x1dd5400d",
+        "clip": "0xdacc1516",
+        "ms": 5933,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x1e4b26e0",
+        "clip": "0x9b5ecd85",
+        "ms": 5000,
+        "name": "pack:/drink_small.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2326ba62",
+        "clip": "0xdacc1516",
+        "ms": 2300,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x24b7e057",
+        "clip": "0xdacc1516",
+        "ms": 13400,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2580742c",
+        "clip": "0xdacc1516",
+        "ms": 9700,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x269286c7",
+        "clip": "0xdacc1516",
+        "ms": 10100,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2d617c67",
+        "clip": "0xdacc1516",
+        "ms": 6433,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      },
+      {
+        "dict": "0x2d915f4a",
+        "clip": "0xdacc1516",
+        "ms": 9000,
+        "name": "pack:/chug.clip",
+        "arch": 234
+      }
+    ],
+    "smoke": [
+      {
+        "dict": "0x04277fb3",
+        "clip": "0xfb8edcd5",
+        "ms": 633,
+        "name": "pack:/smoke_cigar_enter.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x2a44e898",
+        "clip": "0xae37bf56",
+        "ms": 583,
+        "name": "pack:/smoke_joint_enter.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x4482a062",
+        "clip": "0xc1d53fcb",
+        "ms": 417,
+        "name": "pack:/smoke_vape_enter.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x4a514cea",
+        "clip": "0x32c3fab4",
+        "ms": 600,
+        "name": "pack:/smoke_cig_enter.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6a583c9c",
+        "clip": "0x0446234f",
+        "ms": 2000,
+        "name": "pack:/smoke_joint_exit.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6a583c9c",
+        "clip": "0x45060f49",
+        "ms": 3917,
+        "name": "pack:/smoke_joint_exit_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6a583c9c",
+        "clip": "0x717fe83c",
+        "ms": 4000,
+        "name": "pack:/smoke_joint_exit_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6da9955d",
+        "clip": "0x488f6b6d",
+        "ms": 5667,
+        "name": "pack:/smoke_cig_exit_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6da9955d",
+        "clip": "0x1aa48f98",
+        "ms": 4083,
+        "name": "pack:/smoke_cig_exit_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6da9955d",
+        "clip": "0x594206f0",
+        "ms": 2417,
+        "name": "pack:/smoke_cig_exit.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x6da9955d",
+        "clip": "0xe729a8a3",
+        "ms": 2417,
+        "name": "pack:/smoke_cig_exit_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x79e7f8a3",
+        "clip": "0x2bb46bcf",
+        "ms": 1100,
+        "name": "pack:/smoke_cigar_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x8dff3e68",
+        "clip": "0x81e7e926",
+        "ms": 3500,
+        "name": "pack:/smoke_cigar_exit_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x8dff3e68",
+        "clip": "0x6826b5a4",
+        "ms": 3417,
+        "name": "pack:/smoke_cigar_exit_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x8dff3e68",
+        "clip": "0xa4d9af05",
+        "ms": 3267,
+        "name": "pack:/smoke_cigar_exit_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x8dff3e68",
+        "clip": "0x4e562cb7",
+        "ms": 2333,
+        "name": "pack:/smoke_cigar_exit.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x8e1fc9ad",
+        "clip": "0xb5d17e8d",
+        "ms": 917,
+        "name": "pack:/smoke_joint_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x908dfb69",
+        "clip": "0x1cda701c",
+        "ms": 550,
+        "name": "pack:/smoke_vape_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xa7845a05",
+        "clip": "0xe11aeccc",
+        "ms": 4717,
+        "name": "pack:/smoke_vape_exit_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xa7845a05",
+        "clip": "0xaee10859",
+        "ms": 2550,
+        "name": "pack:/smoke_vape_exit_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xa7845a05",
+        "clip": "0x55302865",
+        "ms": 1700,
+        "name": "pack:/smoke_vape_exit.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xe62001ad",
+        "clip": "0xedf1716c",
+        "ms": 883,
+        "name": "pack:/smoke_cig_loop.clip",
+        "arch": 87
+      }
+    ],
+    "cheer_laugh": [
+      {
+        "dict": "0x6a4221f8",
+        "clip": "0x1c261747",
+        "ms": 2000,
+        "name": "pack:/laughing_high_loop_1.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x90a9c8c9",
+        "clip": "0x2651b816",
+        "ms": 2567,
+        "name": "pack:/gm_cheer_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x90a9c8c9",
+        "clip": "0x17ed1b4d",
+        "ms": 1700,
+        "name": "pack:/gm_cheer_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x90a9c8c9",
+        "clip": "0x23c53301",
+        "ms": 3133,
+        "name": "pack:/gm_cheer_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x8d371cc9",
+        "clip": "0xbed2b475",
+        "ms": 3000,
+        "name": "pack:/react_cheer_v07.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x8d371cc9",
+        "clip": "0x64c08046",
+        "ms": 1167,
+        "name": "pack:/react_cheer_v01.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x8d371cc9",
+        "clip": "0xcf0ad4dd",
+        "ms": 1700,
+        "name": "pack:/react_cheer_v03.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x8d371cc9",
+        "clip": "0xad0410d8",
+        "ms": 2333,
+        "name": "pack:/react_cheer_v06.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x8d371cc9",
+        "clip": "0xfa972bfd",
+        "ms": 2267,
+        "name": "pack:/react_cheer_v08.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x8d371cc9",
+        "clip": "0x0a474b55",
+        "ms": 2767,
+        "name": "pack:/react_cheer_v04.clip",
+        "arch": 49
+      }
+    ],
+    "flirt_emotion": [
+      {
+        "dict": "0x006af43d",
+        "clip": "0x42af55e1",
+        "ms": 483,
+        "name": "pack:/ja_wink_01_intro.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0xbea08788",
+        "ms": 1567,
+        "name": "pack:/gf_os_flirtymedium_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x7ffa8a3d",
+        "ms": 3283,
+        "name": "pack:/gf_os_flirtymedium_05.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x26e1580c",
+        "ms": 2617,
+        "name": "pack:/gf_os_flirtymedium_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x39abfda1",
+        "ms": 3350,
+        "name": "pack:/gf_os_flirtymedium_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0xc77808b8",
+        "ms": 1117,
+        "name": "pack:/gf_os_flirtyhigh_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x31ee5da7",
+        "ms": 3500,
+        "name": "pack:/gf_os_flirtyhigh_05.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0xb3c9f1db",
+        "ms": 2600,
+        "name": "pack:/gf_os_flirtymedium_04.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x03b50135",
+        "ms": 2467,
+        "name": "pack:/gf_os_flirtyhigh_04.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x3f59787d",
+        "ms": 1717,
+        "name": "pack:/gf_os_flirtyhigh_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0xcd0e93e9",
+        "ms": 1833,
+        "name": "pack:/gf_os_flirtyhigh_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x665ac67f",
+        "ms": 3333,
+        "name": "pack:/gf_os_flirtyhigh_06.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x00bf847a",
+        "clip": "0x922b2e9e",
+        "ms": 3350,
+        "name": "pack:/gf_os_flirtymedium_06.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x1fab9236",
+        "clip": "0xf41f4339",
+        "ms": 3350,
+        "name": "pack:/gm_os_flirtymedium_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x1fab9236",
+        "clip": "0xd9b38e62",
+        "ms": 1567,
+        "name": "pack:/gm_os_flirtymedium_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x1fab9236",
+        "clip": "0x057de5f6",
+        "ms": 3167,
+        "name": "pack:/gm_os_flirtymedium_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x1fab9236",
+        "clip": "0xd6edd3b7",
+        "ms": 1117,
+        "name": "pack:/gm_os_flirtyhigh_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x1fab9236",
+        "clip": "0x1ee7e3aa",
+        "ms": 1500,
+        "name": "pack:/gm_os_flirtyhigh_02.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x1fab9236",
+        "clip": "0x0c3ebe58",
+        "ms": 1833,
+        "name": "pack:/gm_os_flirtyhigh_03.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x4c974a2e",
+        "clip": "0x22e88d9e",
+        "ms": 5000,
+        "name": "pack:/ja_wink_01_loop.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x5e28e226",
+        "clip": "0x6cb353cb",
+        "ms": 4367,
+        "name": "pack:/gb_crying_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0x85205e2a",
+        "clip": "0x228ab117",
+        "ms": 1667,
+        "name": "pack:/gm_mi_shrug_01.clip",
+        "arch": 87
+      },
+      {
+        "dict": "0xd48b6c08",
+        "clip": "0xddca7872",
+        "ms": 567,
+        "name": "pack:/ja_wink_01_outro.clip",
+        "arch": 87
+      }
+    ],
+    "social_gestures": [
+      {
+        "dict": "0x6f5ae843",
+        "clip": "0xcd852836",
+        "ms": 2567,
+        "name": "pack:/taunt_d2_wave_v1.clip",
+        "arch": 49
+      },
+      {
+        "dict": "0x0121b1a3",
+        "clip": "0x678ca090",
+        "ms": 3800,
+        "name": "pack:/m_frust_dismiss_frontlow_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x0121b1a3",
+        "clip": "0xe94a3ed9",
+        "ms": 4733,
+        "name": "pack:/m_frust_dismiss_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x0121b1a3",
+        "clip": "0xd2cb11db",
+        "ms": 4033,
+        "name": "pack:/m_frust_dismiss_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x0121b1a3",
+        "clip": "0x7d56cc24",
+        "ms": 3300,
+        "name": "pack:/m_frust_dismiss_frontlow_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x0121b1a3",
+        "clip": "0x2446f1b3",
+        "ms": 3000,
+        "name": "pack:/m_pos_greet_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x019f87c0",
+        "clip": "0xcfddbd84",
+        "ms": 3900,
+        "name": "pack:/shov_pos_defuse_frontmid_lr_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x019f87c0",
+        "clip": "0x61a686b0",
+        "ms": 4333,
+        "name": "pack:/shov_pos_defuse_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x045baf05",
+        "clip": "0x7004e34e",
+        "ms": 3000,
+        "name": "pack:/shov_pos_nod_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x045baf05",
+        "clip": "0xd578b374",
+        "ms": 4833,
+        "name": "pack:/shov_neg_headshake_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x045baf05",
+        "clip": "0xcb339eea",
+        "ms": 3467,
+        "name": "pack:/shov_neg_headshake_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x045baf05",
+        "clip": "0xe7a757d1",
+        "ms": 3900,
+        "name": "pack:/shov_neg_headshake_003.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x185258e6",
+        "clip": "0x678ca090",
+        "ms": 3800,
+        "name": "pack:/m_frust_dismiss_frontlow_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x185258e6",
+        "clip": "0xe94a3ed9",
+        "ms": 4733,
+        "name": "pack:/m_frust_dismiss_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x185258e6",
+        "clip": "0xd2cb11db",
+        "ms": 4033,
+        "name": "pack:/m_frust_dismiss_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x185258e6",
+        "clip": "0x2446f1b3",
+        "ms": 3000,
+        "name": "pack:/m_pos_greet_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x2456ea1f",
+        "clip": "0xfd5f23e4",
+        "ms": 3033,
+        "name": "pack:/m_pos_greet_frontmid_r_004.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x2456ea1f",
+        "clip": "0xb4a292a0",
+        "ms": 3200,
+        "name": "pack:/m_pos_greet_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x2456ea1f",
+        "clip": "0x2446f1b3",
+        "ms": 3000,
+        "name": "pack:/m_pos_greet_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x2456ea1f",
+        "clip": "0x542f5183",
+        "ms": 2800,
+        "name": "pack:/m_pos_greet_frontmid_r_005.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x2456ea1f",
+        "clip": "0xf7b11888",
+        "ms": 2500,
+        "name": "pack:/m_pos_greet_frontmid_r_003.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x2456ea1f",
+        "clip": "0xa2916e4a",
+        "ms": 2933,
+        "name": "pack:/m_pos_greet_frontmid_r_007.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x280bba4d",
+        "clip": "0x2446f1b3",
+        "ms": 3000,
+        "name": "pack:/m_pos_greet_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x280bba4d",
+        "clip": "0xb4a292a0",
+        "ms": 3200,
+        "name": "pack:/m_pos_greet_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x280bba4d",
+        "clip": "0xa2916e4a",
+        "ms": 2933,
+        "name": "pack:/m_pos_greet_frontmid_r_007.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x280bba4d",
+        "clip": "0xf7b11888",
+        "ms": 2500,
+        "name": "pack:/m_pos_greet_frontmid_r_003.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x280bba4d",
+        "clip": "0xfd5f23e4",
+        "ms": 3033,
+        "name": "pack:/m_pos_greet_frontmid_r_004.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x280bba4d",
+        "clip": "0x542f5183",
+        "ms": 2800,
+        "name": "pack:/m_pos_greet_frontmid_r_005.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x530eb236",
+        "clip": "0x2446f1b3",
+        "ms": 3000,
+        "name": "pack:/m_pos_greet_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x530eb236",
+        "clip": "0x678ca090",
+        "ms": 3800,
+        "name": "pack:/m_frust_dismiss_frontlow_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x530eb236",
+        "clip": "0xe94a3ed9",
+        "ms": 4733,
+        "name": "pack:/m_frust_dismiss_frontmid_r_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x530eb236",
+        "clip": "0xd2cb11db",
+        "ms": 4033,
+        "name": "pack:/m_frust_dismiss_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x5a624d80",
+        "clip": "0xcfddbd84",
+        "ms": 3900,
+        "name": "pack:/shov_pos_defuse_frontmid_lr_001.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x5a624d80",
+        "clip": "0x61a686b0",
+        "ms": 4333,
+        "name": "pack:/shov_pos_defuse_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x6559f6e6",
+        "clip": "0x61a686b0",
+        "ms": 4333,
+        "name": "pack:/shov_pos_defuse_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x73d0fe2b",
+        "clip": "0x61a686b0",
+        "ms": 4333,
+        "name": "pack:/shov_pos_defuse_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x8b68d913",
+        "clip": "0x61a686b0",
+        "ms": 4333,
+        "name": "pack:/shov_pos_defuse_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x905f80a8",
+        "clip": "0xb4a292a0",
+        "ms": 3200,
+        "name": "pack:/m_pos_greet_frontmid_r_002.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x905f80a8",
+        "clip": "0xfd5f23e4",
+        "ms": 3033,
+        "name": "pack:/m_pos_greet_frontmid_r_004.clip",
+        "arch": 155
+      },
+      {
+        "dict": "0x905f80a8",
+        "clip": "0xa2916e4a",
+        "ms": 2933,
+        "name": "pack:/m_pos_greet_frontmid_r_007.clip",
+        "arch": 155
+      }
+    ],
+    "exercise": [
+      {
+        "dict": "0x40725f4d",
+        "clip": "0x767f3fde",
+        "ms": 5267,
+        "name": "pack:/a_trans_pushup.clip",
+        "arch": 22
+      },
+      {
+        "dict": "0x6244a05b",
+        "clip": "0xf06750c9",
+        "ms": 5600,
+        "name": "pack:/male_a_trans_stand_stretch_arm_male_a.clip",
+        "arch": 115
+      },
+      {
+        "dict": "0xa9395263",
+        "clip": "0xcf00b5e3",
+        "ms": 8933,
+        "name": "pack:/a_trans_stand_stretch_arms_a.clip",
+        "arch": 115
+      },
+      {
+        "dict": "0xa9395263",
+        "clip": "0x4086ddf9",
+        "ms": 8933,
+        "name": "pack:/a_trans_stand_stretch_arms_a_cable_crossover.clip",
+        "arch": 115
+      },
+      {
+        "dict": "0xe36a95b7",
+        "clip": "0x767f3fde",
+        "ms": 3300,
+        "name": "pack:/a_trans_pushup.clip",
+        "arch": 114
+      }
+    ]
+  }
+}

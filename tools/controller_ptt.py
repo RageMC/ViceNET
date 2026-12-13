@@ -234,11 +234,12 @@ def main() -> None:
     mic_opened_at = 0.0
     prev_feed_id = 0
     last_left_tap = 0.0
+    last_down_tap = 0.0
     prev_left_raw = False
+    prev_down_raw = False
     prev_rs_left = False
-    prev_up = False
     prev_down = False
-    _log("controller_ptt v17 started (SEAMLESS: zero queued notices, instant Whisper caption only)")
+    _log("controller_ptt v18 started (2x Left=Talk, 2x Down=F3 Menu, RS+Down=F2 Phone; zero D-Pad Up phone popup)")
 
     def toggle_mic(now_t: float, src: str) -> None:
         nonlocal mic_open, mic_opened_at, prev_feed_id
@@ -262,7 +263,7 @@ def main() -> None:
             if mic_open:
                 _post_hotkey("record-speech-released")
                 mic_open = False
-            prev_left_raw = prev_rs_left = prev_up = prev_down = False
+            prev_left_raw = prev_down_raw = prev_rs_left = prev_down = False
             time.sleep(0.20)
             continue
 
@@ -280,9 +281,9 @@ def main() -> None:
 
         rs = bool(buttons & XINPUT_GAMEPAD_RIGHT_THUMB)
         d_left = bool(buttons & XINPUT_GAMEPAD_DPAD_LEFT)
+        d_down = bool(buttons & XINPUT_GAMEPAD_DPAD_DOWN)
         want_rs_left = rs and d_left
-        want_up = rs and bool(buttons & XINPUT_GAMEPAD_DPAD_UP)
-        want_down = rs and bool(buttons & XINPUT_GAMEPAD_DPAD_DOWN)
+        want_down = rs and d_down
 
         if d_left and not prev_left_raw and not rs:
             if (now - last_left_tap) <= DOUBLE_TAP_WINDOW_SEC:
@@ -291,20 +292,26 @@ def main() -> None:
             else:
                 last_left_tap = now
 
+        if d_down and not prev_down_raw and not rs:
+            if (now - last_down_tap) <= DOUBLE_TAP_WINDOW_SEC:
+                last_down_tap = 0.0
+                rc = _key_tap(VK_F3, 0.16)
+                _log(f"2x D-Pad Down -> TAP F3 160ms (rc={rc})")
+            else:
+                last_down_tap = now
+
         if want_rs_left and not prev_rs_left:
             last_left_tap = 0.0
             toggle_mic(now, "RS+Left")
 
-        if want_up and not prev_up:
-            rc = _key_tap(VK_F3, 0.16)
-            _log(f"TAP F3 160ms (rc={rc})")
         if want_down and not prev_down:
+            last_down_tap = 0.0
             rc = _key_tap(VK_F2, 0.16)
-            _log(f"TAP F2 160ms (rc={rc})")
+            _log(f"RS+Down -> TAP F2 160ms (rc={rc})")
 
         prev_left_raw = d_left
+        prev_down_raw = d_down
         prev_rs_left = want_rs_left
-        prev_up = want_up
         prev_down = want_down
         time.sleep(0.016)
 

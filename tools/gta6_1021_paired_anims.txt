@@ -1,33 +1,32 @@
-# Verified GTA VI 1.0.2.1 paired_anims catalog (decoded from anim.rpf[49] & anim.rpf[155])
-# Paste directly into ViceNet Settings -> paired_anims.
-# Format: name | dictA | clipA | dictB | clipB | forward_m | side_m | heading_deg | loop | ms
-#
-# Clip sources:
-#   slap/headbutt: gameplay@melee@unarmed@chr_base_male@escalation@slap (slap_d2_light_v1) + hit_reacts (hit_from_front_head_impact_front_light_v1)
-#   handshake:     0x2456ea1f / 0x2446f1b3 (m_pos_greet_frontmid_r_001)
-#   high five:     0x05b2a47d / 0xe2f1fd06 (lu_neutr_greet_fronthigh_r_001) + 0x2268b225 / 0xe9a64b46 (j_pos_greet_fronthigh_r_001)
-#   hug:           0x05b2a47d / 0x65df2641 (lu_neutr_greet_frontmid_r_002) + 0x2456ea1f / 0xb4a292a0 (m_pos_greet_frontmid_r_002)
-#   greet:         0x2268b225 / 0xc84d13e3 (j_pos_wave_frontmid_r_001) + 0x2456ea1f / 0x2446f1b3 (m_pos_greet_frontmid_r_001)
-#   wave:          0x3c82ac08 / 0x0562c4d8 (fst_pos_wave_fronthigh_r_002) + 0x29f5d28e / 0x1b8f3669 (sr_neutr_slowwave_fronthigh_r_001)
-#   beckon:        0x06d49067 / 0x1ead0cf2 (neut_neutr_wavein_frontmid_r_001) + 0x062d2916 / 0x0f6be881 (st_neutr_wavein_fronthigh_r_001)
-#   calm down:     0x06d49067 / 0xd5bee093 (neut_neg_defusewave_frontmid_r_001) + gameplay@gestures@common (positive_nod_002)
-#   dismiss:       0x150a8946 / 0x1e979947 (wyman_neg_wave_dismiss_frontmid_r_001) + gameplay@gestures@common (frustr_headshake_001)
-#   mock:          0x1a9e1d3f / 0xdb9c3d7b (k_mock_wave_frontmid_r_001) + 0x1a9e1d3f / 0xe8aad798 (k_mock_wave_frontmid_r_002)
-#   argue:         0x150a8946 / 0xb35e1a4a (wyman_ang_punct_wave_frontmid_lr_001) + 0x159bf75b / 0x6254a1e7 (aggro_agg_waveinpunct_frontmid_r_001)
-#   agree:         gameplay@gestures@common (positive_nod_002 / pos_nod_003)
-#   disagree:      gameplay@gestures@common (frustr_headshake_001 / negative_headshake_006)
-
-slap | gameplay@melee@unarmed@chr_base_male@escalation@slap | slap_d2_light_v1 | gameplay@melee@unarmed@hit_reacts@stationary | hit_from_front_head_impact_front_light_v1 | 0.9 | 0 | 180 | 0 | 2200
-headbutt | gameplay@melee@unarmed@chr_base_male@escalation@slap | slap_d2_light_v1 | gameplay@melee@unarmed@hit_reacts@stationary | hit_from_front_head_impact_front_light_v1 | 0.85 | 0 | 180 | 0 | 2200
-handshake | 0x2456ea1f | 0x2446f1b3 | 0x2456ea1f | 0x2446f1b3 | 0.95 | 0 | 180 | 0 | 3000
-high five | 0x05b2a47d | 0xe2f1fd06 | 0x2268b225 | 0xe9a64b46 | 0.9 | 0 | 180 | 0 | 3200
-hug | 0x05b2a47d | 0x65df2641 | 0x2456ea1f | 0xb4a292a0 | 0.75 | 0 | 180 | 0 | 3200
-greet | 0x2268b225 | 0xc84d13e3 | 0x2456ea1f | 0x2446f1b3 | 1.15 | 0 | 180 | 0 | 3400
-wave | 0x3c82ac08 | 0x0562c4d8 | 0x29f5d28e | 0x1b8f3669 | 1.3 | 0 | 180 | 0 | 3200
-beckon | 0x06d49067 | 0x1ead0cf2 | 0x062d2916 | 0x0f6be881 | 1.25 | 0 | 180 | 0 | 2400
-calm down | 0x06d49067 | 0xd5bee093 | gameplay@gestures@common | positive_nod_002 | 1.1 | 0 | 180 | 0 | 3400
-dismiss | 0x150a8946 | 0x1e979947 | gameplay@gestures@common | frustr_headshake_001 | 1.1 | 0 | 180 | 0 | 2600
-mock | 0x1a9e1d3f | 0xdb9c3d7b | 0x1a9e1d3f | 0xe8aad798 | 1.15 | 0 | 180 | 0 | 3300
-argue | 0x150a8946 | 0xb35e1a4a | 0x159bf75b | 0x6254a1e7 | 1.05 | 0 | 180 | 0 | 3500
-agree | gameplay@gestures@common | positive_nod_002 | gameplay@gestures@common | pos_nod_003 | 1.1 | 0 | 180 | 0 | 2400
-disagree | gameplay@gestures@common | frustr_headshake_001 | gameplay@gestures@common | negative_headshake_006 | 1.1 | 0 | 180 | 0 | 3400
+hug = 0x2534f4cb, 0x0f70aa24, 0x49586478, 4533, 0.65, 180
+sidehug = 0x65d46c10, 0xabb1be67, 0x9f257afb, 4333, 0.65, 0
+arm around = 0x2534f4cb, 0x728fdc11, 0xcd971e5e, 4533, 0.65, 0
+kiss = 0x2534f4cb, 0x7fe29201, 0x459f350e, 4533, 0.60, 180
+slap = 0xc59f8ec2, 0x3f3cd86f, 0xf350115d, 1667, 0.95, 180
+headbutt = 0x07375895, 0x94f7e7f7, 0x5780aa31, 2333, 0.95, 180
+chestbump = 0x9e4b173b, 0xc6725852, 0x4eef1d9b, 3500, 0.95, 180
+flex = 0x51cce27b, 0x008efd09, 0x4f479051, 2533, 1.20, 180
+pose = 0x65d46c10, 0x32a9e14b, 0xd593a781, 3400, 1.00, 0
+staredown = 0x2534f4cb, 0x1007524d, 0x6b8f2977, 4500, 1.00, 180
+flip off = 0x65d46c10, 0xaaa8d181, 0xd174fc16, 3400, 1.40, 180
+handshake = 0x0121b1a3, 0x2446f1b3, 0x2446f1b3, 3000, 1.10, 180
+thumbs up = 0x2534f4cb, 0x8c471d5b, 0x8c471d5b, 1700, 1.40, 180
+peace sign = 0x2534f4cb, 0x6cf52f91, 0x6cf52f91, 1700, 1.40, 180
+heart hands = 0x2534f4cb, 0xc19a24e5, 0xc19a24e5, 1700, 1.40, 180
+hang ten = 0x2534f4cb, 0x24176d84, 0x24176d84, 1700, 1.40, 180
+call me = 0x2534f4cb, 0x21814280, 0x21814280, 1700, 1.40, 180
+wave = 0x6f5ae843, 0xcd852836, 0xcd852836, 2567, 1.60, 180
+dance = 0x13dbdfb6, 0xe2e47ff9, 0xe2e47ff9, 4867, 1.50, 180
+cheer = 0x90a9c8c9, 0x23c53301, 0x23c53301, 3133, 1.50, 180
+laugh = 0x6a4221f8, 0x1c261747, 0x1c261747, 2000, 1.40, 180
+flirt = 0x00bf847a, 0x7ffa8a3d, 0x7ffa8a3d, 3283, 1.30, 180
+shrug = 0x85205e2a, 0x228ab117, 0x228ab117, 1667, 1.40, 180
+cry = 0x5e28e226, 0x6cb353cb, 0x6cb353cb, 4367, 1.40, 180
+drink = 0x007d844d, 0x888d3326, 0x888d3326, 3400, 1.40, 180
+smoke = 0x8dff3e68, 0x6826b5a4, 0x6826b5a4, 3417, 1.40, 180
+greet = 0x0121b1a3, 0x2446f1b3, 0x2446f1b3, 3000, 1.50, 180
+calm down = 0x019f87c0, 0xcfddbd84, 0xcfddbd84, 3900, 1.50, 180
+dismiss = 0x0121b1a3, 0x678ca090, 0x678ca090, 3800, 1.50, 180
+agree = 0x045baf05, 0x7004e34e, 0x7004e34e, 3000, 1.50, 180
+disagree = 0x045baf05, 0xd578b374, 0xd578b374, 4833, 1.50, 180
+pushup = 0x40725f4d, 0x767f3fde, 0x767f3fde, 5267, 1.60, 180
